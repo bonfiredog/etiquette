@@ -169,6 +169,7 @@
     <None Include="Assets/Admin/Plugins/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader" />
     <None Include="Assets/flockaroo/VanGogh/Resources/flockaroo_VanGogh/glsl2Cg.cginc" />
     <None Include="Assets/Admin/Plugins/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader" />
+    <None Include="Assets/Shaders/traintunnel.shader" />
     <None Include="Assets/flockaroo/VanGogh/Resources/flockaroo_VanGogh/shaderoo.cginc" />
     <None Include="Assets/Admin/TextMesh Pro/Shaders/TMP_SDF.shader" />
     <None Include="Assets/flockaroo/Sketchy/Resources/flockaroo_Sketchy/shaderoo.cginc" />

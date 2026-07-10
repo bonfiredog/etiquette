@@ -7,22 +7,22 @@ Distro version:          #1 SMP PREEMPT_DYNAMIC Sun, 17 May 2026 20:29:59 +0000
 Kernel version:          6.12.90-1-MANJARO
 Architecture:            x86_64
 Available memory:        31451 MB
-Date:                    2026-06-09T10:06:37Z
+Date:                    2026-07-10T11:19:39Z
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rob" at "2026-06-09T10:06:37.43273Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rob" at "2026-07-10T11:19:39.740134Z"
 [SignatureVerifier] Application signature verification not supported on this platform.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              6e00fe4f0da14f3c97673c95e0fdc610
-  Correlation Id:          ef0c4a609720531f02d61f4ac7002d44
-  External correlation Id: 7055789391438645595
+  Session Id:              37fc3447d84c46cd90b0e53da9487db9
+  Correlation Id:          ae9fbbd8a9d033b21385eefa5fe5a941
+  External correlation Id: 5932484932725340762
   Machine Id:              Zkygl3yxU1pAziy40zPDnRx5sRM=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rob" (connect: 0.00s, validation: 0.00s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rob-notifications" at "2026-06-09T10:06:37.43401Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rob-notifications" at "2026-07-10T11:19:39.741464Z"
 [Licensing::Module] Licensing Background thread has ended after 0.00s
 Selected window backend: (null) 
-Gtk-Message: 11:06:37.459: Failed to load module "xapp-gtk3-module"
-Gtk-Message: 11:06:37.459: Failed to load module "canberra-gtk-module"
+Gtk-Message: 12:19:39.770: Failed to load module "xapp-gtk3-module"
+Gtk-Message: 12:19:39.770: Failed to load module "canberra-gtk-module"
 Desktop is 5040 x 2160 @ 60 Hz
 Initialize udev device monitor.
 
@@ -34,11 +34,11 @@ Unity
 -name
 AssetImportWorker2
 -projectPath
-/home/rob/pith/current-projects/Etiquette/Unity Project/etiquette/etiquette-main
+/home/rob/pith/current-projects/Etiquette/Unity Project Redownload/etiquette/etiquette-main
 -logFile
 Logs/AssetImportWorker2.log
 -srvPort
-46515
+39785
 -licensingIpc
 LicenseClient-rob
 -job-worker-count
@@ -47,12 +47,12 @@ LicenseClient-rob
 8
 -gc-helper-count
 1
-Successfully changed project path to: /home/rob/pith/current-projects/Etiquette/Unity Project/etiquette/etiquette-main
+Successfully changed project path to: /home/rob/pith/current-projects/Etiquette/Unity Project Redownload/etiquette/etiquette-main
 
-(Unity:2326): Gtk-CRITICAL **: 11:06:37.623: gtk_label_set_text: assertion 'GTK_IS_LABEL (label)' failed
+(Unity:3039): Gtk-CRITICAL **: 12:19:39.914: gtk_label_set_text: assertion 'GTK_IS_LABEL (label)' failed
 
-(Unity:2326): Gtk-CRITICAL **: 11:06:37.624: gtk_label_set_text: assertion 'GTK_IS_LABEL (label)' failed
-/home/rob/pith/current-projects/Etiquette/Unity Project/etiquette/etiquette-main
+(Unity:3039): Gtk-CRITICAL **: 12:19:39.915: gtk_label_set_text: assertion 'GTK_IS_LABEL (label)' failed
+/home/rob/pith/current-projects/Etiquette/Unity Project Redownload/etiquette/etiquette-main
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-allocator-temp-initial-block-size-main=262144"
     "memorysetup-allocator-temp-initial-block-size-worker=262144"
@@ -88,16 +88,18 @@ Successfully changed project path to: /home/rob/pith/current-projects/Etiquette/
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [140557797440064]  Target information:
+Player connection [140563448150656]  Target information:
 
-Player connection [140557797440064]  * "[IP] 172.18.0.1 [Port] 0 [Flags] 2 [Guid] 176968074 [EditorId] 176968074 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.243) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [140563448150656]  * "[IP] 192.168.1.202 [Port] 0 [Flags] 2 [Guid] 1511516815 [EditorId] 1511516815 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.201) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [140557797440064]  * "[IP] 172.17.0.1 [Port] 0 [Flags] 2 [Guid] 176968074 [EditorId] 176968074 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.243) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [140563448150656]  * "[IP] 192.168.1.201 [Port] 0 [Flags] 2 [Guid] 1511516815 [EditorId] 1511516815 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.201) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [140557797440064]  * "[IP] 192.168.1.243 [Port] 0 [Flags] 2 [Guid] 176968074 [EditorId] 176968074 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.243) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [140563448150656]  * "[IP] 172.18.0.1 [Port] 0 [Flags] 2 [Guid] 1511516815 [EditorId] 1511516815 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.201) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [140557797440064] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [140557797440064] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [140563448150656]  * "[IP] 172.17.0.1 [Port] 0 [Flags] 2 [Guid] 1511516815 [EditorId] 1511516815 [Version] 1048832 [Id] LinuxEditor(16,192.168.1.201) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [140563448150656] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [140563448150656] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 10
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -109,17 +111,17 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 0.91 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 0.88 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.2.5f1 (43d04cd1df69)
 [Subsystems] Discovering subsystems at path /home/rob/programs/Unity/Hub/Editor/6000.2.5f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path /home/rob/pith/current-projects/Etiquette/Unity Project/etiquette/etiquette-main/Assets
+[Subsystems] Discovering subsystems at path /home/rob/pith/current-projects/Etiquette/Unity Project Redownload/etiquette/etiquette-main/Assets
 kGfxThreadingModeNonThreaded is not supported on OpenGL Core. Reverting to kGfxThreadingModeDirect instead.
 GfxDevice: creating device client; kGfxThreadingModeDirect
 GLX Extensions: GLX_ARB_context_flush_control GLX_ARB_create_context GLX_ARB_create_context_no_error GLX_ARB_create_context_profile GLX_ARB_create_context_robustness GLX_ARB_fbconfig_float GLX_ARB_framebuffer_sRGB GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_buffer_age GLX_EXT_create_context_es2_profile GLX_EXT_create_context_es_profile GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_EXT_no_config_context GLX_EXT_swap_control GLX_EXT_swap_control_tear GLX_EXT_texture_from_pixmap GLX_EXT_visual_info GLX_EXT_visual_rating GLX_INTEL_swap_event GLX_MESA_copy_sub_buffer GLX_MESA_gl_interop GLX_MESA_query_renderer GLX_MESA_swap_control GLX_OML_sync_control GLX_SGIS_multisample GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGIX_visual_select_group GLX_SGI_make_current_read GLX_SGI_swap_control GLX_SGI_video_sync 
 Renderer: Mesa Intel(R) Arc(tm) Graphics (MTL)
 Vendor:   Intel
-Version:  4.6 (Core Profile) Mesa 26.0.4 (git-d9e5e36b19)
+Version:  4.6 (Core Profile) Mesa 26.1.4 (git-6dfbc555b4)
 GLES:     0
  GL_AMD_conservative_depth GL_AMD_depth_clamp_separate GL_AMD_draw_buffers_blend GL_AMD_gpu_shader_int64 GL_AMD_multi_draw_indirect GL_AMD_performance_monitor GL_AMD_query_buffer_object GL_AMD_seamless_cubemap_per_texture GL_AMD_shader_stencil_export GL_AMD_shader_trinary_minmax GL_AMD_texture_texture4 GL_AMD_vertex_shader_layer GL_AMD_vertex_shader_viewport_index GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ARB_ES2_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_ES3_compatibility GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_compressed_texture_pixel_storage GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_conservative_depth GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_derivative_control GL_ARB_direct_s
 tate_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_elements_base_vertex GL_ARB_draw_indirect GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragment_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_shader GL_ARB_fragment_shader_interlock GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_dep
@@ -128,12 +130,12 @@ t GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_
 port_array GL_ATI_blend_equation_separate GL_ATI_texture_float GL_EXT_EGL_image_storage GL_EXT_EGL_image_storage_compression GL_EXT_EGL_sync GL_EXT_abgr GL_EXT_blend_equation_separate GL_EXT_debug_label GL_EXT_demote_to_helper_invocation GL_EXT_depth_bounds_test GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_pixel_buffer_object GL_EXT_polygon_offset_clamp GL_EXT_provoking_vertex GL_EXT_semaphore GL_EXT_semaphore_fd GL_EXT_shader_clock GL_EXT_shader_framebuffer_fetch GL_EXT_shader_framebuffer_fetch_non_coherent GL_EXT_shader_integer_mix GL_EXT_shader_samples_identical GL_EXT_texture_array GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_filter_anisotropic GL_EXT_texture_integer GL_EXT_texture_sRGB GL_EXT_text
 ure_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_snorm GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_IBM_multimode_draw_arrays GL_INTEL_blackhole_render GL_INTEL_conservative_rasterization GL_INTEL_performance_query GL_INTEL_shader_atomic_float_minmax GL_INTEL_shader_integer_functions2 GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_KHR_context_flush_control GL_KHR_debug GL_KHR_no_error GL_KHR_parallel_shader_compile GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_KHR_shader_subgroup GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_sliced_3d GL_MESA_framebuffer_flip_y GL_MESA_pack_invert GL_MESA_shader_integer_functions GL_MESA_texture_const_bandwidth GL_MESA_texture_signed_rgba GL_NV_alpha_to_coverage_dither_control GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_copy_image GL_N
 V_depth_clamp GL_NV_fragment_shader_interlock GL_NV_packed_depth_stencil GL_NV_texture_barrier GL_OES_EGL_image GL_S3_s3tc
-OPENGL LOG: Creating OpenGL 4.6 graphics device ; Context level  <OpenGL 4.5> ; Context handle 1546034672
+OPENGL LOG: Creating OpenGL 4.6 graphics device ; Context level  <OpenGL 4.5> ; Context handle 491648768
 Initialize mono
 Mono path[0] = '/home/rob/programs/Unity/Hub/Editor/6000.2.5f1/Editor/Data/Managed'
 Mono path[1] = '/home/rob/programs/Unity/Hub/Editor/6000.2.5f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
 Mono config path = '/home/rob/programs/Unity/Hub/Editor/6000.2.5f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56326
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56039
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: /home/rob/programs/Unity/Hub/Editor/6000.2.5f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
@@ -164,8 +166,8 @@ Register platform support module: /home/rob/programs/Unity/Hub/Editor/6000.2.5f1
   Expiration: Unlimited
 Register platform support module: /home/rob/programs/Unity/Hub/Editor/6000.2.5f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
 Register platform support module: /home/rob/programs/Unity/Hub/Editor/6000.2.5f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 0.007614 seconds.
-- Loaded All Assemblies, in  0.275 seconds
+Registered in 0.005768 seconds.
+- Loaded All Assemblies, in  0.324 seconds
 Native extension for LinuxStandalone target not found
 [usbmuxd] Start listen thread
 [usbmuxd] Listen thread started
@@ -175,35 +177,35 @@ Native extension for WindowsStandalone target not found
 Native extension for OSXStandalone target not found
 Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.309 seconds
-Domain Reload Profiling: 584ms
-	BeginReloadAssembly (61ms)
+- Finished resetting the current domain, in  0.297 seconds
+Domain Reload Profiling: 621ms
+	BeginReloadAssembly (124ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (30ms)
+	RebuildCommonClasses (27ms)
 	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (46ms)
-	LoadAllAssembliesAndSetupDomain (131ms)
-		LoadAssemblies (62ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (125ms)
+		LoadAssemblies (127ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (128ms)
-			TypeCache.Refresh (127ms)
-				TypeCache.ScanAssembly (117ms)
+		AnalyzeDomain (119ms)
+			TypeCache.Refresh (118ms)
+				TypeCache.ScanAssembly (108ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (309ms)
+	FinalizeReload (297ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (277ms)
+		SetupLoadedEditorAssemblies (266ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (77ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (91ms)
-			ProcessInitializeOnLoadMethodAttributes (44ms)
+			InitializePlatformSupportModulesInManaged (73ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (50ms)
+			ProcessInitializeOnLoadAttributes (90ms)
+			ProcessInitializeOnLoadMethodAttributes (50ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -223,8 +225,8 @@ Begin MonoManager ReloadAssembly
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-- Loaded All Assemblies, in  0.399 seconds
-Refreshing native plugins compatible for Editor in 0.17 ms, found 0 plugins.
+- Loaded All Assemblies, in  0.417 seconds
+Refreshing native plugins compatible for Editor in 0.16 ms, found 0 plugins.
 Native extension for LinuxStandalone target not found
 Native extension for iOS target not found
 Native extension for Android target not found
@@ -236,69 +238,85 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.382 seconds
-Domain Reload Profiling: 781ms
-	BeginReloadAssembly (107ms)
+- Finished resetting the current domain, in  0.383 seconds
+Domain Reload Profiling: 799ms
+	BeginReloadAssembly (111ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (4ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (31ms)
-	RebuildCommonClasses (28ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (26ms)
 	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (29ms)
-	LoadAllAssembliesAndSetupDomain (228ms)
-		LoadAssemblies (162ms)
+	initialDomainReloadingComplete (28ms)
+	LoadAllAssembliesAndSetupDomain (245ms)
+		LoadAssemblies (196ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (107ms)
-			TypeCache.Refresh (82ms)
-				TypeCache.ScanAssembly (72ms)
-			BuildScriptInfoCaches (19ms)
-			ResolveRequiredComponents (4ms)
-	FinalizeReload (382ms)
+		AnalyzeDomain (99ms)
+			TypeCache.Refresh (76ms)
+				TypeCache.ScanAssembly (66ms)
+			BuildScriptInfoCaches (18ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (383ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (285ms)
+		SetupLoadedEditorAssemblies (286ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (10ms)
 			SetLoadedEditorAssemblies (2ms)
-			BeforeProcessingInitializeOnLoad (68ms)
-			ProcessInitializeOnLoadAttributes (184ms)
+			BeforeProcessingInitializeOnLoad (66ms)
+			ProcessInitializeOnLoadAttributes (187ms)
 			ProcessInitializeOnLoadMethodAttributes (19ms)
 			AfterProcessingInitializeOnLoad (2ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (2ms)
-AutoLocale: current locale expects 'C' but got 'en_GB.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
-Refreshing native plugins compatible for Editor in 0.25 ms, found 0 plugins.
+AutoLocale: current locale expects 'C' but got 'en_GB.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.01 seconds
+Refreshing native plugins compatible for Editor in 0.28 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 3474 unused Assets / (0.9 MB). Loaded Objects now: 4063.
-Memory consumption went from 90.9 MB to 90.0 MB.
-Total: 7.033251 ms (FindLiveObjects: 0.331247 ms CreateObjectMapping: 0.179504 ms MarkObjects: 5.059253 ms  DeleteObjects: 1.461386 ms)
+Unloading 3474 unused Assets / (1.0 MB). Loaded Objects now: 4063.
+Memory consumption went from 89.0 MB to 88.0 MB.
+Total: 8.735558 ms (FindLiveObjects: 0.901918 ms CreateObjectMapping: 0.163175 ms MarkObjects: 5.989083 ms  DeleteObjects: 1.679693 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 646298.563476 seconds.
-  path: Assets/Scenes
-  artifactKey: Guid(30340b97d11d06a45ab35a95bc963c9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes using Guid(30340b97d11d06a45ab35a95bc963c9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3c0ac06ca5ed0371861889030f25581d') in 0.010405777 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 9525.732683 seconds.
+  path: Assets/Prefabs/signmesh.prefab
+  artifactKey: Guid(21d326a1ff002f6a2b46bf24d0a75f38) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/signmesh.prefab using Guid(21d326a1ff002f6a2b46bf24d0a75f38) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '71c633341ec07517c32802dd1cb293b8') in 0.167535652 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 74
 
 ========================================================================
 Received Import Request.
-  Time since last request: 2.133317 seconds.
-  path: Assets/Scenes/MainScene.unity
-  artifactKey: Guid(0821d9d942b7ecda2b85abb64045a05e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/MainScene.unity using Guid(0821d9d942b7ecda2b85abb64045a05e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cb364c7041b6466fd7be08f1729a0f2c') in 0.000364813 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 0.000020 seconds.
+  path: Assets/Prefabs/test_station.prefab
+  artifactKey: Guid(5a7c67da2bdcd1748b2cf53bbdaa63b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/test_station.prefab using Guid(5a7c67da2bdcd1748b2cf53bbdaa63b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bc7b50e31dfa207c8162add52eb95334') in 0.380007126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 468
 
 ========================================================================
 Received Import Request.
-  Time since last request: 54.353693 seconds.
-  path: Assets/Images/Sign Texture Files/signtext.png
-  artifactKey: Guid(ca52a87ac798a718a9debd190d564c2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Images/Sign Texture Files/signtext.png using Guid(ca52a87ac798a718a9debd190d564c2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)[Licensing::Client] Successfully resolved entitlement details
+  Time since last request: 6.147358 seconds.
+  path: Assets/Prefabs/PassingTrain.prefab
+  artifactKey: Guid(ad610d5a93710344f9a8ffec7f572909) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/PassingTrain.prefab using Guid(ad610d5a93710344f9a8ffec7f572909) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd2a265cabb339310db0e38f8f71e499d') in 0.08711287 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 41.402001 seconds.
+  path: Assets/Materials/New Material.mat
+  artifactKey: Guid(1ece8697398b8de5ab8bccd944236543) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/New Material.mat using Guid(1ece8697398b8de5ab8bccd944236543) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '98edbd8977eae562d6b23ac154d7bb20') in 0.031851483 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 261.104509 seconds.
+  path: Assets/Images/traintunneltex.png
+  artifactKey: Guid(fae31d9b07ec72cb283963819d1bf2c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Images/traintunneltex.png using Guid(fae31d9b07ec72cb283963819d1bf2c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)[Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-BSHN-T64M-D87Z-3BHX-XXXX
   Product: Unity Personal
@@ -320,228 +338,70 @@ Start importing Assets/Images/Sign Texture Files/signtext.png using Guid(ca52a87
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
- -> (artifact id: '8044c0a16bc08615dc4c50357473a74c') in 0.057357391 seconds
+ -> (artifact id: 'b7f5b36909b01a74b1808ebbbd37d94e') in 0.019232818 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
-  Time since last request: 8.167407 seconds.
-  path: Assets/Images/Materials
-  artifactKey: Guid(53ebcf913a5c0094483cf8a03343b532) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Images/Materials using Guid(53ebcf913a5c0094483cf8a03343b532) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '77c7405cb9f87961b9b19e601b940544') in 0.000328411 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.147621 seconds.
-  path: Assets/Images/Materials/box.mat
-  artifactKey: Guid(ce0778039eed2a0fd997b5142513ed39) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Images/Materials/box.mat using Guid(ce0778039eed2a0fd997b5142513ed39) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '19bdd21b20d6f069306791b514a843a4') in 0.057740418 seconds
+  Time since last request: 34.403564 seconds.
+  path: Assets/Images/traintunneltex.png
+  artifactKey: Guid(fae31d9b07ec72cb283963819d1bf2c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Images/traintunneltex.png using Guid(fae31d9b07ec72cb283963819d1bf2c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c981ef7223bd9a6c41c87be156866d2b') in 0.029754696 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.015808 seconds.
-  path: Assets/Images/Materials/signright.mat
-  artifactKey: Guid(9efcb89f036f3481c8cc19e88797a03e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Images/Materials/signright.mat using Guid(9efcb89f036f3481c8cc19e88797a03e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd06a5281d732fcfeb215fd5a5d998817') in 0.004927328 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000342 seconds.
-  path: Assets/Images/Materials/newspaper.mat
-  artifactKey: Guid(e5525dd3d89aa3581a7d7535b2d5b16c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Images/Materials/newspaper.mat using Guid(e5525dd3d89aa3581a7d7535b2d5b16c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4450f6b964819c8758d5c04a1cbafa19') in 0.008158354 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/Images/Materials/timetable.mat
-  artifactKey: Guid(876a8a1fed66d00119505359838b4196) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Images/Materials/timetable.mat using Guid(876a8a1fed66d00119505359838b4196) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '907cdfad4a4f1a3bc0a0e328293c0b28') in 0.021772268 seconds
+  Time since last request: 11.419978 seconds.
+  path: Assets/Materials/traintunnelfade.mat
+  artifactKey: Guid(b5af8de10fda6682793b78d6eacd17bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/traintunnelfade.mat using Guid(b5af8de10fda6682793b78d6eacd17bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '96258001f98ed698e90b3853a617d394') in 0.0114157 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000088 seconds.
-  path: Assets/Images/Materials/timetable 1.mat
-  artifactKey: Guid(408b10fb214fa231e925ad7c79026012) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Images/Materials/timetable 1.mat using Guid(408b10fb214fa231e925ad7c79026012) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7da91169ec45edfd35c02239ae1d36bf') in 0.011198176 seconds
+  Time since last request: 8.167187 seconds.
+  path: Assets/flockaroo/OilPainting/howto.png
+  artifactKey: Guid(053a9dbef784240a89a1492e08ba2ab9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/flockaroo/OilPainting/howto.png using Guid(053a9dbef784240a89a1492e08ba2ab9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'db7d8daa8b15982d3ff33ae989c83848') in 0.009952606 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
-  Time since last request: 27.291840 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Triangle/Wood_Triangle_metallic.png
-  artifactKey: Guid(6ba61bef9f683ed4580109c5afbf3b55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Triangle/Wood_Triangle_metallic.png using Guid(6ba61bef9f683ed4580109c5afbf3b55) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7a42ae559a6d679d00fde2b1b86c4c3c') in 0.009599283 seconds
+  Time since last request: 0.174724 seconds.
+  path: Assets/Admin/Plugins/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  artifactKey: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Admin/Plugins/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f24b81e21337c7ff42beb525e84e2d8') in 0.016009659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 52.882959 seconds.
+  path: Assets/Materials/traintunnelfade.mat
+  artifactKey: Guid(b5af8de10fda6682793b78d6eacd17bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/traintunnelfade.mat using Guid(b5af8de10fda6682793b78d6eacd17bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a4567426c17e9b7348ea880e86af86e7') in 0.035563413 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.032354 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Triangle/Wood_Triangle_basecolor.png
-  artifactKey: Guid(e3537fc042bbba94ea33ce0d9abe3592) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Triangle/Wood_Triangle_basecolor.png using Guid(e3537fc042bbba94ea33ce0d9abe3592) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '022e2f36ce4da6a02f7697a367473583') in 0.01390616 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+  Time since last request: 10.860086 seconds.
+  path: Assets/Prefabs/PassingTrain.prefab
+  artifactKey: Guid(ad610d5a93710344f9a8ffec7f572909) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/PassingTrain.prefab using Guid(ad610d5a93710344f9a8ffec7f572909) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '797a76db234c1a37f76964a93cf33f5f') in 0.105968868 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.170126 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Square/Wood_Square_normal.png
-  artifactKey: Guid(f34c12c780596734b9cbab8fca414acc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Square/Wood_Square_normal.png using Guid(f34c12c780596734b9cbab8fca414acc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '62362ed09cf9a75632140b1adc9515fb') in 0.017202011 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+  Time since last request: 117.841684 seconds.
+  path: Assets/Shaders/traintunnel.shader
+  artifactKey: Guid(417925487bba19da1bd774323b536308) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shaders/traintunnel.shader using Guid(417925487bba19da1bd774323b536308) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f117c57870cf8301cb249a319608e002') in 0.00112971 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.027887 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Square/Wood_Square_height.png
-  artifactKey: Guid(b6fcad0043a441d4ebd9dc3b582b9741) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Square/Wood_Square_height.png using Guid(b6fcad0043a441d4ebd9dc3b582b9741) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47e66049bbd8dfe70e3724653168edcc') in 0.013390524 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+  Time since last request: 2511.132839 seconds.
+  path: Assets/Grammars & JSONs/backgrammar.json
+  artifactKey: Guid(1aca853934be18d4e803166256bc13c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Grammars & JSONs/backgrammar.json using Guid(1aca853934be18d4e803166256bc13c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c90c1c3be4b8a8a807200e67c9a003b2') in 0.082392283 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.018173 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Square/Wood_Square_ambientocclusion.png
-  artifactKey: Guid(e1e643f0d6c45aa468e85ba5c885d7ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Square/Wood_Square_ambientocclusion.png using Guid(e1e643f0d6c45aa468e85ba5c885d7ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e3c3dd6afb2407feb27b742d4e09088e') in 0.013590987 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.017551 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Planks/Wood_Planks_metallic.png
-  artifactKey: Guid(7fed49ec704c7ae489e477e9e6dde3aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Planks/Wood_Planks_metallic.png using Guid(7fed49ec704c7ae489e477e9e6dde3aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0a69a6778b3f9cb14348e7fe744925d6') in 0.01364466 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.283191 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Planks/Wood_Planks_basecolor.png
-  artifactKey: Guid(1d5b21d07413d8f4f8b54302e0dc545b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Planks/Wood_Planks_basecolor.png using Guid(1d5b21d07413d8f4f8b54302e0dc545b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '21a49f386374580be97316e24dc2f920') in 0.00575913 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.025080 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Panels/Wood_Panels_normal.png
-  artifactKey: Guid(2b1250a67455c994d8c3354e49f4e779) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Panels/Wood_Panels_normal.png using Guid(2b1250a67455c994d8c3354e49f4e779) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f82381015d31a7c9c8a205dc4b9f62e9') in 0.009043157 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.005001 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Panels/Wood_Panels_height.png
-  artifactKey: Guid(9a8ce3a7b28a38648943493cf5d223a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Panels/Wood_Panels_height.png using Guid(9a8ce3a7b28a38648943493cf5d223a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a9f66a4ed970901f21a33778d13c81fc') in 0.004572232 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.194024 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Panels/Wood_Panels_ambientocclusion.png
-  artifactKey: Guid(e948acac20ae579469b3f8722339568d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Panels/Wood_Panels_ambientocclusion.png using Guid(e948acac20ae579469b3f8722339568d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ac1f18ec2e8292f8133102f305853222') in 0.005526277 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.034637 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Herringbone/Wood_Herringbone_metallic.png
-  artifactKey: Guid(0bc8ebed75a684c4ab2e9bdf336fb3e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Herringbone/Wood_Herringbone_metallic.png using Guid(0bc8ebed75a684c4ab2e9bdf336fb3e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '31363118fe6a595d063aee13d30c5a75') in 0.007082421 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.005538 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Herringbone/Wood_Herringbone_basecolor.png
-  artifactKey: Guid(186c2936e047bca4e819220fe891ed91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Herringbone/Wood_Herringbone_basecolor.png using Guid(186c2936e047bca4e819220fe891ed91) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1d91d8f2533e6a982c980629f86e890f') in 0.012633613 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.017233 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Chevron/Wood_Chevron_normal.png
-  artifactKey: Guid(2ea7b72f85db9b14090108a266c32dc2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Chevron/Wood_Chevron_normal.png using Guid(2ea7b72f85db9b14090108a266c32dc2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2d9523a87bfcb96534fc9ddcc1bf144c') in 0.011917413 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 14.619535 seconds.
-  path: Assets/Materials/Stylized Wood Textures/Textures/Chevron/Wood_Chevron_basecolor.png
-  artifactKey: Guid(dc701068260463c47ac417c3dd942fda) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Materials/Stylized Wood Textures/Textures/Chevron/Wood_Chevron_basecolor.png using Guid(dc701068260463c47ac417c3dd942fda) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '897d8a37839fa266aba2780ea6c4fe48') in 0.010999865 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.014518 seconds.
-  path: Assets/Models/suitcase/lp_phong1_BaseColor.png
-  artifactKey: Guid(37eb3b8c454b64645a9a83a02f70ded1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Models/suitcase/lp_phong1_BaseColor.png using Guid(37eb3b8c454b64645a9a83a02f70ded1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87cb76f18d6db79c95f1d3d3db296be9') in 0.011572487 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.001126 seconds.
-  path: Assets/Models/suitcase/lp_phong1_Normal.png
-  artifactKey: Guid(816abbf24f7d6eb49baeaf1f3832293c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Models/suitcase/lp_phong1_Normal.png using Guid(816abbf24f7d6eb49baeaf1f3832293c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '36103f393a9ba5a60b33726ca4ca06be') in 0.010732943 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.027712 seconds.
-  path: Assets/flockaroo/Sketchy/howto_urp.png
-  artifactKey: Guid(9f97e784dcd2bebda8cb1ae92497cc9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/flockaroo/Sketchy/howto_urp.png using Guid(9f97e784dcd2bebda8cb1ae92497cc9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aeb80b6750b11c9dd12b06fc6f8267c3') in 0.011032731 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/flockaroo/Aquarelle/howto_urp.png
-  artifactKey: Guid(70768cb03892074e6aa83fa3b360c72f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/flockaroo/Aquarelle/howto_urp.png using Guid(70768cb03892074e6aa83fa3b360c72f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fa563adf2a9a907992e36390607b2c1c') in 0.005048543 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 21.321342 seconds.
-  path: Assets/flockaroo/Sketchy/howto.png
-  artifactKey: Guid(0db923d6a28b200b2b71935e72c2b128) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/flockaroo/Sketchy/howto.png using Guid(0db923d6a28b200b2b71935e72c2b128) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1d4ee524dc86fee4601558dc2e738878') in 0.006594398 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.017893 seconds.
-  path: Assets/Fonts/FetteEgyptienne.ttf
-  artifactKey: Guid(853d216f6cc01c64eb1418753c43f2fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Fonts/FetteEgyptienne.ttf using Guid(853d216f6cc01c64eb1418753c43f2fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '080d536a1b6d983db06f2c6e4d63fac8') in 0.025004453 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.011676 seconds.
-  path: Assets/Fonts/URWBookman-Light.ttf
-  artifactKey: Guid(e683d9848413e51a6a27188c1c4a608c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Fonts/URWBookman-Light.ttf using Guid(e683d9848413e51a6a27188c1c4a608c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7c3ec8c8a9ea48e8013bc965a1e14bf2') in 0.012369215 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
-
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-
-SDL leaked 2 allocations
-Internal: Possible leak. All render target surfaces should be removed from IdMap when destructed using RenderTargetMap::Remove(RenderSurfaceBase* rs).
