@@ -3,7 +3,8 @@ using TMPro;
 
 /// <summary>
 /// Dynamically scales a TextMeshPro 3D text object so that its rendered bounds
-/// always fit within a defined world-space box size.
+/// always fit within a defined world-space box size, without breaking words
+/// mid-wrap.
 ///
 /// Works in two modes:
 ///   - Standalone: no TMP on this GameObject → creates a child TMP automatically.
@@ -40,6 +41,12 @@ public class TextFitController : MonoBehaviour
     [Tooltip("Binary-search iterations. Higher = more accurate.")]
     [Range(4, 20)] public int fitIterations = 12;
 
+    [Tooltip("Safety margin (0.98 = fit within 98% of the box). Helps avoid edge-touching.")]
+    [Range(0.8f, 1f)] public float fitMargin = 0.98f;
+
+    [Tooltip("If true, shrink text further so no word is ever split across lines.")]
+    public bool preventWordBreaks = true;
+
     // ── Private state ─────────────────────────────────────────────────────────
 
     private TextMeshPro _tmp;
@@ -51,7 +58,7 @@ public class TextFitController : MonoBehaviour
     {
         Initialise();
 
-        // Only auto-display initialText in standalone mode and if text is set.
+        // Only auto-display initialText if it's set (standalone mode).
         if (!string.IsNullOrEmpty(initialText))
             SetText(initialText);
     }
@@ -69,11 +76,20 @@ public class TextFitController : MonoBehaviour
         FitTextToBox();
     }
 
+    /// <summary>
+    /// Re-run the fit on the current text (e.g. after changing boxSize at runtime).
+    /// </summary>
+    public void Refit()
+    {
+        Initialise();
+        FitTextToBox();
+    }
+
     // ── Initialisation ────────────────────────────────────────────────────────
 
     private void Initialise()
     {
-        if (_initialised) return;
+        if (_initialised && _tmp != null) return;
         _initialised = true;
 
         // Prefer an existing TMP on this GameObject (companion mode).
@@ -87,10 +103,8 @@ public class TextFitController : MonoBehaviour
             go.transform.localPosition = Vector3.zero;
             go.transform.localRotation = Quaternion.identity;
             go.transform.localScale    = Vector3.one;
-        
 
             _tmp = go.AddComponent<TextMeshPro>();
-
 
             if (fontAsset != null)
                 _tmp.font = fontAsset;
@@ -101,39 +115,74 @@ public class TextFitController : MonoBehaviour
         _tmp.overflowMode     = TextOverflowModes.Overflow;
         _tmp.alignment        = TextAlignmentOptions.Center;
 
-        // Centre the RectTransform pivot so it aligns with the Gizmo.
-        var rt              = _tmp.rectTransform;
-    
-      
+        // Wrapping must be ON so text wraps at the box width.
+        // (On older TMP versions use: _tmp.enableWordWrapping = true;)
+        _tmp.textWrappingMode = TextWrappingModes.Normal;
+
+        // The rect defines the wrap width — match it to the box.
+        _tmp.rectTransform.sizeDelta = boxSize;
     }
 
     // ── Core fitting logic ────────────────────────────────────────────────────
-private void FitTextToBox()
-{
-    Vector2 size = _tmp.rectTransform.sizeDelta;
-    _tmp.rectTransform.sizeDelta = size; // ensure TMP knows the wrap width
 
-    float lo = minFontSize;
-    float hi = maxFontSize;
-
-    for (int i = 0; i < fitIterations; i++)
+    private void FitTextToBox()
     {
-        float mid = (lo + hi) * 0.5f;
-        _tmp.fontSize = mid;
-        _tmp.ForceMeshUpdate();
+        if (_tmp == null || string.IsNullOrEmpty(_tmp.text)) return;
 
-        // Width is constrained by the box so only check height after wrapping
-        float h = _tmp.preferredHeight;
+        // Keep the rect in sync with boxSize (it may have changed in the Inspector).
+        _tmp.rectTransform.sizeDelta = boxSize;
 
-    if (h <= size.y && _tmp.preferredWidth <= size.x)
-    lo = mid;
-else
-    hi = mid;
+        float maxW = boxSize.x * fitMargin;
+        float maxH = boxSize.y * fitMargin;
+
+        float lo = minFontSize;
+        float hi = maxFontSize;
+
+        for (int i = 0; i < fitIterations; i++)
+        {
+            float mid = (lo + hi) * 0.5f;
+            _tmp.fontSize = mid;
+            _tmp.ForceMeshUpdate(true, true);
+
+            // Actual laid-out size of the wrapped text mesh.
+            Vector2 rendered = _tmp.GetRenderedValues(false);
+
+            bool fits = rendered.x <= maxW
+                     && rendered.y <= maxH
+                     && (!preventWordBreaks || !HasMidWordBreak());
+
+            if (fits)
+                lo = mid;   // fits — try bigger
+            else
+                hi = mid;   // overflows or splits a word — try smaller
+        }
+
+        _tmp.fontSize = lo;
+        _tmp.ForceMeshUpdate(true, true);
     }
 
-    _tmp.fontSize = lo;
-    _tmp.ForceMeshUpdate();
-}
+    /// <summary>
+    /// Returns true if any line begins mid-word, i.e. TMP split a word
+    /// because it was too wide to fit on one line at the current font size.
+    /// </summary>
+    private bool HasMidWordBreak()
+    {
+        var info = _tmp.textInfo;
+
+        for (int i = 1; i < info.lineCount; i++)
+        {
+            int firstCharIndex = info.lineInfo[i].firstCharacterIndex;
+            if (firstCharIndex <= 0) continue;
+
+            char prev = info.characterInfo[firstCharIndex - 1].character;
+
+            // If the char before the line break isn't whitespace or a hyphen,
+            // TMP split a word to make it fit.
+            if (!char.IsWhiteSpace(prev) && prev != '-')
+                return true;
+        }
+        return false;
+    }
 
     // ── Editor Gizmo ─────────────────────────────────────────────────────────
 

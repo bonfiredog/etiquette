@@ -1,75 +1,265 @@
 {
-  "origin": [
-  "A #adjectives_all# pole, #verbs_movement#ing",
-  "A track #verbs_movement#ing  #compass_points# into #adjectives_all# #appropriate_locations#", 
-  "#cross_open# a #people# #verbs_all#ing #adjectives_all#ly",
-  "#cross_open# two #appropriate_person.s# #verb_interaction#ing",  
-  "#cross_open# a #adjectives_all# #vehicles# #verbs_movement#ing full of #objects_all.s#",
-  "A #events_specific# on a #adjectives_all# #crossing_place#",
-  "#cross_open# a #people# #verbs_all#s like a #comparison#",
-  "#cross_open# a #people# #verbs_interaction# at the train",
-  "Two #people# throw a #objects_outdoor_small# across the track", 
-  "#two_nums#",
-  "A light #verbs_noise# #colours#, #colours#",
-  "#cross_open# two #people.s# #verbs_interaction#ing like #comparison.s#",
-  "#cross_open# a #people# making a #shapes_all# with their hand",
-  "#cross_open# somebody dressed as a #mythicalbeast#, #verbs_all#ing",
-  "A junction: #compass_points#, #placenames.capitalize#", 
-  "#cross_open# a #people# holding a sign: '#verbs_all.capitalize# #imperial_locations.capitalize#'",
-  "#cross_open# a #people# holding a sign: '#objects_all.s.capitalize# for my #relation.capitalize#'",
-  "#cross_open# a #people# holding a sign: '#command_word.capitalize# The #materials.capitalize# #mythicalbeast.capitalize.s#'",
-  "A #adjectives_all# #animals_air# #verbs_movement# through the #air_name#",     
-  "A #appropriate_person# shouts from a #crossing_place#, their #body_parts_outer# #verbs_all#ing",    
-  "A #animals_small# #verbs_movement.s#"  
-  ],
-  "cross_open": ["On a #adjectives_all# #crossing_place#:"]
-}
 
-"origin": [
-  "A #adjectives_all# pole, #verbs_movement#ing",
-  "A track #verbs_movement#ing #compass_points# into #adjectives_all# #appropriate_locations#",
-  "#cross_open# a #people# #verbs_all#ing #adjectives_all#ly",
-  "#cross_open# two #appropriate_person.s# #verb_interaction#ing",
-  "#cross_open# a #adjectives_all# #vehicles# #verbs_movement#ing full of #objects_all.s#",
-  "A #events_specific# on a #adjectives_all# #crossing_place#",
-  "#cross_open# a #people# #verbs_all#s like a #comparison#",
-  "#cross_open# a #people# #verbs_interaction# at the train",
-  "Two #people# throw a #objects_outdoor_small# across the track",
-  "#two_nums#",
-  "A light #verbs_noise# #colours#, #colours#",
-  "#cross_open# two #people.s# #verbs_interaction#ing like #comparison.s#",
-  "#cross_open# a #people# making a #shapes_all# with their hand",
-  "#cross_open# somebody dressed as a #mythicalbeast#, #verbs_all#ing",
-  "A junction: #compass_points#, #placenames.capitalize#",
-  "#cross_open# a #people# holding a sign: '#verbs_all.capitalize# #imperial_locations.capitalize#'",
-  "#cross_open# a #people# holding a sign: '#objects_all.s.capitalize# for my #relation.capitalize#'",
-  "#cross_open# a #people# holding a sign: '#command_word.capitalize# The #materials.capitalize# #mythicalbeast.capitalize.s#'",
-  "A #adjectives_all# #animals_air# #verbs_movement# through the #air_name#",
-  "A #appropriate_person# shouts from a #crossing_place#, their #body_parts_outer# #verbs_all#ing",
-  "A #animals_small# #verbs_movement.s#"
+"lost_item":[
+"a lost #items#",
+"#items.a# #relative_position# the #trackside_locations#",
+"#person_role_all.a#'s #items#",
+"a dropped #items#",
+"a forgotten #items#",
+"#adjectives_all.a# #items#",
+"#items.a# from a #events_specific#",
+"#adjectives_all.a# #person_role_all#'s #items#",
+"#items.a# from #british_towns#",
+"items.a# from #imperial_locations.capitalizeAll#",
+"#store_word# of #uncountable_objects#",
+"#store_word# of #chemistry_substances#",
+"#product_ext.a#",
+"#uncountable_objects# #relative_position# the #trackside_locations#",
+"#fraction# of #items.a#"
 ],
-"cross_open": [
-  "On a #adjectives_all# #crossing_place#:"
-]
 
-All railway stuff.
-Crossing places, trackside signals,
-people on the tracks
-planbts
-animals
-interacting with the train, the track
-crossing_place higher and lower. 
-stuff in half/fractions, bisected by the track.
-track stuff from close grammar
+"items":[
+"#carried_misc_objects#",
+"#musical_instruments#",
+"#clothes_count#",
+"#tools#",
+"#containers#",
+"#cooked_food#",
+"#outdoor_objects_small#",
+"#money#",
+"#train_parts#",
+"corpse of #animals_small_empire.a#"
+],
+
+"trackside_locations":[
+"#railway_architecture#",
+"#railway_furniture#",
+"ballast"
+],
+
+"#store_word#":[
+    "stores",
+    "caches",
+    "siloes",
+    "hoppers",
+    "yards",
+    "tanks"
+],
+
+"crossing_drama":[
+"#current_person_type.a# #verbs_movement.ing# across the #rcp_lower#",
+
+"#relative_position# #rcp_higher.a# #person_generic.a# #verbs_interaction.ing#"
+],
+
+"tofrom": [
+    "to",
+    "from"
+],
+
+"sidemoveanimals":[
+"#smanimal.s# #verbs_movement.ing# #tofrom# #abstract_nouns_all.a#"
+
+],
+
+"smanimal":[
+"#animals_small_british#",
+"#animals_air_british#"
+].
+
+atrain_types train on the junction
+
+insects travelling
+migrating
+travellers taking advantage of the tracks... where are they going? - carrying what?
+birds looking for
+a weather_type of "insects
+insects doing activities/games.
+insects on bodily "fluidss"
+animals verbing to/from x 
+
+"riverroad":[
+"the #rivername.capitalize# #rivertype.capitalize# #verbs_movement.ing# under",
+"the #rivername# #rivertype.capitalize# #verbs_movement.ing# by culvert",
+"the #rivername.capitalize# #rivertype.capitalize#, #verbs_noise.ing# to #placenames# and #placenames#",
+"a junction heading #compass_points# to #placenames.capitalize#",
+"a junction heading #compass_points# to #placename.capitalizes# and its #natural_feature_large#",
+"#rivername.capitalize# #roadtype# #where#",
+"the #rivername.capitalize# #roadtype.capitalize# #verbs_movement.ing# #relative_location#",
+"the #roadtype# to #placenames.capitalize# #where#",
+"#fraction# of the #rivername.capitalize# #rivertype.capitalize#"
+],
+
+"rivername":["#nouns_materials_common#", "#firstnames_all#", "#fish#", "#placenames#", "#animals_small_british#", "#outdoor_objects_small#",  ],
+
+"rivertype":["river","brook", "stream", "estuary"],
+
+"roadtype":["road", "street", "highway", "way"],
+
+
+"plantssidemove":[
+"#collective_nouns.a# of #tracksideplant.s#",
+"#tracksideplant.s#",
+"#tracksideplant.a# come on the #air_types#",
+"#tracksideplant.s#, #tracksideplant.s#",
+"#tracksideplant.s, #tracksideplant.s#, #tracksideplant.s#",
+"#tracksideplant.s# #verbs_all.ing# #relative_position# the #trackside_locations#",
+"tracksideplant.s# #verbs_movement.ing# for #british_towns.capitalizeAll#",
+"#tracksideplant.s# from #seedlocation.a#",
+"tracksideplant.s #verbs_gentle.ing# the #trackside_locations#"
+],
+
+"seedlocation":[],
+
+
+"railwaystuff": [
+"#train_track_staff.a# #verbs_movement.ing#",
+"two #train_track_staff# #relative_position# the #railway_architecture# #verbs_interaction.ing#",
+"#train_track_staff.a#'s #mealtimes# in #railway_architecture.a#",
+"#events_all.a# in #railway_architecture.a#",
+"train_track_staff.s# #outdoor_activity#"
+"train_track_staff.s# playing #indoorgame#"
+"A signal #verbs_noise.ing# #greenred#",
+"#adjectives_nationality#men building #railway_architecture.a#,
+"#collective_nouns.a# of #train_track_staff#"
+],
+
+"greenred":["green","red"],
+
+
+A signal shouting "green"letters and numbers, symbols on a sighn. 
+an abstract_noun of train_staff.
+piles of stuff....
+
+
+
+
+
+
+
+
+
 near misses, dartings-across
 people living, animals living on the tracks...
-"illegal", "hidden", "tryst"?
-A severed story, road, fgeature
-Engineering works
-infrastructure.
-in half, in fractions
+a body part stuck out wide.
+trying to touch the train's body_part
+an overhangingtree.
+"A #appropriate_person# shouts from a #crossing_place#, their #body_parts_outer# #verbs_all#ing",
+"#cross_open# a #people# holding a sign: '#verbs_all.capitalize# #imperial_locations.capitalize#'",
+"#cross_open# a #people# holding a sign: '#objects_all.s.capitalize# for my #relation.capitalize#'",
+"#cross_open# a #people# holding a sign: '#command_word.capitalize# The #materials.capitalize# #mythicalbeast.capitalize.s#'",
+"#cross_open# a #people# #verbs_all#ing #adjectives_all#ly",
+"#cross_open# two #appropriate_person.s# #verb_interaction#ing",
+"#cross_open# a #adjectives_all# #vehicles# #verbs_movement#ing full of #objects_all.s#",
+"A #events_specific# on a #adjectives_all# #crossing_place#",
+"#cross_open# a #people# #verbs_all#s like a #comparison#",
+"#cross_open# a #people# #verbs_interaction# at the train",
+"Two #people# throw a #objects_outdoor_small# across the track",
+"#two_nums#",
+"A light #verbs_noise# #colours#, #colours#",
+somebody walking beside the track (over the road)
+"#cross_open# two #people.s# #verbs_interaction#ing like #comparison.s#",
+"#cross_open# a #people# making a #shapes_all# with their hand",
+"#cross_open# somebody dressed as a #mythicalbeast#, #verbs_all#ing",
+"A junction: #compass_points#, #placenames.capitalize#",
 2 people xing across the line
-Late, in a rush, 
-Actual names when in close?
-animals verbing
 "A #people# pulls #downup# a #clothes#: #colours.a# #body_part_outer#",
+Late, in a rush,
+"view_down":[],
+fewer of "these"
+another train going x, a river vehicle, a little landscape
+
+"origin":[
+"#crossing_drama#",
+"#lost_item#",
+"#view_down#",
+"#travelling#",
+"#riverroad#",
+"#railwaystuff#",
+"#miscsidemove#",
+"#sidemoveanimals#",
+"#plantssidemove#"
+]
+}
+
+
+stuff from track grammar
+track stuff from close grammar
+- Stuff from closegrammar and delay grammar.
+more fractions and bisecting...
+an envelope of #money.s# (number)
+
+
+
+
+
+
+
+Adjectives (positive, negative, rare)
+
+Adjectives emotions (postivie and negative), adjectives materials (common and rare)
+Comparison noun - weather_types_all, celestial_body_a, celestial_body_proper
+air_typoes position under the crossing place
+current_person)_type
+
+abstract_nouns
+
+#train_track_staff#
+#railway_architecture#
+#railway_furniture#
+#railway_crossing_place#
+events_general#
+#events_specific#
+#events_rare#
+#events_all#
+containers
+clothes count and non-count
+furniture
+uncountable objects 
+train_parts
+rcp_lower and rcp_higher
+imperial locations
+natural feature small
+
+verbs noise, position, movement, extrene, interaction, gentle
+
+relative position and location
+swearwords
+symbol
+shape
+story_types
+Person_role_general
+chemistry substances
+
+plot elements
+
+
+#conujunctions#
+#prepositions#
+#punctuation#
+#hintword#
+#consonant#
+#vowel#
+#relative_position#
+#relative_location#
+#closepositional#
+#timeofday#
+#mealtimes#
+#swearwords#
+#measurements#
+#symbol#
+#shape#
+#endearment#
+#insults#
+#recent_date#
+#number_recent#
+#numbers#
+#numbers_written#
+#downup#
+#ordinal#
+#fraction#
+#months#
+#day_of_week#
+#century#
+#anyyear#
+#timespan#

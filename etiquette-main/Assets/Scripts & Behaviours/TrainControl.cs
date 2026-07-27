@@ -67,6 +67,7 @@ public class TrainControl : MonoBehaviour
         currentMiles = 0;
         rocker = GameObject.Find("Rocker").GetComponent<rockingController>();
         gtt = GameObject.Find("generator_passingtrain").GetComponent<generateTrainTunnel>();
+        currentLong = -5.53f;
     }
 
     // Update is called once per frame

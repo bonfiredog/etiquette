@@ -233,12 +233,12 @@ PrefabInstance:
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_SizeDelta.x
-      value: 10
+      value: 0.6
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_SizeDelta.y
-      value: 1
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -323,27 +323,27 @@ PrefabInstance:
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_fontSize
-      value: 0.5
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.w
-      value: 0.5975562
+      value: 0.19772187
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.x
-      value: 4.701183
+      value: 0.002209574
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.y
-      value: 0.60123825
+      value: 0.20075631
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.z
-      value: 4.698811
+      value: 0.00013366342
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -379,7 +379,7 @@ PrefabInstance:
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_fontSizeBase
-      value: 0.5
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -463,6 +463,7 @@ MonoBehaviour:
   myText: {fileID: 0}
   currentGrammarJSON: {fileID: 0}
   grammarParse: 
+  ss: {fileID: 0}
   length: 0
 --- !u!114 &123346743974899504
 MonoBehaviour:
@@ -483,3 +484,4 @@ MonoBehaviour:
   maxFontSize: 0.8
   minFontSize: 0.4
   fitIterations: 12
+  fitMargin: 0.98

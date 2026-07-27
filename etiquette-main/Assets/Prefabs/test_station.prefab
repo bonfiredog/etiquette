@@ -1225,6 +1225,11 @@ PrefabInstance:
       propertyPath: chanceOfNothing
       value: 0.196
       objectReference: {fileID: 0}
+    - target: {fileID: 2394827015080014120, guid: 1509ad5b28fe0344b83f6629b2a6def6,
+        type: 3}
+      propertyPath: prefabs.Array.size
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 5407720729710772502, guid: 1509ad5b28fe0344b83f6629b2a6def6,
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

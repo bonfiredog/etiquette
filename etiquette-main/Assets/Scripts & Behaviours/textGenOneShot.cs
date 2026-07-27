@@ -198,7 +198,7 @@ void Awake() {
         if (includeTunnel)
             result += "[tunnel_length:" + currentGrammar.Parse(yardlength) + "]";
         else
-            result += "[current_time_discrepancy:" + currentGrammar.Parse(ss.timediff.ToString()) + "]";
+            result += "[current_time_discrepancy:" + currentGrammar.Parse(Math.Abs(ss.timediff).ToString("F0")) + "]";
 
         if (includeRuralUrban && ruralUrbanOrigin != null)
             result += "[origin:" + ruralUrbanOrigin + "]";

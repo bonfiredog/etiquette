@@ -210,7 +210,7 @@ void Awake() {
              + "[current_vehicles:" + currentGrammar.Parse(ss.current_vehicles) + "]"
             + "[current_vehicles_rare:" + currentGrammar.Parse(ss.current_vehicles_rare) + "]"
             + "[current_county:"         + currentGrammar.Parse(ss.currentCounty)            + "]"
-            + "[current_time_discrepancy:" + currentGrammar.Parse(ss.timediff.ToString())    + "]";
+            + "[current_time_discrepancy:" + currentGrammar.Parse(Math.Abs(ss.timediff).ToString("F0"))    + "]";
 
         if (includeRuralUrban && ruralUrbanOrigin != null)
             result += "[origin:" + ruralUrbanOrigin + "]";

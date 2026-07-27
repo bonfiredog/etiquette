@@ -3586,6 +3586,11 @@
     "forceIncludeModules": [],
     "forceExcludeModules": [
         "AMD",
-        "NVIDIA"
+        "AR",
+        "ClusterInput",
+        "ClusterRenderer",
+        "Insights",
+        "NVIDIA",
+        "VirtualTexturing"
     ]
 }

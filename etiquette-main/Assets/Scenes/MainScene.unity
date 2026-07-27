@@ -28817,6 +28817,17 @@ PrefabInstance:
       propertyPath: m_enableVertexGradient
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6174649140810285194, guid: 6a53003c561fded46b2204fbb29ec9a1,
+        type: 3}
+      propertyPath: prefabs.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6174649140810285194, guid: 6a53003c561fded46b2204fbb29ec9a1,
+        type: 3}
+      propertyPath: 'prefabs.Array.data[10]'
+      value: 
+      objectReference: {fileID: 268361667391761261, guid: 5fb881c868585cd8d866eb3801eeaf21,
+        type: 3}
     - target: {fileID: 6597572113908820287, guid: 6a53003c561fded46b2204fbb29ec9a1,
         type: 3}
       propertyPath: m_Name

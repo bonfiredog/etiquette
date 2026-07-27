@@ -161711,7 +161711,7 @@ Material:
     - _FaceDilate: 0
     - _FaceUVSpeedX: 0
     - _FaceUVSpeedY: 0
-    - _FadeEnd: 3000
+    - _FadeEnd: 1700
     - _FadeStart: 2000
     - _GlowInner: 0.05
     - _GlowOffset: 0

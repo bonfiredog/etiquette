@@ -279,6 +279,28 @@ namespace UnityTracery {
     }
 
     /// <summary>
+    /// Appends the English possessive to the given string.
+    ///
+    /// Handles:
+    ///   ends with s    → +'        (the dogs → the dogs', heroes → heroes')
+    ///   default        → +'s       (wolf → wolf's, children → children's)
+    ///
+    /// Note that unlike PastTense, Gerund and Er, this does not split on the
+    /// first space: the possessive attaches to the end of a whole noun phrase
+    /// (the King of Spain → the King of Spain's).
+    /// </summary>
+    public static string Poss(string str) {
+      if (string.IsNullOrEmpty(str)) return str;
+
+      var lastChar = str[str.Length - 1];
+
+      // Plurals and names already ending in s take a bare apostrophe.
+      if (lastChar == 's' || lastChar == 'S') return str + "'";
+
+      return str + "'s";
+    }
+
+    /// <summary>
     /// Title-cases the given string.
     /// </summary>
     public static string TitleCase(string str) {

@@ -274,6 +274,17 @@ PrefabInstance:
       propertyPath: chanceOfNothing
       value: 0.2
       objectReference: {fileID: 0}
+    - target: {fileID: 8770653074679400472, guid: 5a7c67da2bdcd1748b2cf53bbdaa63b2,
+        type: 3}
+      propertyPath: prefabs.Array.size
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8770653074679400472, guid: 5a7c67da2bdcd1748b2cf53bbdaa63b2,
+        type: 3}
+      propertyPath: 'prefabs.Array.data[11]'
+      value: 
+      objectReference: {fileID: 268361667391761261, guid: 5fb881c868585cd8d866eb3801eeaf21,
+        type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 5567025320064689728, guid: 5a7c67da2bdcd1748b2cf53bbdaa63b2, type: 3}

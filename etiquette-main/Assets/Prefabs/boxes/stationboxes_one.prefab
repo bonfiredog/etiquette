@@ -183,7 +183,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0.002, y: 0.001}
-  m_SizeDelta: {x: 20, y: 5}
+  m_SizeDelta: {x: 50, y: 48}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &2890867518430085600
 MeshRenderer:
@@ -281,8 +281,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
-  m_fontSizeBase: 50
+  m_fontSize: 78.74756
+  m_fontSizeBase: 78.74756
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -319,7 +319,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -14.978457, y: -21.592993, z: -15.011768, w: -21.476538}
+  m_margin: {x: -0.7435579, y: -0.079574585, z: 0.03119463, w: -0.18614388}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -366,8 +366,10 @@ MonoBehaviour:
   initialText: CRATE NAME
   fontAsset: {fileID: 11400000, guid: bcfe9125851c45d3ba9ffbebc78aff2c, type: 2}
   maxFontSize: 80
-  minFontSize: 50
+  minFontSize: 40
   fitIterations: 12
+  fitMargin: 0.98
+  preventWordBreaks: 1
 --- !u!1 &7976150084080688531
 GameObject:
   m_ObjectHideFlags: 0
@@ -435,7 +437,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 4d324abf9f7b440ba870eb196b297e0b, type: 2}
+  - {fileID: 2100000, guid: 90a578f2fa68c82b78c043e118896735, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

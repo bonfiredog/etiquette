@@ -120,12 +120,12 @@ PrefabInstance:
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_SizeDelta.x
-      value: 20
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_SizeDelta.y
-      value: 5
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -215,22 +215,22 @@ PrefabInstance:
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.w
-      value: 0.49946678
+      value: 1.1266065
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.x
-      value: 29.249252
+      value: 1.5030365
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.y
-      value: 3.0084214
+      value: 1.8706834
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.z
-      value: -10.752709
+      value: -1.5052023
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -292,7 +292,7 @@ PrefabInstance:
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_HorizontalAlignment
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -366,6 +366,7 @@ MonoBehaviour:
   maxFontSize: 0.9
   minFontSize: 0.9
   fitIterations: 12
+  fitMargin: 0.98
 --- !u!114 &8265321374226661719
 MonoBehaviour:
   m_ObjectHideFlags: 0

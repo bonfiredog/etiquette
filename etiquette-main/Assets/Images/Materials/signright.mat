@@ -67,7 +67,7 @@ Material:
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _EdgeFade: 200
-    - _FadeEnd: 3000
+    - _FadeEnd: 1700
     - _FadeStart: 3000
     - _GlossMapScale: 1
     - _Glossiness: 0.5

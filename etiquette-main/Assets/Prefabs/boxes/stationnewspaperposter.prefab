@@ -233,12 +233,12 @@ PrefabInstance:
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_SizeDelta.x
-      value: 20
+      value: 0.84
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_SizeDelta.y
-      value: 5
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519596, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -335,22 +335,22 @@ PrefabInstance:
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.w
-      value: 0.49468398
+      value: 1.1206326
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.x
-      value: 29.581688
+      value: 0.83316153
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.y
-      value: 3.003004
+      value: 1.8762101
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_margin.z
-      value: -10.417965
+      value: -0.8433971
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -391,7 +391,7 @@ PrefabInstance:
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_overflowMode
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -407,7 +407,7 @@ PrefabInstance:
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
       propertyPath: m_TextWrappingMode
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519598, guid: 873c2936ae846154e80c1b10586184ab,
         type: 3}
@@ -504,5 +504,7 @@ MonoBehaviour:
   initialText: 
   fontAsset: {fileID: 11400000, guid: a29bc921a0026ef96910d1452c9beeba, type: 2}
   maxFontSize: 72
-  minFontSize: 0.6
+  minFontSize: 0.5
   fitIterations: 12
+  fitMargin: 0.98
+  preventWordBreaks: 1

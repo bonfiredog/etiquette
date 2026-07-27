@@ -149,7 +149,7 @@
   "In #train_stationroom.a#, #adjectives_all.a# #furniture#",
   "In #train_stationroom.a#, #person_generic.a# and #person_generic.a# play #indoorgame#",
   "In #train_stationroom.a#, #person_generic.a# and #person_generic.a# #verbs_interaction#",
-  "In #train_stationroom.a#, two #current_person_types# #verbs_interaction#",
+  "In #train_stationroom.a#, two #current_person_type.s# #verbs_interaction#",
   "In #train_stationroom.a#, #adjectives_all.a# #indoor_objects_small#", 
   "In #train_stationroom.a#, #train_parts.s# and #train_parts.s#",
   "#events_all.a# in #train_stationroom.a#",

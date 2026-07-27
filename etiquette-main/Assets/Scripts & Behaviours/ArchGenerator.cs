@@ -62,7 +62,7 @@ public class ArchGenerator : MonoBehaviour
         // Apply random X rotation if the spawned object is the newspaper poster
         if (spawnedObject.name.Contains("stationnewspaperposter"))
         {
-            float randomZRotation = Random.Range(-10f, 10f);
+            float randomZRotation = Random.Range(-2f, 2f);
             spawnedObject.transform.localRotation = Quaternion.Euler(0f, 0f, randomZRotation);
             spawnedObject.transform.localScale = new Vector3(0.44f,0.29f,0.6f);
             spawnedObject.transform.localPosition = new Vector3(Random.Range(-0.05f, 0.05f), Random.Range(-0.03f, 0.03f), 0);
@@ -88,14 +88,7 @@ public class ArchGenerator : MonoBehaviour
         {
 
             spawnedObject.transform.localScale = new Vector3(0.5f,0.3f,0.6f);
-            spawnedObject.transform.localPosition = new Vector3(-0.2f, -0.35f, -0.03f);
-
-        }
-
-          if (spawnedObject.name.Contains("two"))
-        {
-
-            spawnedObject.transform.localPosition = new Vector3(0.2f, -0.35f, -0.03f);
+            spawnedObject.transform.localPosition = new Vector3(0f, -0.35f, -0.03f);
 
         }
 

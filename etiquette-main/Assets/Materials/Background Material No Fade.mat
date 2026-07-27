@@ -10,13 +10,13 @@ Material:
   m_Name: Background Material No Fade
   m_Shader: {fileID: 4800000, guid: ce6b4529b344aa52587fe289cd421830, type: 3}
   m_Parent: {fileID: 2100000, guid: bdc43c5b28cf05f839da4e543793f854, type: 2}
-  m_ModifiedSerializedProperties: 0
+  m_ModifiedSerializedProperties: 16
   m_ValidKeywords: []
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
+  m_CustomRenderQueue: 2999
   stringTagMap: {}
   disabledShaderPasses: []
   m_LockedProperties: 

@@ -194,7 +194,7 @@
 
  "medicine": ["drop", "brew", "remedy", "drug", "balm", "serum", "tablet", "tonic", "ointment", "medicament", "elixir", "dose", "capsule", "bracer", "conditioner", "fillip", "cordial", "tincture", "pellet", "troche", "tisane", "dragee", "ichor", "lozenge", "pill", "calomel", "carminative"],
 
- "cooked_food": [ "pie", "cake", "fritter", "pancake", "bun", "tart", "biscuit", "soup", "roast", "stew", "casserole", "bisque", "soup", "rissole", "faggot", "bun", "pottage", "hash", "mulligan", "pastry", "kedgeree", "salad", "sausage", "bacon", "eggs", "sandwich", "turnover", "dainty", "hotpot", "curry", "crumpet", "bread", "pudding", "#appropriate_person.s# pie#", "#imperial_locations# soup", "trifle", "fool" ],
+ "cooked_food": [ "pie", "cake", "fritter", "pancake", "bun", "tart", "biscuit", "soup", "roast", "stew", "casserole", "bisque", "soup", "rissole", "faggot", "bun", "pottage", "hash", "mulligan", "pastry", "kedgeree", "salad", "sausage", "bacon", "eggs", "sandwich", "turnover", "dainty", "hotpot", "curry", "crumpet", "bread", "pudding", "#current_person_type.'s# pie#", "#imperial_locations# soup", "trifle", "fool" ],
 
  "ingredients": ["cream", "butter", "milk", "eggs", "nuts", "salt", "pepper", "curry powder", "sugar", "salt", "vanilla", "gravy", "wine"],
 

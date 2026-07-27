@@ -265,6 +265,8 @@ public float timediff;
         genmiddle = GameObject.Find("generator_middle").GetComponent<createText>();
         genback = GameObject.Find("generator_back").GetComponent<createText>();
         cc = GameObject.Find("Main Camera").GetComponent<cameraControl>();
+         timediff = tc.currentLong * 4;
+         Debug.Log("time diff:" + timediff);
 
 
 

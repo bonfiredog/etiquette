@@ -114,7 +114,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 5534914477589377168, guid: 756026f78de9dcc4f966cc2789ab6177, type: 2}
+  - {fileID: 444450901832326818, guid: a9d0290bcc4e689268ef2274a6bc9e74, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -170,8 +170,8 @@ MonoBehaviour:
     text Sample text Sample text Sample text Sample text Sample text Sample text
     Sample text Sample text Sample text '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 756026f78de9dcc4f966cc2789ab6177, type: 2}
-  m_sharedMaterial: {fileID: 5534914477589377168, guid: 756026f78de9dcc4f966cc2789ab6177,
+  m_fontAsset: {fileID: 11400000, guid: a9d0290bcc4e689268ef2274a6bc9e74, type: 2}
+  m_sharedMaterial: {fileID: 444450901832326818, guid: a9d0290bcc4e689268ef2274a6bc9e74,
     type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -579,7 +579,7 @@ PrefabInstance:
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 760651885a1e8de40ba1a1e3f6cb7236, type: 2}
+      objectReference: {fileID: 2100000, guid: 74a42b0704ffc35caab4ab1592f2ce8c, type: 2}
     - target: {fileID: 919132149155446097, guid: dcd7ebede2de7a24c983719dde20c999,
         type: 3}
       propertyPath: m_Name
