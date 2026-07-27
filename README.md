@@ -15,7 +15,7 @@
 
 - [Windows, Mac, Linux](https://bonfiredog.itch.io/bradshaws-etiquette)
 
-- Web Build (Decent machine needed, modern browser such as Chrome or Firefox, coming soon)
+- [Web Build](http://bonfiredog.co.uk/resources/etiquette) (Decent machine needed, modern browser such as Chrome or Firefox)
 
 - App (iOS and Google Play, coming soon)
 
