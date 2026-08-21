@@ -9,8 +9,8 @@
   ],
 
   "origin": [
-  "#dest#",
-  "To #dest#"
+  "#dest.allCaps#",
+  "To #dest.allCaps#"
 
   ]
 }

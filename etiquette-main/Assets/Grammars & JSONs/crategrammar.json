@@ -124,6 +124,6 @@
     "#company#<br>#advert#"
   ],
   "origin": [
-    "#result.capitalizeAll#"
+    "#result.allCaps#"
   ]
 }
