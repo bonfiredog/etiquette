@@ -3,12 +3,12 @@
 "lost_item":[
 "a lost #items#",
 "#items.a# #relative_position# the #trackside_locations#",
-"#person_role_all.a#'s #items#",
+"#person_role_all.a.'s# #items#",
 "a dropped #items#",
 "a forgotten #items#",
 "#adjectives_all.a# #items#",
 "#items.a# from a #events_specific#",
-"#adjectives_all.a# #person_role_all#'s #items#",
+"#adjectives_all.a# #person_role_all.'s# #items#",
 "#items.a# from #british_towns#",
 "items.a# from #imperial_locations.capitalizeAll#",
 "#store_word# of #uncountable_objects#",
@@ -109,6 +109,18 @@ animals verbing to/from x
 "tracksideplant.s #verbs_gentle.ing# the #trackside_locations#"
 ],
 
+a [noun
+] [adjective
+]
+[animal
+] [boyd_fluiids
+]
+whose [x
+] is that\?
+as he/she/it/they [verbs
+]
+- specific names and biographies sprinkled throughout...
+
 "seedlocation":[],
 
 
@@ -131,12 +143,34 @@ A signal shouting "green"letters and numbers, symbols on a sighn.
 an abstract_noun of train_staff.
 piles of stuff....
 
+An [x
+] bigger/smaller than its [y
+]Clouds of buddleia
+
+A cutting into [rock_type
+]  
+An open gate, a man shouting  
+Pouring bracken
+A fossil with [what?
+]uprooted [natural features
+] - what are they building? what nationalities?  
+Two children run in a sump
+Two boys beckoning, inviting
 
 
 
-
-
-
+the dsicoveryh of [what
+]  
+reunitied with [who
+]  
+A loss of [what
+]  
+an accident with [what
+]  
+an accident with [who
+]  
+an accident [where
+]
 
 
 near misses, dartings-across

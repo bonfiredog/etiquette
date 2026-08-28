@@ -31,14 +31,28 @@
     ],
 
     "closeurbanobjects":[
+        "#tools#",
+        "#outdoor_objects_small#",
+        "#containers#"
+    ],
 
+
+    "urban_nouns":[
+       "#current_vehicles#",
+       "#rooms#",
+       "#private_places#",
+        "#current_buildings#",
+        "#current_locations#"
     ],
 
     "closeurbanfixtures":[
             "#railway_architecture#",
             "#railway_furniture#",
             "#current_buildings#",
-            "#current_locations#"
+            "#current_locations#",
+            "#rooms#",
+            "#private_places#"
+ 
     ],
 
 "occurences":[
@@ -87,6 +101,55 @@
 ],
 
 "urbanlinescommon":[
+"#closeurbanfixtures.a# #adjectives_all#",
+"#closepeople.s# burning #objects_all#",
+"navvies building #railway_architecture.a#",
+"the #closeurbanfixtures# now #closeurbanfixtures.a#",
+"carrying #carried_misc_objects.a#",
+"into the #current_locations#",
+"#adjectives_nationality.a#man eating #cooked_food.a#",
+"looking like #noun_materials_all#",
+"the #body_parts_all# of #closeurbanfixtures.a#",
+"buried under #invasive.a#",
+"like the #closeurbanobjects# #verbs_all.ing#",
+"#cageanimals.a# in a cage",
+"#current_buildings.a# abandoned in #recent_date#",
+"#adverbs_all# #verbs_all.ed#",
+"collecting #collectitems#",
+"there's #closeurbanlobjects.a#",
+"there's #closeurbanfixtures.a#",
+"the #urban_nouns# the #urban_nouns#",
+"#animals_small_british# #body_fluid#",
+"using the #railway_furniture# as #furniture#",
+"so #adjectives_all#",
+"HERE WAS BORN #fullname_any.allCaps#",
+"going to #anyplace#",
+"an escaped #animals_large_empire#",
+"a pair of #animals_small_british# #verbs_interaction.ing#",
+"the #events_specific# of #closepeople# at #current_locations.a#",
+"#adjectives_all#",
+"#air_types.s# of #invasive#",
+"the #current_locations# #where#",
+"#treebush# branches hiding",
+"#treebush# branches obscuring",
+"#treebush# branches hiding",
+"#treebush# branches obscuring",
+"#treebush# branches hiding",
+"#treebush# branches obscuring",
+"#events_all.a# of #invasive.s#",
+"#fullname_any# #who#",
+"#closepeople.a# holding #carried_misc_objects.a#",
+"the #placenames# #events_specific#",
+"#events_rare.a# in #current_locations.a#",
+"(you can tell by the #urban_nouns#)",
+"the #urban_nouns# as its #urban_nouns.s#",
+"such #abstract_nouns_all#",
+"going to ##anyplace#",
+"setting off for #story_types.a#",
+"reaching #plot_elements.a#",
+"#adjectives_all# #outdoor_objects_small.s#",
+"#adjectives_all# #natural_feature_small.s#",
+"#closepeople.a# #verbs_movement.ing# #relative_position# the #current_locations#",
 "an #adjectives_generic_all# day for #closepeople.a#",
 "#road_vehicles_home# #verbs_movement.ing# on the #roadname#",
 "#roadnamefirst.capitalize# #roadname.capitalize#",
@@ -196,8 +259,8 @@
 "somebody #verbs_noise.ing#",
 "#closepeople.a# moving #indoor_objects_large.a#",
 "#current_time_discrepancy# minutes ago",
-"#adjectives_colours_common.a# face"
-
+"#adjectives_colours_common.a# face",
+"#closepeople.a# #who#"
 ],
 
 "produce":[
@@ -241,7 +304,100 @@
     "#urbanlinescommon#"
 ],
 
+"cageanimals":[
+    "#animals_air_british#",
+    "#animals_air_empire#",
+    "#animals_medium_empire#",
+    "#animals_medium_british#",
+    "#animals_small_british#",
+    "#animals_small_empire#"
+],
+
+"collectitems":[
+    "#train_parts.s#",
+    "plantsflowers_home.s#",
+    "#invasive#.s",
+    "lost #carried_misc_objects.s#",
+    "lost #indoor_objects_small.s#",
+    "#outdoor_objects_small.s#"
+],
+
+"rural_nouns":[
+    "#animals_small_british#",
+    "#outdoor_objects_small#",
+    "#invasive#",
+    "#plantsflowers_home#",
+    "#railway_furniture#",
+    "#railway_architecture#",
+    "#train_parts.s#",
+    "#train_track_staff#",
+    "#natural_feature_small#",
+    "#natural_feature_medium#",
+    "#current_vehicles#"
+],
+
+"anyplace":[
+    "#british_towns#",
+    "#counties#",
+    "#placenames#",
+    "#imperial_locations#"
+],
+
+"treebush":[
+    "oak", "ash", "elm", "yew", "privet", "cypress", "fir", "maple", "alder", "beech", "box", "buckthorn", "cedar", "cherry", "chestnut", "dogwood", "elder", "rose", "hawthorn", "bramble", "hazel", "hornbeam", "juniper", "lime", "pine", "plum", "poplar", "rowan", "spindle", "spruce", "sycamore", "walnut", "wayfaring", "whitebeam", "service", "willow"
+],
+
 "rurallinescommon":[
+"#closenaturalfixtures.a# #adjectives_all#",
+"#closepeople.s# burning #objects_all#",
+"navvies building #railway_architecture.a#",
+"the #closenaturalfixtures# now #closenaturalfixtures.a#",
+"carrying #carried_misc_objects.a#",
+"into the #current_locations#",
+"#adjectives_nationality.a#man eating #cooked_food.a#",
+"looking like #noun_materials_all#",
+"the #body_parts_all# of #closenaturalfixtures.a#",
+"buried under #invasive.a#",
+"like the #closenaturalobjects# #verbs_all.ing#",
+"#cageanimals.a# in a cage",
+"#rural_buildings_common.a# abandoned in #recent_date#",
+"#adverbs_all# #verbs_all.ed#",
+"collecting #collectitems#",
+"there's #closenaturalobjects.a#",
+"there's #closenaturalfixtures.a#",
+"the #rural_nouns# the #rural_nouns#",
+"#animals_small_british# #body_fluid#",
+"using the #railway_furniture# as #furniture#",
+"so #adjectives_all#",
+"HERE WAS BORN #fullname_any.allCaps#",
+"going to #anyplace#",
+"an escaped #animals_large_empire#",
+"a pair of #animals_small_british# #verbs_interaction.ing#",
+"the #events_specific# of #closepeople# at #current_locations.a#",
+"#adjectives_all#",
+"#air_types.s# of #invasive#",
+"the #current_locations# #where#",
+"#treebush# branches hiding",
+"#treebush# branches obscuring",
+"#treebush# branches hiding",
+"#treebush# branches obscuring",
+"#treebush# branches hiding",
+"#treebush# branches obscuring",
+"#events_all.a# of #invasive.s#",
+"#fullname_any# #who#",
+"#closepeople.a# #who#",
+"#closepeople.a# holding #carried_misc_objects.a#",
+"the #placenames# #events_specific#",
+"#events_rare.a# in #current_locations.a#",
+"(you can tell by the #rural_nouns#)",
+"the #rural_nouns# as its #rural_nouns.s#",
+"such #abstract_nouns_all#",
+"going to ##anyplace#",
+"setting off for #story_types.a#",
+"reaching #plot_elements.a#",
+"#adjectives_all# #outdoor_objects_small.s#",
+"#adjectives_all# #natural_feature_small.s#",
+"#closepeople.a# #verbs_movement.ing# #relative_position# the #current_locations#",
 "a #body_part_outer# #verbs_movement.ing# in the #crops_home#",
 "people #verbs_all.ing# in the #crops_home#",
 "somebody #adjectives_all# #relative_position# the #crops_home#",

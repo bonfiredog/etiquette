@@ -5820,6 +5820,8 @@
     "arcane",
     "awesome",
     "birthing",
+    "#verbs_all.ing#",
+    "#clothes#-less",
     "bismuth",
     "burning",
     "colossal",
@@ -11630,7 +11632,7 @@
   "bushman",
   "caboclo",
   "camp guard",
-  "charioteer",
+  "east indiaman",
   "chieftain",
   "chinaman",
   "clerk",
@@ -14901,7 +14903,7 @@
 
   "train_stationroom": [
     "attendant's office",
-    "#train_station_staff.capitalizeAll#'s Office",
+    "#train_station_staff.capitalizeAll.'s# Office",
     "#indoor_activity.capitalize# #tsr_name.capitalize#",
     "#mealtimes.capitalize# Room",
     "#plot_elements.capitalize# Room",
@@ -15417,6 +15419,8 @@
   "woodyard",
   "church",
   "coffeehouse",
+  "#adjectives_nationality# school",
+  "school for #person_roles_all#",
   "distillery",
   "emporium",
   "factory",
@@ -15426,6 +15430,8 @@
   "guildhall",
   "gymnasium",
   "haberdashery",
+      "refinery for #noun_materials_all#",
+      "mill for #noun_materials_all#",
   "hostel",
   "house",
   "inn",
@@ -15463,6 +15469,8 @@
   "almshouse",
   "asylum",
   "boardinghouse",
+      "refinery for #noun_materials_all#",
+      "mill for #noun_materials_all#",
   "casino",
   "dispensary",
   "hospice",
@@ -15818,6 +15826,7 @@
   "accession",
   "advent",
   "annexation",
+  "funeral",
   "anniversary",
   "appointment",
   "armistice",
@@ -16508,6 +16517,13 @@
         "St. Clement's Day",
         "St. Valentine's Day",
         "Twelfth Night"
+  ],
+
+  "animals_all_british":[
+    "#animals_large_british#",
+    "#animals_medium_british#",
+    "#animals_small_british#",
+    "#animals_air_british#"
   ],
 
   "seasons": [
@@ -19330,8 +19346,8 @@
   "#animals_small_empire#",
   "#animals_air_empire#",
   "#imperial_locations#",
-  "#person_role_empire#'s",
-  "#person_office_title_empire#'s"
+  "#person_role_empire.'s#",
+  "#person_office_title_empire.'s#"
 ],
 
 "imperial_ingredients_animal": [
@@ -25972,8 +25988,8 @@
   "#imperial_locations.capitalizeAll#",
   "#imperial_locations.capitalizeAll#",
   "#imperial_locations.capitalizeAll#",
-  "#person_role_empire.capitalizeAll#'s",
-  "#surnames.capitalizeAll#'s",
+  "#person_role_empire.capitalizeAll.'s#",
+  "#surnames.capitalizeAll.'s#",
   "#verbs_all.ing#"
 ],
 "invasive_types": [
@@ -26137,8 +26153,8 @@
 ],
 
 "product_inventor":[
-"#surnames#'s",
-"#colonial_surnames#'s"
+"#surnames.'s#",
+"#colonial_surnames.'s#"
 ],
 
 "product_property":[
@@ -26223,8 +26239,8 @@
 "'#names_women.capitalize#'",
 "'#precious_stones.capitalize#'",
 "'#mythicalbeasts.capitalize#'",
-"'#person_roles_all.capitalizeAll#'s #abstract_nouns_positive.capitalizeAll#",
-"'#counties.capitalizeAll#'s #abstract_nouns_positive.capitalizeAll#"
+"'#person_roles_all.capitalizeAll.'s# #abstract_nouns_positive.capitalizeAll#",
+"'#counties.capitalizeAll.'s# #abstract_nouns_positive.capitalizeAll#"
 ],
 
 "person_roles_all":[
@@ -26299,12 +26315,12 @@
   "anti-#animals_all# #product_material#",
   "#verbs_all.ing# #product_material#",
   "#mealtimes# #product_material#",
-  "#relation#'s #product_material#",
+  "#relation.'s# #product_material#",
   "#abstract_nouns_all# #product_material#",
   "#body_part_outer# #product_material#",
   "#body_part_inner# #product_material#",
   "#current_weather_types# #product_material#",
-  "#person_role_all#'s #product_material#",
+  "#person_role_all.'s# #product_material#",
   "#counties# #product_material#",
   "#product# #product_material#",
   "#events_all# #product_material#",
@@ -26313,9 +26329,9 @@
 ],
 
 "product_name_first":[
-"#product_inventor_title# #product_inventor#'s",
-"#product_inventor#'s",
-"#product_inventor# and #product_inventor#'s"
+"#product_inventor_title# #product_inventor.'s#",
+"#product_inventor.'s#",
+"#product_inventor# and #product_inventor.'s#"
 ],
 
 "product_name_second":[

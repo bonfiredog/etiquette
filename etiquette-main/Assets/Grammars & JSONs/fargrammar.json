@@ -130,6 +130,21 @@
         "#relative_location# the #atmosphere#",
         "#appropriatenouns.a# #verbs_all.ing#",
         "#appropriatenouns.a# #verbs_all.ing# #adverbs_all#",
-        "a cloud shaped like a #appropriatecomparisonnouns#"
+        "a cloud shaped like a #appropriatecomparisonnouns#",
+        "#adjectives_all# #current_timeofday#",
+        "adjectives_all# #current_season#",
+        "animals_all_british# country",
+        "in 1852",
+        "#appropriatenouns.a# #ajectives_all#",
+        "the #body_part_outer# of the #appropriatenouns#",
+        "the #verbs_all.ing# of clouds",
+        "the #current_weather_types# in the #abstract_nouns_all# of the #current_timeofday#",
+        "the #current_weather_types# #verbs_all.ing#",
+        "#current_season.'s# #abstract_noun#",
+        "#current_weather_types# like #appropriatecomparisonnouns#",
+        "#verbs_all.ing.a# #current_weather_types#"
     ]
 }
+
+
+
