@@ -138,7 +138,7 @@ public class TrainControl : MonoBehaviour
                                 ss.delayTimer -= 1 * Time.deltaTime;
 
                                 if (ss.delayTimer <= 20 && generatedtrain == false && ss.delay == "train") {
-                                    gtt.generateTT("train");
+                                    gtt.generateTT("train", 1);
                                     generatedtrain = true;
                                     ss.delay = "";
                                 }

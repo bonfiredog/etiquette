@@ -42,13 +42,13 @@ public class buttonFunctions : MonoBehaviour
       void OnButtonClick()
     {
         Debug.Log("TP Button was clicked!");
-        tpgenerator.generateTT("train");
+        tpgenerator.generateTT("train", 1);
         
     }
 
     void OnTunButtonClick() {
         Debug.Log("Tun Button was clicked!");
-        tpgenerator.generateTT("tunnel");
+        tpgenerator.generateTT("tunnel", Random.Range(1,8));
     }
 
     void OnJoltButtonClick() {

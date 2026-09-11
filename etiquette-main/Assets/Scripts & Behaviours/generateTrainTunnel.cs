@@ -64,9 +64,9 @@ void Update()
 
         var which = Random.Range(0, 100);
         if (which <= 30) {
-            generateTT("train");
+            generateTT("train", 1);
         } else {
-            generateTT("tunnel");
+            generateTT("tunnel", Random.Range(1,8));
         }
         
     } 
@@ -80,7 +80,7 @@ void Update()
 
 
 
-    public void generateTT(string type)
+    public void generateTT(string type, int length)
     {
         TextMeshPro thistextmesh = null; 
         textGenOneShot thisTextGenerator = null; 
@@ -119,7 +119,7 @@ void Update()
         thisTextGeneratorName = thisTT.transform.Find("tunnel name").GetComponent<textGenOneShot>();
         
               //Set the width of the tunnel randomly.
-        genscript.length = Random.Range(1,8);
+        genscript.length = length;
         var tunnel = thisTT.transform.Find("tunnel");
         tunnel.transform.localScale = new Vector3(5000,5000, 5000 + (1000 * genscript.length));
         thisTT.transform.Find("text").GetComponent<RectTransform>().sizeDelta = new Vector2(100 + (20 * genscript.length), 5);

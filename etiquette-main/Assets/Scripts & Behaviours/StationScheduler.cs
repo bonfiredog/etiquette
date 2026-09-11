@@ -38,6 +38,8 @@ public class StationScheduler : MonoBehaviour
     public int nextStationSpeedMod;
     public string lastStationName = "Penzance";
     public bool ending = false;
+    private generateTrainTunnel ttgen;
+    public bool tamar = false;
 
     //Appropriate Variables
     public string currentterrain = "coast";
@@ -251,6 +253,7 @@ public float timediff;
     {
         //Initial Values
         tc = GameObject.Find("trainController").GetComponent<TrainControl>();
+        ttgen = GameObject.Find("generator_passingtrain").GetComponent<generateTrainTunnel>();
         data = dataObject.GetComponent<dataTest>();
         genscript = stationgen.GetComponent<generateStation>();
         updateGrammarVariables();
@@ -394,6 +397,12 @@ public float timediff;
             tc.currentLong = nextStationLong;
             updateGrammarVariables();
             loadInitialData = true;
+        }
+
+        //TAMAR GENERATION
+        if (nextStationName == "" && milesToNextStation == 3500 && tamar == false) {
+            ttgen.generateTT("tunnel", 7);
+            tamar = true;
         }
 
         //DOCKED AT STATION

@@ -25,6 +25,7 @@
 "#tools#",
 "#containers#",
 "#cooked_food#",
+"envelope of #money.s#",
 "#outdoor_objects_small#",
 "#money#",
 "#train_parts#",
@@ -34,22 +35,92 @@
 "trackside_locations":[
 "#railway_architecture#",
 "#railway_furniture#",
-"ballast"
+"ballast",
+"#invasive.s#",
+"#natural_feature_medium#",
+"plantsflowers_home.s#",
+"#railway_crossing_place#"
+],
+
+"damage_adj": [
+    "crushed",
+    "ripped",
+    "torn",
+    "halved",
+    "broken",
+    "smashed",
+    "blasted",
+    "burnt",
+    "chipped",
+    "crushed",
+    "cut",
+    "degraded",
+    "dented",
+    "frayed",
+    "ruined",
+    "shattered",
+    "split"
+],
+
+"track_objects": [
+    "#clothes#",
+    "#tools#",
+    "#carried_misc_objects#",
+    "#indoor_objects_small#",
+    "#outdoor_objects_small#",
+    "#precious_stones#"
+],
+
+"comparison_nounsidemove":[
+"#musical_instruments#",
+"#weapons#",
+"#furniture#",
+"#precious_stones#",
+"#body_parts_all#",
+"#celestial_body_a#",
+"#natural_feature_all#",
+"#plantsflowers_home#",
+"#plantsflowers_empire#",
+"#person_roles_all#",
+"#fruits_home#",
+"#animals_large_empire#",
+"#animals_medium_empire#",
+"#animals_medium_british#",
+"#fish#",
+"#mythicalbeasts#",
+"#buildings_all#",
+"#vehicles_all#",
+"#events_all#",
+"#animals_large_british#",
+"#symbol#"
+],
+
+"speechtype":[
+    "conversation",
+    "argument",
+    "confession", 
+    "confrontation",
+    "fight",
+    "oratory", 
+    "lecture",
+    "chat"
+],
+
+"tracksideplant":[
+    "#invasive#",
+    "#plantsflowers_home#"
 ],
 
 "#store_word#":[
     "stores",
     "caches",
+    "piles",
     "siloes",
+    "dumps",
+    "mountains",
     "hoppers",
     "yards",
     "tanks"
-],
-
-"crossing_drama":[
-"#current_person_type.a# #verbs_movement.ing# across the #rcp_lower#",
-
-"#relative_position# #rcp_higher.a# #person_generic.a# #verbs_interaction.ing#"
 ],
 
 "tofrom": [
@@ -57,47 +128,156 @@
     "from"
 ],
 
+"sidemovenoun":[
+    "#track_objects#",
+    "#trackside_locations#",
+    "#animals_air_british#",
+    "#animals_small_british#",
+    "#train_track_staff#",
+    "#tracksideplant#"
+],
+
 "sidemoveanimals":[
-"#smanimal.s# #verbs_movement.ing# #tofrom# #abstract_nouns_all.a#"
-
+"#animals_air_british#",
+"#animals_small_british#"
 ],
 
-"smanimal":[
-"#animals_small_british#",
-"#animals_air_british#"
-].
+"greenred": [
+    "green",
+    "red"
+],
 
-atrain_types train on the junction
+"sidemovefood":[
+    "#animals_small_british# #body_parts_all.s#",
+    "#crops_home#",
+    "cold #cooked_food#",
+    "#damage_adj# #cooked_food#",
+    "#plantsflowers_home#",
+    "#invasives#"
+],
 
-insects travelling
-migrating
-travellers taking advantage of the tracks... where are they going? - carrying what?
-birds looking for
-a weather_type of "insects
-insects doing activities/games.
-insects on bodily "fluidss"
-animals verbing to/from x 
+"seedlocation":[
+    "#imperial_locations#",
+    "#placenames#",
+    "#british_towns#",
+    "#counties#"
+],
 
-"riverroad":[
-"the #rivername.capitalize# #rivertype.capitalize# #verbs_movement.ing# under",
-"the #rivername# #rivertype.capitalize# #verbs_movement.ing# by culvert",
-"the #rivername.capitalize# #rivertype.capitalize#, #verbs_noise.ing# to #placenames# and #placenames#",
-"a junction heading #compass_points# to #placenames.capitalize#",
-"a junction heading #compass_points# to #placename.capitalizes# and its #natural_feature_large#",
+"bonesource":[
+    "animals_small_british",
+"animals_small_british",
+"animals_small_british",
+"#person_generic#"
+],
+
+
+"vignette1":[
+"#adjectives_all.a# #outdoor_objects_large#",
+"#numbers_written# #person_generic.s# #verbs_all.ing#, #verbs_all.ing#",
+"the #current_person_type# #verbs_movement.es# across the #railway_crossing_place#",
+"#adjectives_all.a# #person_generic# #verbs_all.es# from the #railway_crossing_place#",
+"trying to touch the #train_parts#",
+"#body_part_outer# in #hisher# #body_part_outer#",
+"under an embankment #where#",
+"playing #musical_instrument.a#",
+"#adjectives_all# #person_generic.s#",
+"making #shape.a# with #hisher# #body_part_outer#",
+"#current_person_type.a# #verbs_noise.es# from the #railway_crossing_place#",
+"#hesheit# throws #items.a#",
+"in #private_place.a#",
+"sheltering from the #current_weather_types#",
+"willing #train_incidents_rare#",
+"holding a #carried_misc_objects# over the track",
+"walking since #day_of_week#",
+"#downup# the track",
+"mouthing '#words_all#, #hedging_adverbs#",
+"#adjectives_all.a# #person_generic# and their #relation#",
+"#hedging_adverbs#, #hedging_adverbs#"
+],
+
+"vignette2":[
+"#person_generic.a# #verbs_noise.ing#",
+"the bones of #bonesource#",
+"#lost_item#",
+"#indoor_activity#",
+"#outdoor_activity#",
+"#objects_all.a# in #trackside_locations#",
+"#current_person_type.a#",
+"#greenred#, #greenred#, #greenred#",
+"the #abstract_nouns_all# of #person_generic.a#",
+"#train_carriage_types.a# in a siding",
+"#damage_adj.a# #train_carriage_types#",
+"#body_part_outer.a# #verbs_movement.ed# out",
+"#plot_elements.a# in #damage_adj.a# #current_locations#",
+"#current_time_discrepancy# early or late",
+"#numbers_written# #person_generic.s# #verbs_all# in #trackside_locations.a#",
+"#current_person_type.a# #verbs_movement.ing# across the #rcp_lower#",
+"#numbers_written# #person_generic# #verbs_movement.ing# #relative_position# the line",
+"#relative_position# #rcp_higher.a# #person_generic.a# #verbs_interaction.ing#",
+"at the #railway_crossing_place#",
+"#numbers_written# #person_generic# #verbs_interaction.ing# like #comparisonnoun_sidemove.a#",
+"#train_track_staff.s# carrying #tool.s#",
+"#verbs_all.ing# #adverbs_all#",
+"#verbs_noise.ing# '#insults#' at the #train_carriage_types#",
+"mouthing '#words_all#, #hedging_adverbs#",
+"#hedging_adverbs#, #hedging_adverbs#"
+],
+
+"origin":[
+"the #hournumber#:#minutenumber# #train_types# service from #placenames.capitalizeAll#",
+"#sidemoveanimals.s# #verbs_movement.ing# in the #air_types#",
+"#collective_noun.a# of #sidemoveanimals.s#",
+    "#train_track_staff.a# #verbs_movement.ing#",
+    "two #train_track_staff# #relative_position# the #railway_architecture# #verbs_interaction.ing#",
+    "#train_track_staff.a#'s #mealtimes# in #railway_architecture.a#",
+    "#events_all.a# in #railway_architecture.a#",
+    "#events_all.a# #relative_position# #trackside_locations.a#",
+    "train_track_staff.s# #outdoor_activity#",
+    "train_track_staff.s# playing #indoorgame#",
+    "A signal #verbs_noise.ing# #greenred#",
+    "#numbers_written# #train_track_staff# in #railway_architecture.a#",
+    "#adjectives_nationality#men building #railway_architecture.a#",
+    "#collective_nouns.a# of #train_track_staff#",
+"#sidemoveanimals.s# #verbs_movement.ing# #compass_points#",
+"#sidemoveanimals.s# #verbs_movement.ing# #tofrom# #placenames.capitalizeAll#",
+"sidemoveanimals.s# #verbs_movement.ing# #tofrom# #events_all.a#",
+"#sidemoveanimal.s# looking for #noun_materials_all#",
+"#events_specific.a# #relative_position# the #trackside_locations#",
+"a #current_weather_types of #sidemoveanimals.s",
+"#hintword.a# of #speechtype.a#: '--#fragments#--",
+"#sidemoveanimal.s# feeding on #sidemovefood#",
+"#current_locations.a# #where#",
+"#adjectives_all.a# #current_vehicles# #verbs_movement.ing# full of #objects_all.s#",
+"that is #where#",
+"on #current_buildings.a#, '#product_name#'",
+"#relative_position# the #railway_crossing_place# #where#",
+"#relative_position# the #trackside_locations# #where#",
+"the #riveroad#",
+"#numbers_written# #person_generic.s# #verbs_interaction.ing# over #items.a#",
+"#sidemovenoun.a# #adjectives_all#",
+"#lost_item#",
 "#rivername.capitalize# #roadtype# #where#",
+"#store_word# of #uncountable_objects#",
 "the #rivername.capitalize# #roadtype.capitalize# #verbs_movement.ing# #relative_location#",
+"#store_word# of #ingredients#",
+"#sidemoveanimals.a.'s# #body_fluid#",
+"as #hesheit# #verbs_all.es#",
 "the #roadtype# to #placenames.capitalize# #where#",
-"#fraction# of the #rivername.capitalize# #rivertype.capitalize#"
-],
-
-"rivername":["#nouns_materials_common#", "#firstnames_all#", "#fish#", "#placenames#", "#animals_small_british#", "#outdoor_objects_small#",  ],
-
-"rivertype":["river","brook", "stream", "estuary"],
-
-"roadtype":["road", "street", "highway", "way"],
-
-
-"plantssidemove":[
+"#comparisonnoun_sidemove.s# of #invasive.s#",
+"a signal '#letters##numbers##numbers##letters#' and #symbol.a# on #adjectives_colours_common#",
+"#abstract_nouns_all.a# of #train_track_staff#",
+"#store_word.s# of #noun_materials_common#",
+"#store_word.s# of #chemistry_substances#",
+"a cutting through #natural_feature_large.a#",
+"a cutting through #natural_feature_medium.s#",
+"#vignette1#",
+"the #rivername.capitalize# #rivertype.capitalize#, #verbs_noise.ing# to #placenames# and #placenames#",
+"#vignette2#",
+"the #rivername# #rivertype.capitalize# #verbs_movement.ing# by culvert",
+"#vignette1#, #vignette2#",
+"a junction heading #compass_points# to #placename.capitalize#",
+"the #rivername.capitalize# #rivertype.capitalize# #verbs_movement.ing# under",
+"the #railway_crossing_place# #where#",
 "#collective_nouns.a# of #tracksideplant.s#",
 "#tracksideplant.s#",
 "#tracksideplant.a# come on the #air_types#",
@@ -106,194 +286,27 @@ animals verbing to/from x
 "#tracksideplant.s# #verbs_all.ing# #relative_position# the #trackside_locations#",
 "tracksideplant.s# #verbs_movement.ing# for #british_towns.capitalizeAll#",
 "#tracksideplant.s# from #seedlocation.a#",
-"tracksideplant.s #verbs_gentle.ing# the #trackside_locations#"
-],
-
-a [noun
-] [adjective
-]
-[animal
-] [boyd_fluiids
-]
-whose [x
-] is that\?
-as he/she/it/they [verbs
-]
-- specific names and biographies sprinkled throughout...
-
-"seedlocation":[],
-
-
-"railwaystuff": [
-"#train_track_staff.a# #verbs_movement.ing#",
-"two #train_track_staff# #relative_position# the #railway_architecture# #verbs_interaction.ing#",
-"#train_track_staff.a#'s #mealtimes# in #railway_architecture.a#",
-"#events_all.a# in #railway_architecture.a#",
-"train_track_staff.s# #outdoor_activity#"
-"train_track_staff.s# playing #indoorgame#"
-"A signal #verbs_noise.ing# #greenred#",
-"#adjectives_nationality#men building #railway_architecture.a#,
-"#collective_nouns.a# of #train_track_staff#"
-],
-
-"greenred":["green","red"],
-
-
-A signal shouting "green"letters and numbers, symbols on a sighn. 
-an abstract_noun of train_staff.
-piles of stuff....
-
-An [x
-] bigger/smaller than its [y
-]Clouds of buddleia
-
-A cutting into [rock_type
-]  
-An open gate, a man shouting  
-Pouring bracken
-A fossil with [what?
-]uprooted [natural features
-] - what are they building? what nationalities?  
-Two children run in a sump
-Two boys beckoning, inviting
-
-
-
-the dsicoveryh of [what
-]  
-reunitied with [who
-]  
-A loss of [what
-]  
-an accident with [what
-]  
-an accident with [who
-]  
-an accident [where
-]
-
-
-near misses, dartings-across
-people living, animals living on the tracks...
-a body part stuck out wide.
-trying to touch the train's body_part
-an overhangingtree.
-"A #appropriate_person# shouts from a #crossing_place#, their #body_parts_outer# #verbs_all#ing",
-"#cross_open# a #people# holding a sign: '#verbs_all.capitalize# #imperial_locations.capitalize#'",
-"#cross_open# a #people# holding a sign: '#objects_all.s.capitalize# for my #relation.capitalize#'",
-"#cross_open# a #people# holding a sign: '#command_word.capitalize# The #materials.capitalize# #mythicalbeast.capitalize.s#'",
-"#cross_open# a #people# #verbs_all#ing #adjectives_all#ly",
-"#cross_open# two #appropriate_person.s# #verb_interaction#ing",
-"#cross_open# a #adjectives_all# #vehicles# #verbs_movement#ing full of #objects_all.s#",
-"A #events_specific# on a #adjectives_all# #crossing_place#",
-"#cross_open# a #people# #verbs_all#s like a #comparison#",
-"#cross_open# a #people# #verbs_interaction# at the train",
-"Two #people# throw a #objects_outdoor_small# across the track",
-"#two_nums#",
-"A light #verbs_noise# #colours#, #colours#",
-somebody walking beside the track (over the road)
-"#cross_open# two #people.s# #verbs_interaction#ing like #comparison.s#",
-"#cross_open# a #people# making a #shapes_all# with their hand",
-"#cross_open# somebody dressed as a #mythicalbeast#, #verbs_all#ing",
-"A junction: #compass_points#, #placenames.capitalize#",
-2 people xing across the line
-"A #people# pulls #downup# a #clothes#: #colours.a# #body_part_outer#",
-Late, in a rush,
-"view_down":[],
-fewer of "these"
-another train going x, a river vehicle, a little landscape
-
-"origin":[
-"#crossing_drama#",
-"#lost_item#",
-"#view_down#",
-"#travelling#",
-"#riverroad#",
-"#railwaystuff#",
-"#miscsidemove#",
-"#sidemoveanimals#",
-"#plantssidemove#"
+"tracksideplant.s #verbs_gentle.ing# the #trackside_locations#",
+"#verbs_movement.ing# #plantsflowers_home#",
+"sidemoveanimals.s# living in #adjectives_generic_negative.a# #current_buildings#",
+"#verbs_all.ing.a# #tree#",
+"#objects_all.a# in #tree.a#",
+"#sidemoveanimals.s# #outdoor_activity#",
+"#damage_adj.a# #track_objects#",
+"#damage_adj.a# #tree#",
+"#damage_adj.a# #item#",
+"#fraction# of #tree.a#",
+"#adjectives_all# #natural_feature_medium.s#",
+"escaped #crops_home#",
+"escaped #invasives.s#",
+"#animals_large_british.s# #verbs_all.ing# #relative_position# #rural_locations.a#",
+"#fraction# of the #rivername.capitalize# #rivertype.capitalize#",
+"#fraction# of #current_buildings.a#",
+"#person_generic.s# walking #downup# the line, carrying #carried_misc_objects#",
+"#relative_position# the #railway_architecture#, the #current_locations#",
+"lost #adjectives_nationality.s#",
+"person_generic.s# living in #damage_adj.a# #current_buildings#"
 ]
 }
 
 
-stuff from track grammar
-track stuff from close grammar
-- Stuff from closegrammar and delay grammar.
-more fractions and bisecting...
-an envelope of #money.s# (number)
-
-
-
-
-
-
-
-Adjectives (positive, negative, rare)
-
-Adjectives emotions (postivie and negative), adjectives materials (common and rare)
-Comparison noun - weather_types_all, celestial_body_a, celestial_body_proper
-air_typoes position under the crossing place
-current_person)_type
-
-abstract_nouns
-
-#train_track_staff#
-#railway_architecture#
-#railway_furniture#
-#railway_crossing_place#
-events_general#
-#events_specific#
-#events_rare#
-#events_all#
-containers
-clothes count and non-count
-furniture
-uncountable objects 
-train_parts
-rcp_lower and rcp_higher
-imperial locations
-natural feature small
-
-verbs noise, position, movement, extrene, interaction, gentle
-
-relative position and location
-swearwords
-symbol
-shape
-story_types
-Person_role_general
-chemistry substances
-
-plot elements
-
-
-#conujunctions#
-#prepositions#
-#punctuation#
-#hintword#
-#consonant#
-#vowel#
-#relative_position#
-#relative_location#
-#closepositional#
-#timeofday#
-#mealtimes#
-#swearwords#
-#measurements#
-#symbol#
-#shape#
-#endearment#
-#insults#
-#recent_date#
-#number_recent#
-#numbers#
-#numbers_written#
-#downup#
-#ordinal#
-#fraction#
-#months#
-#day_of_week#
-#century#
-#anyyear#
-#timespan#

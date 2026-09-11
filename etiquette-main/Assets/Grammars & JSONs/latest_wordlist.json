@@ -11882,6 +11882,7 @@
   "dunner",
   "eremite",
   "excavator",
+  "recursionist",
   "excursionist",
   "falconer",
   "farmer",
@@ -15381,6 +15382,13 @@
   "villa",
   "watchtower"
 ],
+
+"natural_feature_all":[
+  "#natural_feature_large#",
+  "#natural_feature_medium#",
+  "#natural_feature_small#"
+],
+
 "town_buildings_common": [
   "abattoir",
   "academy",
@@ -16541,7 +16549,8 @@
     "east",
     "easterly",
     "eastward",
-    "upward",
+    "upline",
+    "downline",
     "north",
     "northeast",
     "northerly",
@@ -18353,7 +18362,9 @@
   "boulevard",
   "capital",
   "city",
-  "metropolis",
+  "plaza",
+  "street",
+  "avenue",
   "parade ground"
 ],
 "coastal_locations": [
@@ -25562,6 +25573,85 @@
 "#animals_medium_british#"
 ],
 
+"hournumber":[
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+],
+
+"minutenumber":[
+"01",
+"02",
+"03",
+"04",
+"05",
+"06",
+"07",
+"08",
+"09",
+"10",
+"11",
+"12",
+"13",
+"14",
+"15",
+"16",
+"17",
+"18",
+"19",
+"20",
+"21",
+"22",
+"23",
+"24",
+"25",
+"26",
+"27",
+"28",
+"29",
+"30",
+"31",
+"32",
+"33",
+"34",
+"35",
+"36",
+"37",
+"38",
+"39",
+"40",
+"41",
+"42",
+"43",
+"44",
+"45",
+"46",
+"47",
+"48",
+"49",
+"50",
+"51",
+"52",
+"53",
+"54",
+"55",
+"56",
+"57",
+"58",
+"59",
+"00"
+],
+
 "fullname_any": [
   "#names_men.capitalize# #surnames.capitalize#",
   "#names_women.capitalize# #surnames.capitalize#"
@@ -26332,6 +26422,11 @@
 "#product_inventor_title# #product_inventor.'s#",
 "#product_inventor.'s#",
 "#product_inventor# and #product_inventor.'s#"
+],
+
+"places_all":[
+  "#placenames#",
+  "#british_towns#"
 ],
 
 "product_name_second":[
@@ -35962,5 +36057,93 @@
       "the river peaceably",
       "the men must",
       "the low lovel station"
-    ]
+    ],
+
+    "hesheit":[
+      "he","she","it","they"
+    ],
+
+    "hisher":[
+      "his", "her", "its", "their"
+    ],
+
+    "riverroad":[
+      "the #rivername# #rivertype#",
+      "the #placenames# road",
+      "#placenames# street",
+      "the #british_towns# road",
+      "#british_towns# street",
+      "the #roadadj#way",
+      "river #rivername#",
+      "mouth of the #rivername#",
+      "#rivername#",
+      "#verbs_all.ing#",
+      "#fish#",
+      "#animals_large_british#",
+      "#weapons#"  
+    ],
+    
+
+    "roadadj":[
+  "#adjectives_colours_common#",
+  "#verbs_movement.ing#",
+  "#adjectives_temperature#",
+  "#noun_materials_common#",
+  "#weather_types_all#",
+  "#tools#"
+    ],
+
+    "rivername":[
+      "#vowel##consonant##vowel#",
+      "#consonant##vowel##consonant##vowel#",
+      "#vowel##consonant##consonant#",
+      "#consonant##vowel##consonstents#",
+      "#placenames#",
+      "#plantparts#",
+      "#nouns_materials_common#",
+      "#surnames#",
+      "#outdoor_objects_small#",
+      "#nouns_materials_common#"
+    ],
+
+    "rivertype": [
+      "river",
+      "brook",
+      "stream",
+      "estuary"
+    ],
+
+ "tree": [
+  "alder",
+  "ash",
+  "aspen",
+  "beech",
+  "birch",
+  "blackthorn",
+  "cherry",
+  "chestnut",
+  "elder",
+  "elm",
+  "fir",
+  "hawthorn",
+  "hazel",
+  "holly",
+  "hornbeam",
+  "juniper",
+  "laburnum",
+  "larch",
+  "lime",
+  "linden",
+  "maple",
+  "oak",
+  "poplar",
+  "rowan",
+  "sycamore",
+  "whitebeam",
+  "wild service",
+  "willow",
+  "yew"
+]
+
+
 }

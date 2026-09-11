@@ -11,7 +11,9 @@
 ],
 
 "minorevent": [
-"#train_incidents_common.a#"
+"#train_incidents_common.a#",
+"they are building a new #railway_architecture#",
+"#adjectives_nationality#men build a new #railway_architecture#"
 ],
 
 "minordesc": [
@@ -52,7 +54,7 @@
 "#train_track_staff.a# #verbs_interaction#s the #railway_furniture#",
 "#train_track_staff.s# #verbs_noise.ing#",
 "#train_track_staff.a# #verbs_movement.ing#",
-"like a #story_types#",
+"like #story_types.a#",
 "#animals_large_british# without its #body_part_outer#",
 "like a scene from #imperial_locations.capitalizeAll#",
 "a broken #outdoor_objects_large#",
