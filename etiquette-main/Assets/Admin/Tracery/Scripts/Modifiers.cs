@@ -200,6 +200,75 @@ namespace UnityTracery {
     }
 
     /// <summary>
+/// Irregular present-tense (3rd person singular) verb forms.
+/// Checked before any rule-based logic in PresentTense.
+/// </summary>
+private static readonly Dictionary<string, string> irregular_present_tense =
+    new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
+        { "be",    "is"   },
+        { "have",  "has"  },
+        { "do",    "does" }, // also matches the generic -o rule below, listed for clarity
+    };
+
+/// <summary>
+/// Converts a verb to its 3rd-person-singular present tense form
+/// (i.e. the "he/she/it ___s" form used in present continuous / simple present).
+///
+/// Handles:
+///   irregulars     → be → is, have → has        (checked first)
+///   consonant + y  → -ies    (carry → carries, cry → cries)
+///   vowel + y      → -s      (play → plays, say → says)
+///   s, x, z        → -es     (pass → passes, fix → fixes, buzz → buzzes)
+///   ch, sh         → -es     (watch → watches, wish → wishes)
+///   other -h       → -s      (n/a for most verbs, but kept for consistency)
+///   -o             → -es     (go → goes, echo → echoes, do → does)
+///   default        → -s      (run → runs, jump → jumps)
+/// </summary>
+public static string PresentTense(string str) {
+  if (string.IsNullOrEmpty(str)) return str;
+
+  var rest  = "";
+  var index = str.IndexOf(' ');
+  if (index > 0) {
+    rest = str.Substring(index);
+    str  = str.Substring(0, index);
+  }
+
+  if (irregular_present_tense.TryGetValue(str, out var irregular))
+    return irregular + rest;
+
+  var lastChar         = str[str.Length - 1];
+  var secondToLastChar = str.Length > 1 ? str[str.Length - 2] : '\0';
+
+  switch (lastChar) {
+    case 'y':
+      // plays, says → +s ;  carries, cries → -y +ies
+      return (IsVowel(secondToLastChar)
+          ? str + "s"
+          : str.Substring(0, str.Length - 1) + "ies") + rest;
+
+    case 's':
+    case 'x':
+    case 'z':
+      // passes, fixes, buzzes
+      return str + "es" + rest;
+
+    case 'h':
+      // watches, wishes → +es ; other -h → +s
+      return ((secondToLastChar == 'c' || secondToLastChar == 's')
+          ? str + "es"
+          : str + "s") + rest;
+
+    case 'o':
+      // goes, does, echoes
+      return str + "es" + rest;
+
+    default:
+      return str + "s" + rest;
+  }
+}
+
+    /// <summary>
     /// Pluralises the given string.
     ///
     /// Irregular forms are resolved first via a lookup table, covering:
