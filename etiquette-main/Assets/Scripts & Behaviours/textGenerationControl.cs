@@ -27,8 +27,10 @@ public class textGenerationControl : MonoBehaviour
     private string wordListToParse;
     public string grammarParse;
 
+    private tunnelController tcont;
     private StationScheduler ss;
     private timeControl tc;
+    private float yardlength;
 
     // Shared cache across all instances — grammar only needs to be built once per name.
     private static Dictionary<string, TraceryGrammar> grammarCache = new Dictionary<string, TraceryGrammar>();
@@ -133,6 +135,11 @@ void Awake() {
             Debug.LogError($"[textGenerationControl] Failed to parse grammar '{grammarName}': {e.Message}");
             Debug.LogError($"Offending string: {finalGrammarString}");
         }
+
+        if (gameObject.name == "tunnel name") {
+            tcont = gameObject.GetComponentInParent<tunnelController>();
+            yardlength = tcont.tunnellength * 20;
+        }
     }
 
 
@@ -211,6 +218,10 @@ void Awake() {
             + "[current_vehicles_rare:" + currentGrammar.Parse(ss.current_vehicles_rare) + "]"
             + "[current_county:"         + currentGrammar.Parse(ss.currentCounty)            + "]"
             + "[current_time_discrepancy:" + currentGrammar.Parse(Math.Abs(ss.timediff).ToString("F0"))    + "]";
+        
+        if (gameObject.name == "tunnel name") {
+         result += "[tunnel_length:" + currentGrammar.Parse((yardlength).ToString("F0")) + "]";
+        }
 
         if (includeRuralUrban && ruralUrbanOrigin != null)
             result += "[origin:" + ruralUrbanOrigin + "]";

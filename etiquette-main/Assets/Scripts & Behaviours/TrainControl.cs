@@ -48,6 +48,11 @@ public class TrainControl : MonoBehaviour
     public createText delaytext;
     public GameObject delayobj;
     public bool generatedtrain = false;
+
+
+
+private static readonly string[] fadeTags = { "frontgen", "middlegen", "backgen", "sidegen" };
+
  
     
 
@@ -150,11 +155,13 @@ public class TrainControl : MonoBehaviour
                                 //When it's finished, create a delay object some random distance from the camera, with randomly generated text from the special delay grammar.
                                 delaying = false;
                                 rocker.SuddenJolt();
-                                ss.deleteTexts();
+                                //ss.deleteTexts();
                                 generatedtrain = false;
                                 if (ss.delay == "accident") {
+                                FadeObjectsInZRange(-7000,-3046);
                                 GameObject delayobject = Instantiate(delayobj, new Vector3(1156, -387, -7000), Quaternion.Euler(0, 90, 0));
-delayobject.transform.localScale = new Vector3(15, 15, 15);
+                                Debug.Log($"have instantiated {delayobj}");
+                                delayobject.transform.localScale = new Vector3(15, 15, 15);
                                 }
 
 
@@ -192,4 +199,116 @@ delayobject.transform.localScale = new Vector3(15, 15, 15);
         float decelerationRate = (trainspeed * trainspeed) / (2 * remainingDistance - stoppingDistance);
         return decelerationRate;
     }
+
+
+public void FadeObjectsInZRange(float zMin, float zMax, float fadeDuration = 1f)
+{
+    if (zMin > zMax) (zMin, zMax) = (zMax, zMin);
+
+    List<GameObject> toFade = new List<GameObject>();
+
+    // Unity 2023+: FindObjectsByType<Transform>(FindObjectsSortMode.None)
+    Transform[] all = FindObjectsOfType<Transform>();
+
+    foreach (Transform t in all)
+    {
+        if (!NameMatchesFadeTag(t.name)) continue;
+
+        float z = t.position.z;
+        if (z >= zMin && z <= zMax)
+            toFade.Add(t.gameObject);
+    }
+
+    foreach (GameObject go in toFade)
+        StartCoroutine(FadeOutRoutine(go, fadeDuration));
 }
+
+private bool NameMatchesFadeTag(string objName)
+{
+    foreach (string tag in fadeTags)
+    {
+        if (objName.StartsWith(tag, System.StringComparison.OrdinalIgnoreCase))
+            return true;
+    }
+    return false;
+}
+
+private IEnumerator FadeOutRoutine(GameObject go, float duration)
+{
+    SpriteRenderer[] sprites = go.GetComponentsInChildren<SpriteRenderer>();
+    Renderer[] renderers = go.GetComponentsInChildren<Renderer>();
+
+    Color[] spriteStart = new Color[sprites.Length];
+    for (int i = 0; i < sprites.Length; i++) spriteStart[i] = sprites[i].color;
+
+    List<Material> mats = new List<Material>();
+    List<string> props = new List<string>();
+    List<bool> isFloat = new List<bool>();
+    List<Color> startColor = new List<Color>();
+    List<float> startFloat = new List<float>();
+
+    foreach (Renderer r in renderers)
+    {
+        if (r is SpriteRenderer) continue;
+        foreach (Material m in r.materials) // per-object instances
+        {
+            if (m.HasProperty("_Opacity"))          // your ZWindowTextSide shader
+            {
+                mats.Add(m); props.Add("_Opacity"); isFloat.Add(true);
+                startFloat.Add(m.GetFloat("_Opacity")); startColor.Add(Color.white);
+            }
+            else if (m.HasProperty("_BaseColor") || m.HasProperty("_Color"))
+            {
+                string p = m.HasProperty("_BaseColor") ? "_BaseColor" : "_Color";
+                mats.Add(m); props.Add(p); isFloat.Add(false);
+                startFloat.Add(0f); startColor.Add(m.GetColor(p));
+            }
+        }
+    }
+
+    float t = 0f;
+    while (t < duration)
+    {
+        t += Time.deltaTime;
+        float k = Mathf.Clamp01(t / duration);
+
+        for (int i = 0; i < sprites.Length; i++)
+        {
+            if (sprites[i] == null) continue;
+            Color c = spriteStart[i];
+            c.a = Mathf.Lerp(spriteStart[i].a, 0f, k);
+            sprites[i].color = c;
+        }
+
+        for (int i = 0; i < mats.Count; i++)
+        {
+            if (mats[i] == null) continue;
+            if (isFloat[i])
+                mats[i].SetFloat(props[i], Mathf.Lerp(startFloat[i], 0f, k));
+            else
+            {
+                Color c = startColor[i];
+                c.a = Mathf.Lerp(startColor[i].a, 0f, k);
+                mats[i].SetColor(props[i], c);
+            }
+        }
+
+        yield return null;
+    }
+
+    // Force fully transparent at the end
+    for (int i = 0; i < sprites.Length; i++)
+        if (sprites[i] != null) { Color c = sprites[i].color; c.a = 0f; sprites[i].color = c; }
+    for (int i = 0; i < mats.Count; i++)
+    {
+        if (mats[i] == null) continue;
+        if (isFloat[i]) mats[i].SetFloat(props[i], 0f);
+        else { Color c = mats[i].GetColor(props[i]); c.a = 0f; mats[i].SetColor(props[i], c); }
+    }
+
+    // Optional: go.SetActive(false);
+}
+}
+
+
+

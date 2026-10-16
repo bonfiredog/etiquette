@@ -12,6 +12,10 @@ public class tunnelController : MonoBehaviour
     private rockingController rocker;
     private cameraControl cam;
     private bool rocked = false;
+    private Transform leftSide;
+    private Vector3 backEnd;
+    private float edgeZ;
+    public float tunnellength;
 
     // Start is called before the first frame update
     void Start()
@@ -20,6 +24,7 @@ public class tunnelController : MonoBehaviour
         tc = GameObject.Find("trainController").GetComponent<TrainControl>();
         rocker = GameObject.Find("Rocker").GetComponent<rockingController>();
         cam = GameObject.Find("Main Camera").GetComponent<cameraControl>();
+        leftSide = transform.Find("trainmass/leftSide"); 
     }
 
     // Update is called once per frame
@@ -30,12 +35,15 @@ public class tunnelController : MonoBehaviour
             //Set the speed as a percentage of the train's current speed.
             speed = (topspeed / tc.trainTopSpeed) * tc.trainCurrentSpeed;
             speed = Mathf.Clamp(speed, 0, topspeed);
+             
         } else
         {
+             
             speed = topspeed;
-            if (transform.position.z >= 840.0f && rocked == false) {
-                rocker.SuddenJolt(rocker.suddenJoltStrength * 1.9f);
-                cam.PushBackIntoCabin(); 
+            if (leftSide.position.z >= 840.0f && rocked == false) {
+                Debug.Log("just reached 840!");
+                rocker.SuddenJolt(rocker.suddenJoltStrength * 2.9f);
+                //cam.PushBackIntoCabin(); 
                 rocked = true;            
             }
         }

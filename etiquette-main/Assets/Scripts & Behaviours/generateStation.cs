@@ -101,8 +101,8 @@ public class generateStation : MonoBehaviour
         // Scale the flagging and awning rect transforms.
         if (size > 1)
         {
-            flagging.sizeDelta = new Vector2(170 * size, 5);
-            awning.sizeDelta   = new Vector2(170 * size, 5);
+            flagging.sizeDelta = new Vector2(160 * size, 5);
+            awning.sizeDelta   = new Vector2(160 * size, 5);
         }
         else
         {
@@ -139,6 +139,10 @@ public class generateStation : MonoBehaviour
             thisArch.transform.localRotation = Quaternion.Euler(0f, 90f, 0f);
             thisArch.transform.localPosition += new Vector3(0, 0, moveAmount * m);
         }
+
+        //Scale the backface
+        var backface = thisStation.transform.Find("backface");
+        backface.localScale = new Vector3(1,400, 210 * size);
     }
 
 }

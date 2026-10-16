@@ -401,7 +401,7 @@ public float timediff;
 
         //TAMAR GENERATION
         if (nextStationName == "" && milesToNextStation == 3500 && tamar == false) {
-            ttgen.generateTT("tunnel", 7);
+            ttgen.generateTT("tunnel", 30);
             tamar = true;
         }
 
@@ -952,6 +952,4 @@ if (autoDelay == false) {
 
             }
 
-
 }
-

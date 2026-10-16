@@ -40,7 +40,7 @@
     ],
     "length": [
       "",
-      "#tunnellength# yards"
+      "#tunnel_length# yards"
     ],
     "origin": ["#tunnelname.allCaps#<br><br>#construct_date.allCaps#<br><br>#length.capitalize#<br><br>#legend.capitalize#"]
     }

@@ -192,9 +192,9 @@ private ObjectPool<GameObject> _pool;
 
                     //Make sure the grammars are correct for each one, and generate some text. 
                     thisTextGenerator1.setGrammarForObject(grammarNameFront, textgen);
-thisTextGenerator1.generateTextFromGrammar(thistextmesh1, ss);
-thisTextGenerator2.setGrammarForObject(grammarNameBack, textgen);
-thisTextGenerator2.generateTextFromGrammar(thistextmesh2, ss);
+                    thisTextGenerator1.generateTextFromGrammar(thistextmesh1, ss);
+                    thisTextGenerator2.setGrammarForObject(grammarNameBack, textgen);
+                    thisTextGenerator2.generateTextFromGrammar(thistextmesh2, ss);
 
                     //Assign a speed and fontSize, based on the generator, to the text object.
                     var thistextscript = thistext.gameObject.GetComponent<textControllerSide>();
@@ -217,6 +217,8 @@ thisTextGenerator2.generateTextFromGrammar(thistextmesh2, ss);
                     thistextscript.speed = assignedSpeed;
                     thistextscript.topspeed = assignedSpeed;
                     thistextscript.onRelease = () => _pool.Release(thistext); // add this line
+
+                    
                    
                     //Set its position to the generator.
                     var thistextrect = thistext.GetComponent<RectTransform>();
@@ -233,7 +235,7 @@ thisTextGenerator2.generateTextFromGrammar(thistextmesh2, ss);
 
                     //Make sure the grammars are correct for each one, and generate some text. 
                     thisTextGenerator.setGrammarForObject(grammarNameFront, textgen);
-thisTextGenerator.generateTextFromGrammar(thistextmesh, ss);
+                    thisTextGenerator.generateTextFromGrammar(thistextmesh, ss);
                      thistextmesh.fontSize = Random.Range(fontSizeLowerBound, fontSizeUpperBound);
                    
                     }

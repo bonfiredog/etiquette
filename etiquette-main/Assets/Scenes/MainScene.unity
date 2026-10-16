@@ -93,8 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 81479c797627ad1449ad7fd813e8d7e9,
-    type: 2}
+  m_LightingDataAsset: {fileID: 0}
   m_LightingSettings: {fileID: 0}
 --- !u!196 &4
 NavMeshSettings:
@@ -1468,8 +1467,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 745d7a5e52c06b54ca3a724f15247b79, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerMin: 45
-  timerMax: 120
+  timerMin: 25
+  timerMax: 90
   myTag: fargen
   textgen: {fileID: 2056372327}
   assignedSpeed: 180
@@ -1484,7 +1483,7 @@ MonoBehaviour:
   yPosUpperBound: 1624
   fc: {fileID: 2083337607}
   timer: 0
-  timerMulti: 3
+  timerMulti: 1
   showGrammar: 0
   generateAtStart: 0
   numbertoGenerate: 0
@@ -1978,11 +1977,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6399391411232519584, guid: 38790fbb5cfc42243937e17ab09e127c,
-        type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 38790fbb5cfc42243937e17ab09e127c, type: 3}
 --- !u!1 &123352551
 GameObject:
@@ -2578,8 +2573,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 745d7a5e52c06b54ca3a724f15247b79, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerMin: 30
-  timerMax: 75
+  timerMin: 10
+  timerMax: 25
   myTag: backgen
   textgen: {fileID: 2056372327}
   assignedSpeed: 230
@@ -2594,7 +2589,7 @@ MonoBehaviour:
   yPosUpperBound: 2733
   fc: {fileID: 2083337607}
   timer: 0
-  timerMulti: 3
+  timerMulti: 1
   showGrammar: 0
   generateAtStart: 1
   numbertoGenerate: 2
@@ -3615,7 +3610,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &312134480
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3629,7 +3624,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerMin: 20
-  timerMax: 60
+  timerMax: 40
   myTag: sidegen
   textgen: {fileID: 2056372327}
   assignedSpeed: 1000
@@ -3644,7 +3639,7 @@ MonoBehaviour:
   yPosUpperBound: 150
   fc: {fileID: 2083337607}
   timer: 20
-  timerMulti: 25
+  timerMulti: 1
   showGrammar: 0
   generateAtStart: 0
   numbertoGenerate: 0
@@ -5070,7 +5065,6 @@ GameObject:
   - component: {fileID: 454568740}
   - component: {fileID: 454568739}
   - component: {fileID: 454568738}
-  - component: {fileID: 454568742}
   m_Layer: 0
   m_Name: cameramask
   m_TagString: Untagged
@@ -5170,28 +5164,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 963194228}
   m_LocalEulerAnglesHint: {x: 0, y: 270, z: 0}
---- !u!114 &454568742
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 454568737}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 450065921433e0a489bdaaeb1d04afe4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TextOpacityController
-  monitoredTags:
-  - close1text
-  - close2text
-  - middletext
-  - backtext
-  - below
-  - sidetext
-  stationTag: station
-  updateInterval: 1
-  fadeDuration: 0.2
 --- !u!1 &484068523
 GameObject:
   m_ObjectHideFlags: 0
@@ -8838,8 +8810,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 745d7a5e52c06b54ca3a724f15247b79, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerMin: 5
-  timerMax: 30
+  timerMin: 2
+  timerMax: 8
   myTag: frontgen
   textgen: {fileID: 2056372327}
   assignedSpeed: 800
@@ -10444,7 +10416,7 @@ MonoBehaviour:
   hasGenNonStopStation: 0
   nextStationDelayTimer: 0
   delayTimer: 0
-  delayObject: {fileID: 1741245197932575073, guid: 73dd3a9ab7a79834fb58537a4b285813,
+  delayObject: {fileID: 5377013708411105777, guid: 73dd3a9ab7a79834fb58537a4b285813,
     type: 3}
   dataObject: {fileID: 1236570048}
   currentUrbanDensity: 0
@@ -10454,6 +10426,7 @@ MonoBehaviour:
   nextStationSpeedMod: 0
   lastStationName: Penzance
   ending: 0
+  tamar: 0
   currentterrain: coast
   stationlast: Penzance
   currentCounty: Cornwall
@@ -11869,7 +11842,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 454568741}
-  m_Father: {fileID: 1916571814}
+  m_Father: {fileID: 1097692013}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!114 &963194229
 MonoBehaviour:
@@ -12504,8 +12477,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 745d7a5e52c06b54ca3a724f15247b79, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerMin: 10
-  timerMax: 45
+  timerMin: 5
+  timerMax: 12
   myTag: middlegen
   textgen: {fileID: 2056372327}
   assignedSpeed: 300
@@ -12520,7 +12493,7 @@ MonoBehaviour:
   yPosUpperBound: 800
   fc: {fileID: 2083337607}
   timer: 0
-  timerMulti: 3
+  timerMulti: 1
   showGrammar: 0
   generateAtStart: 1
   numbertoGenerate: 2
@@ -13159,6 +13132,38 @@ Transform:
   - {fileID: 945074628}
   - {fileID: 678785401}
   m_Father: {fileID: 1709347926}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1097692012
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1097692013}
+  m_Layer: 0
+  m_Name: CameraRockPivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1097692013
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1097692012}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 963194228}
+  m_Father: {fileID: 1916571814}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1102267462
 GameObject:
@@ -17542,7 +17547,7 @@ PrefabInstance:
     - target: {fileID: 6399391411232519584, guid: 88bfd17626aa60e4db8658263f06a3fe,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6399391411232519584, guid: 88bfd17626aa60e4db8658263f06a3fe,
         type: 3}
@@ -17789,7 +17794,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2982485160e8c714ea21f5b26a2b8372, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  myText: {fileID: 0}
+  myText: {fileID: 272970203}
 --- !u!222 &1510492509
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -19234,7 +19239,7 @@ Transform:
   m_GameObject: {fileID: 1631200996}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 500, y: -183.08533, z: -3000}
+  m_LocalPosition: {x: 1040, y: -183.08533, z: -3000}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19252,8 +19257,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 745d7a5e52c06b54ca3a724f15247b79, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerMin: 5
-  timerMax: 30
+  timerMin: 2
+  timerMax: 8
   myTag: frontgen
   textgen: {fileID: 2056372327}
   assignedSpeed: 800
@@ -19268,7 +19273,7 @@ MonoBehaviour:
   yPosUpperBound: -468
   fc: {fileID: 2083337607}
   timer: 5
-  timerMulti: 3
+  timerMulti: 1
   showGrammar: 0
   generateAtStart: 1
   numbertoGenerate: 3
@@ -24729,9 +24734,20 @@ MonoBehaviour:
   suddenJoltJiggleFrequency: 8
   suddenJoltJiggleDamping: 0.1
   suddenJoltJiggleDuration: 2
-  suddenJoltJiggleAmplitude: 50
+  suddenJoltMinInterval: 20
+  suddenJoltMaxInterval: 120
   tcObj: {fileID: 68817733}
   cameraObj: {fileID: 963194225}
+  enableCameraCounterMotion: 1
+  cameraRockTarget: {fileID: 1097692013}
+  cameraCounterMultiplier: 0.5
+  cameraSuddenJoltBoost: 1
+  enableCameraRotationKick: 1
+  kickPitchPerUnit: 0.5
+  kickRollPerUnit: 0.5
+  kickYawPerUnit: 0.5
+  maxKickDegrees: 3
+  kickAxisSigns: {x: 1, y: 1, z: 1}
 --- !u!4 &1916571814
 Transform:
   m_ObjectHideFlags: 0
@@ -24750,7 +24766,7 @@ Transform:
   - {fileID: 1409222492}
   - {fileID: 970563570}
   - {fileID: 1362108804}
-  - {fileID: 963194228}
+  - {fileID: 1097692013}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1919063654
@@ -26986,6 +27002,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2083337609}
   - component: {fileID: 2083337608}
+  - component: {fileID: 2083337610}
   m_Layer: 0
   m_Name: fontController
   m_TagString: Untagged
@@ -27033,6 +27050,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1677876990}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2083337610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2083337607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 450065921433e0a489bdaaeb1d04afe4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextOpacityController
+  monitoredTags:
+  - sidegen
+  stationTag: station
+  updateInterval: 0.05
+  fadeDuration: 0.2
 --- !u!1 &2095352002
 GameObject:
   m_ObjectHideFlags: 0

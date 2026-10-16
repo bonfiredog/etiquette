@@ -25,7 +25,7 @@ public class generateTrainTunnel : MonoBehaviour
     private StationScheduler ss;
     private string toGen;
     GameObject thisTT;
-    public textGenOneShot genscript;
+    public textGenerationControl genscript;
    
 
     // Start is called before the first frame update
@@ -84,7 +84,7 @@ void Update()
     {
         TextMeshPro thistextmesh = null; 
         textGenOneShot thisTextGenerator = null; 
-        textGenOneShot thisTextGeneratorName = null;
+        textGenerationControl thisTextGeneratorName = null;
 
         Debug.Log("Generating a " + type + "! ================================|");
         if (type == "train") {
@@ -108,7 +108,10 @@ void Update()
   
         
         thisTT = Instantiate(genObjectTunnel);
-        genscript = thisTT.transform.Find("tunnel name").GetComponent<textGenOneShot>();
+        var thistunnelcontrolscript = thisTT.GetComponent<tunnelController>();
+        thistunnelcontrolscript.tunnellength = length;
+        
+        genscript = thisTT.transform.Find("tunnel name").GetComponent<textGenerationControl>();
         var correctGrammar = type + "grammar";
         var correctGrammarTunnelName = "tunnelnamegrammar";
                 
@@ -116,15 +119,17 @@ void Update()
         thisTextGenerator = thisTT.transform.Find("text").GetComponent<textGenOneShot>();
 
         var thistextmeshname = thisTT.transform.Find("tunnel name").GetComponent<TextMeshPro>();
-        thisTextGeneratorName = thisTT.transform.Find("tunnel name").GetComponent<textGenOneShot>();
+        thisTextGeneratorName = thisTT.transform.Find("tunnel name").GetComponent<textGenerationControl>();
         
               //Set the width of the tunnel randomly.
-        genscript.length = length;
+        
         var tunnel = thisTT.transform.Find("tunnel");
-        tunnel.transform.localScale = new Vector3(5000,5000, 5000 + (1000 * genscript.length));
-        thisTT.transform.Find("text").GetComponent<RectTransform>().sizeDelta = new Vector2(100 + (20 * genscript.length), 5);
+        var tunnelflip = thisTT.transform.Find("tunnelflip");
+        tunnel.transform.localScale = new Vector3(5000,5000, (5000 * length));
+        tunnelflip.transform.localScale = tunnel.transform.localScale;
+        thisTT.transform.Find("text").GetComponent<RectTransform>().sizeDelta = new Vector2((100 * length), 5);
         Vector3 currenttnpos = thisTT.transform.Find("tunnel name").GetComponent<RectTransform>().localPosition;
-        thisTT.transform.Find("tunnel name").GetComponent<RectTransform>().localPosition = new Vector3(currenttnpos.x,currenttnpos.y,currenttnpos.z - (9 * genscript.length));
+        thisTT.transform.Find("tunnel name").GetComponent<RectTransform>().localPosition = new Vector3(currenttnpos.x,currenttnpos.y,currenttnpos.z - (9 * length));
         thisTT.transform.position = new Vector3(0f, -5.91f, -9955f);
 
       //Assign a speed and fontSize, based on the generator, to the text object.
@@ -134,9 +139,9 @@ void Update()
         thistextscript.type = type;
       
         thisTextGenerator.SetGrammarForObject(correctGrammar);
-        thisTextGeneratorName.SetGrammarForObject(correctGrammarTunnelName);
+        thisTextGeneratorName.setGrammarForObject(correctGrammarTunnelName);
         thisTextGenerator.GenerateTextFromGrammar(thistextmesh);
-        thisTextGeneratorName.GenerateTextFromGrammar(thistextmeshname);
+        thisTextGeneratorName.generateTextFromGrammar(thistextmeshname);
 
         }                  
 
@@ -155,7 +160,7 @@ if (type == "train") {
     float tmpWidth = thistextrect.sizeDelta.x;
     Vector3 cubeScale = thisCube.localScale;
     float padding = 0.5f;
-    cubeScale.z = tmpWidth + padding;// + (tmpWidth / 3);
+    cubeScale.z = (tmpWidth * 1.8f) + padding;// + (tmpWidth / 3);
     thisCube.localScale = cubeScale;
 
 

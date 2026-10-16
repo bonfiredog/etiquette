@@ -117,12 +117,14 @@ public class TextOpacityController : MonoBehaviour
         }
     }
 
-    bool ZBoundsOverlap(Renderer a, Renderer b)
-    {
-        float aMin = a.bounds.min.z;
-        float aMax = a.bounds.max.z;
-        float bMin = b.bounds.min.z;
-        float bMax = b.bounds.max.z;
-        return aMin <= bMax && aMax >= bMin;
-    }
+  bool ZBoundsOverlap(Renderer a, Renderer b)
+{
+    float aMin = a.transform.position.z - a.bounds.extents.z;
+    float aMax = a.transform.position.z + a.bounds.extents.z;
+
+    float bMin = b.transform.position.z - b.bounds.extents.z;
+    float bMax = b.transform.position.z + b.bounds.extents.z;
+
+    return aMin <= bMax && aMax >= bMin;
+}
 }   

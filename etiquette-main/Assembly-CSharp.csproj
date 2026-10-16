@@ -197,6 +197,7 @@
     <None Include="Assets/flockaroo/Aquarelle/Resources/flockaroo_Aquarelle/Image.shader" />
     <None Include="Assets/Admin/flockaroo/ColoredPencils/Resources/flockaroo_ColoredPencils/coloredpencil2.cginc" />
     <None Include="Assets/Admin/TextMesh Pro/Resources/LineBreaking Leading Characters.txt" />
+    <None Include="Assets/Shaders/ZWindowTextSide.shader" />
     <None Include="Assets/Admin/flockaroo/ColoredPencils/Resources/flockaroo_ColoredPencils/imageEffShaderHDRP.shader" />
     <None Include="Assets/Admin/Plugins/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader" />
     <None Include="Assets/flockaroo/OilPainting/Resources/flockaroo_OilPainting/shaderoo.cginc" />

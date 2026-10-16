@@ -48,7 +48,7 @@ public class buttonFunctions : MonoBehaviour
 
     void OnTunButtonClick() {
         Debug.Log("Tun Button was clicked!");
-        tpgenerator.generateTT("tunnel", Random.Range(1,8));
+        tpgenerator.generateTT("tunnel", Random.Range(1,20));
     }
 
     void OnJoltButtonClick() {
