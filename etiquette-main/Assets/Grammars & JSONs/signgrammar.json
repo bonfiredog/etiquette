@@ -1,11 +1,40 @@
 {
+ "roadnamefirst": [
+  "#placenames#",
+  "#imperial_locations#",
+  "#abstract_nouns_all#",
+  "#person_roles_all#",
+  "#crops_home#",
+  "#natural_feature_all#",
+  "#railway_architecture#",
+  "#buildings_all#",
+  "#animals_small_british#",
+  "#animals_all_british#",
+  "#verbs_all.ing#",
+  "#tools#",
+  "#british_towns#",
+  "#fish#",
+  "#events_all#",
+  "#outdoor_objects_large#",
+  "#person_role_country.'s#"
+],
+"roadname": [
+  "road",
+  "lane",
+  "street",
+  "avenue",
+  "row",
+  "alley"
+],
+ 
   "dest":[
   "#placenames.capitalizeAll#",
     "#current_buildings.capitalizeAll#",
     "#current_buildings_rare.capitalizeAll#",
     "Platform #numbers#",
     "#train_stationroom.capitalizeAll#",
-    "#railway_crossing_place.capitalizeAll#"
+    "#railway_crossing_place.capitalizeAll#",
+    "#roadnamefirst# #roadname#"
   ],
 
   "origin": [

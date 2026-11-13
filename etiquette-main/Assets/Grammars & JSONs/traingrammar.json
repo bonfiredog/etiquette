@@ -11,7 +11,7 @@
 "#class#, #enginenumber#",
 "#class#, #enginenumber#, #left#",
 "#left#, #enginenumber#, #class#",
-"#enginernumber#, #class#, #left#"
+"#enginenumber#, #class#, #left#"
 ],
 
 "train_startdesc": [
@@ -180,19 +180,20 @@
 "class":["a '#train_classes#' class", "'#train_classes#' class"],
 "enginenumber":["Engine no. #numbers##numbers#", "engine no. #numbers#"],
 "service":["a #train_types# service"],
-"builtwhen":["built #recent_date#", "built #recent_date# in the #weather_types_all#", "built #recent_date# on a #days_of_week#", "built #recent_date# in #months#"],
+"builtwhen":["built #recent_date#", "built #recent_date# in the #weather_types_all#", "built #recent_date# on a #day_of_week#", "built #recent_date# in #months#"],
 "builtwhere":["from #builtlocations#", "from the #builtlocations# yards", "built in #builtlocations#"],
 "elsework":["once a #train_types# service in #imperial_locations#", "in #imperial_locations# before"],
 "builtwho":["#surnames# and #surnames#"],
-"staffbio":["#staff#, #staff#, #staff#", "#staff, #staff#", "#staff#, #staff#, #staff# #staff#, #staff#, #staff#"],
-"pullingwhat":["pulling #pullingvariants#", "pulling #pullingvariants#, #pullingvariants#", "pulling #pullingvariants, #pullingvariants#, #pullingvariants#"],
+"staffbio":["#staff#, #staff#, #staff#", "#staff#, #staff#", "#staff#, #staff#, #staff# #staff#, #staff#, #staff#"],
+"pullingwhat":["pulling #pullingvariants#", "pulling #pullingvariants#, #pullingvariants#", "pulling #pullingvariants#, #pullingvariants#, #pullingvariants#"],
 "term":["terminating at #placenames# at #time#"],
 "tonnage":["a tonnage of #numbers##numbers##numbers#"],
 "carriagesnumber":["#numbers_written# carriages, #pullingwhat#", "#numbers_written# carriages"],
 "left":["the #time# from #placenames#"],
 "verbs":["#verbs_noise.ing#","#verbs_movement.ing#", "#verbs_gentle.ing#"],
-"trainpartlist":["#train_parts#"," #train_parts#, #train_parts#"],
-"trainadjectives":["#adjectives_all#", "#adjectives_all#, #adjectives_all#", "#adjectives_all#, #adjectives_all#, #adjectives_all#", "as #adjectives_all# as #comparison_noun.a#", "as #adjectives_all# as #uncountablecomparison#", "#verbs# like #comparison_noun.a#"],
+"trainpartlist":["#train_parts# #verbs_noise.ing#", "#train_parts# #verbs_movement.ing#","#train_parts# #verbs_noise.ing#",
+  "#train_parts# #verbs_movement.ing#", "a fault in the #train_parts#"],
+"trainadjectives":["as #adjectives_all# as #comparison_noun.a#", "as #adjectives_all# as #uncountablecomparison#", "#verbs_all.es# like #comparison_noun.a#"],
 
 
 "builtlocations":[
@@ -203,21 +204,21 @@
 
 "pullingvariants":[
 "#train_carriage_types.a#",
-"#numbers_written# #train_carriage_types.s#"
+"#train_carriage_types.s#"
 ],
 
 
 "comparison_noun": [
   "#abstract_nouns_all#",
   "#body_part_outer#",
-  "weather_types_all#",
+  "#weather_types_all#",
   "#celestial_body_a#",
   "#musical_instruments#",
   "#weapons#",
   "#tools#",
   "#money#",
   "#fish#",
-  "#mythical_beasts#",
+  "#mythicalbeasts#",
   "#animals_large_british#",
   "#buildings_all#",
   "#events_rare#",
@@ -225,15 +226,15 @@
   "#animals_air_british#",
   "#events_specific#",
   "#animals_large_empire#",
-  "animals_medium_empire#",
-  "animals_air_empire#",
+  "#animals_medium_empire#",
+  "#animals_air_empire#",
   "#natural_feature_large#"
 ],
 
   "uncountablecomparison":[
 "#uncountable_objects#",
 "#celestial_body_proper#",
-"#nouns_materials_all#",
+"#noun_materials_all#",
 "#clothes_noncount#",
 "#clothes_rare_noncount#",
 "precious_stones#",
@@ -314,23 +315,30 @@
 
 "staff":[
 "#staffname# the #train_staff#, #staffdetail#",
-"#staffname# (#train_staff#), #staffdetail#"
+"#staffname# (#train_staff#), #staffdetail#",
+"#staffname# the #train_staff#, #staffdetail#"
 ],
 
 "staffname":[
   "Mr. #surnames#",
   "#names_men#",
-  "names_men# #surnames#",
-  "names_men# #surnames#",
-  "names_men# #surnames#",
-  "'#nickname#' #surnames#",
-  "'#nickname#'"
+  "#names_men# #surnames#",
+  "#names_men# #surnames#",
+  "#names_men# #surnames#",
+    "Mr. #surnames#",
+    "#names_men#",
+    "#names_men# #surnames#",
+    "#names_men# #surnames#",
+    "#names_men# #surnames#",
+    "#names_men# '#nickname#' #surnames#",
+  "'#nickname#' #surnames#"
+
 ],
 
-"nickname#":[
+"nickname":[
 "#verbs_all.er#",
 "#animals_all#",
-"natural_feature_large#",
+"#natural_feature_large#",
 "#natural_feature_medium#",
 "#natural_feature_small#",
 "#classical_names#",
@@ -367,7 +375,7 @@
 "with a #objects_all# in his daybag",
 "born in #buildings_all.a#",
 "will die in #events_all.a#",
-"lovehate# #outdoorgame#",
+"#lovehate# #outdoorgame#",
 "#lovehate# #indoorgame#",
 "#indoor_activity# in the #train_carriage_types#",
 "#lovehate# #staffname#",
@@ -377,8 +385,8 @@
 "heavy on the #train_parts#",
 "#verbs_noise.ing#",
 "#verbs_extreme.ed# a #person_role_all# in #recent_date#",
-"#ae_negative# from #colonial_disease#",
-"physical_deformity_damage.a",
+"ill with #colonial_disease#",
+"#physical_deformity_damage.a#",
 "returned from #imperial_locations#",
 "#illness_type.a# in the #body_part_inner#",
 "caught #colonial_disease# in #imperial_locations#",
@@ -399,21 +407,21 @@
 "staffdreams":[
 "imperial_locations#",
 "#names_women#",
-"#nouns_materials_all#",
+"#noun_materials_all#",
 "#celestial_body_proper#",
 "#celestial_body_a.s#",
-"weather_types_all",
-"person_roles_all.a#",
+"#weather_types_all#",
+"#person_roles_all.a#",
 "his #relation#",
 "#names_men#",
 "Miss #colonial_surnames#",
-"Mr #colonial_suranames#",
+"Mr #colonial_surnames#",
 "his #relation.'s# #furniture#",
 "#adjectives_all# #objects_all.s#",
 "#clothes_count.s#",
 "#clothes_noncount#",
-"clothes_rare_count.s#",
-"clothes_rare_noncount#",
+"#clothes_rare_count.s#",
+"#clothes_rare_noncount#",
 "#money.s#",
 "#precious_stones.s#",
 "what is in that #containers#",
@@ -441,20 +449,31 @@
 ],
 
 "description_constructor":[
-"#train_description#", "#description_constructor", "#description_constructor", "#description_constructor",  "#description_constructor",  "#description_constructor", "#description_constructor","#description_constructor"
+"#train_description#,", "#train_description#",
+"#description_constructor#", 
+"#description_constructor#", 
+"#description_constructor#",  
+"#description_constructor#",  
+"#description_constructor#", 
+"#description_constructor#",
+"#description_constructor#",
+"#description_constructor#",
+"#description_constructor#",
+"#description_constructor#",
+"#description_constructor#"
 ],
 
 
 
 
 
-"carrying":["carryinging #cargo#"],
+"carrying":["carrying #cargo#"],
 "cargo":["#cargotype#, ", "#cargo#", "#cargo#", "#cargo#", "#cargo#", "#cargo#", "#cargo#", "#cargo#"],
 "cargotype":[
 "#adjectives_all.a# #acargo#",
 "#adjectives_all# #noacargo#",
 "#noacargo#",
-"#noacargo# #cargoadd#",
+"#noacargo# #cargo_add#",
 "#noacargo#",
 "#noacargo#",
 "#noacargo#",
@@ -462,8 +481,8 @@
 ],
 
 "noacargo":[
-"#nouns_materials_all#",
-"#nouns_materials_all# from #cargoplace#",
+"#noun_materials_all#",
+"#noun_materials_all# from #cargoplace#",
 "the #body_part_inner.s# of #animals_all#",
 "#musical_instruments.s#",
 "#musical_instruments.s# from #cargoplace#",
@@ -476,20 +495,20 @@
 "#indoor_objects_small.s#",
 "#clothes_count.s#",
 "#clothes_rare_count.s#",
-"#clothes_uncount#",
-"#clothes_rare_uncount#",
+"#clothes_noncount#",
+"#clothes_rare_noncount#",
 "#indoor_objects_small.s# from #cargoplace#",
 "#clothes_count.s# from #cargoplace#",
 "#clothes_rare_count.s# from #cargoplace#",
-"#clothes_uncount# from #cargoplace#",
-"#clothes_rare_uncount# from #cargoplace#",
+"#clothes_noncount# from #cargoplace#",
+"#clothes_rare_noncount# from #cargoplace#",
 "#fish#",
-"#shellfishandcrustaceans#",
-"#plantsflowers_empire#",
-"#plantsflowers_home#",
+"#shellfishandcrustaceans.s#",
+"#plantsflowers_empire.s#",
+"#plantsflowers_home.s#",
 "#crops_home#",
-"#fruits_home#",
-"#fruits_empire#"
+"#fruits_home.s#",
+"#fruits_empire.s#"
 
 ],
 
@@ -517,56 +536,56 @@
   "#inthe#",
   "#instanceactual#",
   "#instanceactual#",
-  "descinstance"
+  "#descinstance#"
 ],
 
 "descinstance":[
   "#verbs_noise.ing#",
   "#verbs_movement.ing#",
   "#adjectives_all#",
-  "#adjectives_all# #air_types.s#"
+  "with #adjectives_all# #air_types.s#"
 ],
 
 "inthe":[
-  "in first class, #instanceactual#",
-  "in second class, #instanceactual#",
-  "in third class, #instanceactual#"
+  "in first class #instanceactual#",
+  "in second class #instanceactual#",
+  "in third class #instanceactual#"
 ],
 
 "instanceactual":[
-"#instanceperson#, #detail#"
+"#instanceperson# #detail#"
 ],
 
 "instanceperson":[
 "#fullname_any#",
-"#Mrs. #surnames#",
+"Mrs. #surnames#",
 "Mr. #surnames#",
 "Mr. #surnames#, #person_role_all.a#",
 "#product_inventor_title# #surnames#",
-"mr. #colonial_suranames#",
+"mr. #colonial_surnames#",
 "#person_roles_all.a#",
 "#person_generic.a#"
 ],
 
 "detail":[
 "#numbers_written# minutes #lateearly# for #events_all.a#",
-"with #adjectives_generic_negative.a# #body_parts_outer#",
-"with #adjectives_generic_negative.a# #body_parts_inner#",
+"with #adjectives_generic_negative.a# #body_part_outer#",
+"with #adjectives_generic_negative.a# #body_part_inner#",
 "#relative_position# #musical_instruments.a# in #adjectives_colours_common.a# case",
 "in #adjectives_all.a# #clothes_count#",
 "in #adjectives_all# #clothes_noncount#",
 "from #biolocations#",
 "back from #imperial_locations#",
 "recently of #imperial_locations#",
-"with #misc_carried_objects.a#",
+"with #carried_misc_objects.a#",
 "#fromto# #british_towns#",
 "#fromto# #events_all.a#",
-"#fromto# #plot_elements#.a",
+"#fromto# #plot_elements.a#",
 "#fromto# #placenames#",
 "#fromto# #events_specific.a#",
 "saying something like '#fragments#'",
-"verbs_gentle.ing# #precious_stones.a#",
-"verbs_gentle.ing# #misc_carried_objects.a#",
+"#verbs_gentle.ing# #precious_stones.a#",
+"#verbs_gentle.ing# #carried_misc_objects.a#",
 "#verbs_noise.ing# about #talkingsubjects#",
 "with #containers.a#",
 "playing #indoorgame#",
@@ -576,18 +595,18 @@
 "speaking with #person_roles_all.a# about #talkingsubjects#",
 "sipping #drinks_british#",
 "#adjectives_all#",
-"taking #medicine_word#",
-"taking #medicine_word# for #illness_type#",
-"taking #medicine_word# for #colonial_disease#",
-"#verbs_interaction.ing# #misc_carried_objects#", 
+"taking #medicine_word.s#",
+"taking #medicine_word.a# for #illness_type#",
+"taking #medicine_word.s# for #colonial_disease#",
+"#verbs_interaction.ing# #carried_misc_objects.a#", 
 "with a pet #animals_small_british#",
 "with a pet #animals_small_empire#",
 "#indoor_activity#",
 "#cooked_food# in their luggage",
 "#cooked_food# made by their #relation#",
-"#cooked_food# for #current_mealtimes#",
-"#pointing at the #natural_feature_medium#",
-"#pointing at the #natural_feature_large#",
+"#cooked_food# for #current_mealtime#",
+"pointing at the #natural_feature_medium#",
+"pointing at the #natural_feature_large#",
 "off to meet their #relation# at #placenames#",
 "going to the '#events_specific# at #placenames#",
 "on their way to 'events_general.a#",
@@ -599,9 +618,9 @@
 "#adjectives_nationality#",
 "#verbs_movement.ing# with #illness_type#",
 "#adjectives_all with #abstract_nouns_all#",
-"ready for #current_mealtimes#",
+"ready for #current_mealtime#",
 "#fruits_home.a# in their lap",
-"eating #cooked_food# like #animals.all.a#",
+"eating #cooked_food# like #animals_all.a#",
 "#numbers_written# minutes late for #events_all.a#",
 "with #physical_deformity_damage.a#"
 ],
@@ -675,7 +694,7 @@
 "#mythicalbeasts#",
 "#buildings_all#",
 "#vehicles_all#",
-"natural_feature_large#",
+"#natural_feature_large#",
 "#natural_feature_medium#",
 "#natural_feature_small#",
 "#plantsflowers_empire#",
@@ -688,7 +707,7 @@
 ],
 
 "constructor":[
-"#train_start#, #description_constructor#"
+"|||||| #train_start#, #description_constructor# ||||||"
 ],
 
 "origin": [

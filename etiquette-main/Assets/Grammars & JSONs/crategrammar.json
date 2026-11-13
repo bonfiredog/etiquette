@@ -56,7 +56,7 @@
     "#fruits_empire#"
   ],
   "company_name": [
-    "#mythical_beasts#",
+    "#mythicalbeasts#",
     "#classical_names#",
     "Mr. #surnames#",
     "#surnames#",
@@ -72,7 +72,7 @@
     "magistrate",
     "registrar",
     "adjutant",
-    "Council",
+    "Parish Council",
     "administration",
     "mandate",
     "protectorate",
@@ -89,7 +89,6 @@
     "licencor"
   ],
   "company": [
-    "#company_name#",
     "#company_name# #haulage_words#"
   ],
   "returnaddress": [
@@ -98,13 +97,13 @@
     "#placenames#"
   ],
   "advert": [
-    "#supplier_words# of #adjectives_generic_positive# #cratecontents#",
-    "contains #cratecontents#",
-    "#cratecontents#",
+    "#supplier_words# of #adjectives_generic_positive# #cratecontents.s#",
+    "#cratecontents.s#",
+    "#cratecontents.s#",
     "#supplier_words# to the #person_office_title_home#",
     "#supplier_words# to the #person_office_title_empire#",
     "under licence to #imperial_locations# #authority_words#",
-    "appointed by #imperial_locations# #authority_words#",
+    "appointed by the #authority_words#, #imperial_locations#",
     "by warrant to #imperial_locations# #authority_words#",
     "certified by #imperial_locations# #authority_words#"
   ],
@@ -116,7 +115,6 @@
     "To #placenames#",
     "#alert_word#",
     "#company#",
-    "#product_name#",
     "#british_towns#",
     "Return To:<br>#fullname_any#,<br>#returnaddress#",
     "Return To:<br>#company_name#,<br>#returnaddress#",

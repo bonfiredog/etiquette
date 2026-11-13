@@ -1254,6 +1254,7 @@ MonoBehaviour:
   delaytext: {fileID: 0}
   delayobj: {fileID: 5377013708411105777, guid: 73dd3a9ab7a79834fb58537a4b285813,
     type: 3}
+  twobj: {fileID: 5377013708411105777, guid: acaef1c4d87634485ab31f9354a0252e, type: 3}
   generatedtrain: 0
 --- !u!4 &68817735
 Transform:
@@ -8822,8 +8823,8 @@ MonoBehaviour:
   distanceOfGeneratorFromWindow: -9000
   fontSizeLowerBound: 1000
   fontSizeUpperBound: 1000
-  yPosLowerBound: -80
-  yPosUpperBound: -80
+  yPosLowerBound: -188
+  yPosUpperBound: -188
   fc: {fileID: 2083337607}
   timer: 5
   timerMulti: 3
@@ -10447,6 +10448,7 @@ MonoBehaviour:
   timecontroller: {fileID: 0}
   delay: none
   timediff: 0
+  twsentence: 
 --- !u!4 &861740473
 Transform:
   m_ObjectHideFlags: 0
@@ -11634,6 +11636,7 @@ MonoBehaviour:
   timer: 0
   timerMulti: 1
   overallChance: 100
+  thisTT: {fileID: 0}
   genscript: {fileID: 0}
 --- !u!224 &949585504 stripped
 RectTransform:
@@ -11867,8 +11870,8 @@ MonoBehaviour:
   cameraRotateBackRate: 20
   profilers: {fileID: 525275613}
   cursor: {fileID: 1921452898}
-  tfspeed: 600
-  ttspeed: 300
+  tfspeed: 1200
+  ttspeed: 400
   xMod: 2
   dragSensitivity: 0.4
   windowLerpSpeed: 3
@@ -17700,11 +17703,7 @@ PrefabInstance:
     - {fileID: 6399391411232519585, guid: 88bfd17626aa60e4db8658263f06a3fe, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6399391411232519584, guid: 88bfd17626aa60e4db8658263f06a3fe,
-        type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 88bfd17626aa60e4db8658263f06a3fe, type: 3}
 --- !u!1 &1505291109
 GameObject:
@@ -19267,10 +19266,10 @@ MonoBehaviour:
   grammarNameFront: closegrammar
   grammarNameBack: closegrammar
   distanceOfGeneratorFromWindow: -9000
-  fontSizeLowerBound: 470
-  fontSizeUpperBound: 470
-  yPosLowerBound: -468
-  yPosUpperBound: -468
+  fontSizeLowerBound: 650
+  fontSizeUpperBound: 650
+  yPosLowerBound: -827
+  yPosUpperBound: -827
   fc: {fileID: 2083337607}
   timer: 5
   timerMulti: 1
@@ -24743,9 +24742,9 @@ MonoBehaviour:
   cameraCounterMultiplier: 0.5
   cameraSuddenJoltBoost: 1
   enableCameraRotationKick: 1
-  kickPitchPerUnit: 0.5
-  kickRollPerUnit: 0.5
-  kickYawPerUnit: 0.5
+  kickPitchPerUnit: 0.2
+  kickRollPerUnit: 0.2
+  kickYawPerUnit: 0.2
   maxKickDegrees: 3
   kickAxisSigns: {x: 1, y: 1, z: 1}
 --- !u!4 &1916571814
@@ -26710,7 +26709,6 @@ MonoBehaviour:
   - {fileID: 4900000, guid: 0326014d047db214a90540bf2d50b400, type: 3}
   - {fileID: 4900000, guid: da2137df906ba304ca1fd9459bb0b305, type: 3}
   - {fileID: 4900000, guid: c51019828d2a5550dadbb54a1839b601, type: 3}
-  - {fileID: 4900000, guid: 6d29bf26e82ea70628554b9b04b1d1e4, type: 3}
   - {fileID: 4900000, guid: e18dea55eeee58640aba9c54f5c931fa, type: 3}
   - {fileID: 4900000, guid: b2b207f1bd23ce8609d42af2bc0df31d, type: 3}
   - {fileID: 4900000, guid: f97483331bb0df59d99623ec51d6b3bd, type: 3}

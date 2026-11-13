@@ -152415,7 +152415,7 @@ Material:
     - _CullMode: 0
     - _EdgeFade: 100
     - _FadeEnd: 3000
-    - _FadeStart: 3000
+    - _FadeStart: 4500
     - _GradientScale: 5
     - _MaskSoftnessX: 0
     - _MaskSoftnessY: 0

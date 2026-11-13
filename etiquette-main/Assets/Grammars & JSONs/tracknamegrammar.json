@@ -10,13 +10,25 @@
 "Mr. #letters#."
 ],
 
-"track_maker":[
+"track_maker_one":[
 "#firstnamevariants# #surnames#",
 "#surnames# & #surnames#",
 "#surnames#, #surnames# and #surnames#",
 "#letters#. #letters#. #colonial_surnames#",
-"#surnames# & sons"
+"#surnames# & sons",
+"Msrs. #surnames# & #surnames#"
 ],
+
+"maker_role": [
+  "",
+  "",
+  "<br>(engineers)"
+],
+
+"track_maker":[
+  "#track_maker_one##maker_role#"
+],
+
 
 "track_location":[
 "#placenames.capitalize#",
@@ -28,11 +40,11 @@
 ],
 
 "builder": [
-"#track_maker#<br>#track_location#<br>#recent_date#"
+"#track_maker.titleCase#<br>#track_location.titleCase#<br>#recent_date#"
 ],
 
 "origin": [
-  "#builder.titleCase#"
+  "#builder#"
 ]
 
 }

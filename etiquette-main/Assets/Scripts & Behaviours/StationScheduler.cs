@@ -4,6 +4,7 @@ using UnityEngine;
 using System;
 using System.IO;
 using System.Linq;
+using TMPro;
 
 public class StationScheduler : MonoBehaviour
 {
@@ -244,7 +245,7 @@ private createText genmiddle;
 private createText genback;
 private cameraControl cc;
 public float timediff;
-
+public string twsentence;
 
     //===============================================================================================
 
@@ -367,6 +368,8 @@ public float timediff;
                  }
 
                  updateGrammarVariables();
+
+                 twsentence = "this is a test for the autodelay, this is what it would look like...";
     }
 
 
@@ -401,7 +404,9 @@ public float timediff;
 
         //TAMAR GENERATION
         if (nextStationName == "" && milesToNextStation == 3500 && tamar == false) {
-            ttgen.generateTT("tunnel", 30);
+           ttgen.generateTT("tunnel", 30);
+            var tamartunnel = ttgen.thisTT.transform.Find("tunnel name").GetComponent<TextMeshPro>();
+            tamartunnel.text = "TAMAR TUNNEL<br>1851<br>528 yards<br>Msrs. Brunel & Sherman<br>Engineers";
             tamar = true;
         }
 
@@ -427,7 +432,7 @@ public float timediff;
                 getStationData(nextStation);
 
                 tc.docked = false;
-                nextStationDelayTimer = UnityEngine.Random.Range(20, 50);
+                nextStationDelayTimer = UnityEngine.Random.Range(20, 35);
                 rocker.SuddenJolt();
                 Debug.Log("Leaving station...");
                 updateGrammarVariables();
@@ -872,7 +877,7 @@ if (autoDelay == false) {
                      //Time Discrep Mod
                      //TOD (darkness is higher chance).
                      //Weather (certain weathers have higher chance).
-                        double numberofsentences = 1 + Math.Round((2.0 / 100) * timediscrepMod) + Math.Round(2.0 * todmod) + Math.Round(2.0 * seasonmod);
+                        double numberofsentences = 1 + Math.Round((2.0 / 100) * timediscrepMod) + Math.Round(1.0 * todmod) + Math.Round(2.0 * seasonmod);
 
                         Debug.Log($"Checking {numberofsentences} sentences...");
 
@@ -889,6 +894,10 @@ if (autoDelay == false) {
 
                                  trainwordfound = wordsToCheck.Any(word =>
                                s.text.ToLower().Contains(word.ToLower()));
+
+                               if (trainwordfound == true) {
+                                twsentence = s.ToString();
+                               }
 
                                    
                         }

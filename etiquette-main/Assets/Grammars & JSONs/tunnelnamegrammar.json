@@ -30,7 +30,7 @@
       "#person_office_title_home.capitalize#"
     ],
     "legend": [
-      "#fullname_male.capitalize#<br>#legendjob#",
+      "#fullname_male.capitalize#<br>(#legendjob#)",
       ""
     ],
     "tunnelname": [

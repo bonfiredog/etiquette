@@ -24,7 +24,7 @@ public class generateTrainTunnel : MonoBehaviour
     private TrainControl tc;
     private StationScheduler ss;
     private string toGen;
-    GameObject thisTT;
+    public GameObject thisTT;
     public textGenerationControl genscript;
    
 

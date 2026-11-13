@@ -47,6 +47,7 @@ public class TrainControl : MonoBehaviour
     private rockingController rocker;
     public createText delaytext;
     public GameObject delayobj;
+    public GameObject twobj;
     public bool generatedtrain = false;
 
 
@@ -159,8 +160,12 @@ private static readonly string[] fadeTags = { "frontgen", "middlegen", "backgen"
                                 generatedtrain = false;
                                 if (ss.delay == "accident") {
                                 FadeObjectsInZRange(-7000,-3046);
-                                GameObject delayobject = Instantiate(delayobj, new Vector3(1156, -387, -7000), Quaternion.Euler(0, 90, 0));
-                                Debug.Log($"have instantiated {delayobj}");
+                                GameObject trainwordobject = Instantiate(twobj, new Vector3(2946, Random.Range(-1236, -16), -6000), Quaternion.Euler(0, 90, 0));
+                                var twtext = trainwordobject.transform.GetComponent<TextMeshPro>(); 
+                                twtext.text = ss.twsentence;
+                                ss.twsentence = "";
+                                GameObject delayobject = Instantiate(delayobj, new Vector3(1156, 80, -7000), Quaternion.Euler(0, 90, 0));
+                         
                                 delayobject.transform.localScale = new Vector3(15, 15, 15);
                                 }
 

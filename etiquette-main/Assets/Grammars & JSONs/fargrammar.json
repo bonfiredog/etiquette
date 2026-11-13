@@ -12,7 +12,7 @@
     "appropriatenouns": [
         "#natural_feature_large#",
         "#natural_feature_medium#",
-        "#celestial_body#",
+        "#celestial_body_a#",
         "#buildings_all#",
         "#sea_river_vehicles#",
         "#animals_air_british#",
@@ -21,7 +21,8 @@
     "appropriatenounsnoncount": [
         "#current_weather_types#",
         "#imperial_locations.capitalize#",
-        "#counties.capitalize#"
+        "#counties.capitalize#",
+        "something"
     ],
     "appropriatecomparisonnouns": [
         "#chemistry_substances#",
@@ -33,8 +34,8 @@
         "#nouns_materials_rare#",
         "#musical_instruments#",
         "#weapons#",
-        "#clothes#",
-        "#clothes_empire#",
+        "#clothes_count#",
+        "#clothes_rare_count#",
         "#tools#",
         "#money#",
         "#carried_misc_objects#",
@@ -46,7 +47,7 @@
         "#drinks_british#",
         "#drinks_empire#",
         "#animals_all#",
-        "#mythical_beasts#",
+        "#mythicalbeasts#",
         "#precious_stones#",
         "#natural_feature_small#",
         "#road_vehicles_home#",
@@ -54,7 +55,7 @@
         "#shape#",
         "#symbol#",
         "#outdoorgame#",
-        "#medicineword#",
+        "#medicine_word#",
         "#illness_type#",
         "#marks_injuries#",
         "#physical_deformity_damage#",
@@ -63,8 +64,8 @@
         "#fruits_home#",
         "#fruits_empire#",
         "#events_all#",
-        "#indoorgames#",
-        "#outdoorgames#"
+        "#indoorgame#",
+        "#outdoorgame#"
     ],
     "nounsany": [
         "#appropriatenouns#",
@@ -132,17 +133,17 @@
         "#appropriatenouns.a# #verbs_all.ing# #adverbs_all#",
         "a cloud shaped like a #appropriatecomparisonnouns#",
         "#adjectives_all# #current_timeofday#",
-        "adjectives_all# #current_season#",
-        "animals_all_british# country",
+        "#adjectives_all# #current_season#",
+        "#animals_all_british# country",
         "in 1852",
-        "#appropriatenouns.a# #ajectives_all#",
-        "the #body_part_outer# of the #appropriatenouns#",
+        "#appropriatenouns.a# #adjectives_all#",
+        "the #body_part_outer# of  #appropriatenouns.a#",
         "the #verbs_all.ing# of clouds",
         "the #current_weather_types# in the #abstract_nouns_all# of the #current_timeofday#",
         "the #current_weather_types# #verbs_all.ing#",
-        "#current_season.'s# #abstract_noun#",
+        "#current_season.'s# #abstract_nouns_all#",
         "#current_weather_types# like #appropriatecomparisonnouns#",
-        "#verbs_all.ing.a# #current_weather_types#"
+        "a #verbs_all.ing# #current_weather_types#"
     ]
 }
 
