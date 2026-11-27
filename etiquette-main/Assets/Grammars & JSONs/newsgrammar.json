@@ -32,8 +32,13 @@
   "notice",
   "Great Western Railway"
 ],
+
+
+
 "instructionbody": [
   "No #forbidden_verb#",
+  "Absolutely No #forbidden_verb#!",
+  "The #train_stationroom# is currently closed due to #plot_elements#",
   "No #forbidden_objects.s# anywhere on this station",
   "All #forbidden_people.s# will be ejected from this station",
   "The #train_stationroom# is closed until further notice",
@@ -43,13 +48,19 @@
   "No trains on #public_holidays_home# from this station.",
   "Please report any #events_rare.s# to the #train_station_staff#",
   "No trains on #day_of_week.s# from this station.",
+  "The canteen is now serving #cooked_food#",
+  "the canteen is now serving #imperial_dish#",
+  "the #train_stationroom# is closed until further notice",
   "Due to the recent #events_all# at this station, the #train_stationroom# is closed until further notice",
   "Please do not enter the #railway_architecture#",
   "Beware of #train_types# trains when crossing the #railway_crossing_place#",
-  "No trespassing on the #railway_architecture#",
+  "No trespassing in the #railway_architecture#",
   "Please do not cross the #railway_crossing_place# unless the light is green",
   "Please be aware that trains run on London time, not local time",
-  "Only #numbers_written.capitalize# #forbidden_people.s# In The #train_stationroom.capitalize# At Any Time"
+  "Only #numbers_written.capitalize# #forbidden_people.s# In The #train_stationroom.capitalize# At Any Time",
+  "Recursionists: Please Do Not Loiter Beneath The Station Clock.",
+  "Recursionists: Please Attend To All Three Hands Of The Station Clock, Which Show Both London & Local Time."
+
 ],
 "thisdate": [
   "#months# 184#number_recent#"
@@ -279,12 +290,13 @@
     "#train_incidents_rare# at #headlineloc#",
     "'#abstract_nouns_all#' for #news_persons#",
     "#events_specific# #dramatic_hl_verb#",
-    "#placenames# #events_specific# a '#good_noun#'",
-    "#placenames# #events_specifics# #news_verb# '#bad_noun#'",
-    "#adjectives_generic_negative# #events_general# for #person_role_all#",
+    "#placenames# #events_specific# '#good_noun.a#'",
+    "#placenames# #events_specific# #news_verb# '#bad_noun#'",
+    "'#adjectives_generic_negative#' #events_general# for #person_role_all#",
     "#person_role_all# #verbs_extreme.s# #relation#",
     "#objects_all# Stolen In #placenames#",
-    "#direct_word.capitalize# #headlineloc.capitalizeAll#"
+    "#direct_word.capitalize# #headlineloc.capitalizeAll#",
+    "#direct_word# from #headlineloc#: #abstract_nouns_all#"
 ],
 
 
@@ -303,21 +315,23 @@
 
 
 
-
 "product_poster_variants":[
-  "DRINK #drinks_british#<br><br>#fooddrinkfinal#",
-  "DRINK #drinks_empire#<br><br>#fooddrinkfinal#",
-  "EAT #ingredients#<br><br>#fooddrinkfinal#",
-  "EAT #cooked_food#<br><br>#fooddrinkfinal#",
+  "DRINK #drinks_british.allCaps#<br><br>#fooddrinkfinal#",
+  "DRINK #drinks_empire.allCaps#<br><br>#fooddrinkfinal#",
+  "EAT #ingredients.allCaps#<br><br>#fooddrinkfinal#",
+  "EAT #cooked_food.allCaps#<br><br>#fooddrinkfinal#",
   "#normal_product_poster.capitalizeAll#",
   "#normal_product_poster.capitalizeAll#",
   "#normal_product_poster.capitalizeAll#",
-  "#normal_product_poster.capitalizeAll#"
+  "#normal_product_poster.capitalizeAll#",
+  "#product_name.capitalizeAll#",
+  "BUY IMPERIAL: #crops_empire.allCaps# FROM #imperial_locations.allCaps#",
+  "BUY BRITISH #crops_home.allCaps#"
 ],
 
 "normal_product_poster":[
-  "#product_preamble#<br>#product_name#<br>#productprice#<br>#productlocation#",
-  "#product_name#<br>#product_preamble#<br>#productprice#<br>#productlocation#"
+  "#product_preamble.capitalizeAll#<br>#product_name.allCaps#<br>#productprice.capitalizeAll#<br>#productlocation.capitalizeAll#",
+  "#product_name.allCaps#<br>#product_preamble.capitalizeAll#<br>#productprice.capitalizeAll#<br>#productlocation.capitalizeAll#"
 ],
 
 "bodypartsall":[
@@ -330,6 +344,7 @@
   "#fooddrinkfinal#",
   "#adjectives_generic_positive# for the #body_parts_all#",
   "Where available",
+  "Banish #abstract_nouns_negative#!",
   "For #adjectives_generic_positive# #person_role_general#",
   "For #abstract_nouns_all#",
   "Winner Of The #person_office_title_home# #precious_stones# award",
@@ -341,8 +356,8 @@
   "#verbs_gentle.ing# and #verbs_gentle.ing#",
   "#verbs_gentle.s# the #body_part_inner#",
   "for #adjectives_generic_negative# #relation#",
-  "Before Any #plot_elements#,",
-  "Before any #story_types#,",
+  "Before Any #plot_elements#",
+  "Before any #story_types#",
   "Ask For",
   "Buy",
   "Pure '#nouns_materials_all#'",
@@ -359,22 +374,23 @@
   "with extract of #invasive#",
   "For #events_all#",
   "manufactured of #imperial_locations# #fruits_empire#",
-  "for #marks_injuries.s#",
-  "for #illness_type#",
-  "for #physical_deformity_damage.s#"
+  "for any #marks_injuries.s#",
+  "Proof Against All #illness_type.s#",
+  "Anti-#illness_type# Formulae",
+  "With #chemistry_substances#",
+  "for any #physical_deformity_damage.s#"
 
 ],
 
 "fooddrinkfinal":[
-  "For #abstract_nouns_all# And #abstract_nouns_all#",
-  "For #abstract_nouns_all#",
-  "For All Complaints Of The #body_part_inner#",
-  "For Any #illness_type#",
-  "For #verbs_movement.ing# of the #body_part_inner#",
-  "For #marks_injuries#",
-  "For #physical_deformity_damage#",
-  "For #adjectives_generic_positive# #indoor_activity#",
-  "For #adjectives_generic_positive# #outdoor_activity#"
+  "For #abstract_nouns_positive.capitalizeAll# And #abstract_nouns_positive.capitalizeAll#",
+  "Proof Against #abstract_nouns_negative.capitalizeAll#",
+  "Proof Against #illness_type.capitalizeAll#",
+  "For All Complaints Of The #body_part_inner.capitalizeAll#",
+  "For Any #illness_type.capitalizeAll#",
+  "For #verbs_movement.ing.capitalizeAll# of the #body_part_inner.capitalizeAll#",
+  "For #marks_injuries.capitalizeAll#",
+  "For #physical_deformity_damage.capitalizeAll#"
 ],
 
 
@@ -456,15 +472,15 @@
 ],
 
 "productlocation": [
-  "#surnames# & #surnames#, #locend#",
-  "#surnames# & sons, #locend#",
-  "En-quire with mr. #surnames#, #locend#",
+  "#surnames.capitalizeAll# & #surnames#, #locend.capitalizeAll#",
+  "#surnames.capitalizeAll# & sons, #locend.capitalizeAll#",
+  "En-quire with mr. #surnames.capitalizeAll#, #locend.capitalizeAll#",
   "",""
 ],
 
 
 "product_poster":[
-"#product_poster_variants.capitalizeAll#"
+"-----------<br>#product_poster_variants.capitalizeAll#<br>-----------"
 ],
 
 
@@ -476,28 +492,28 @@
 
 
 "eventname" :[
-"'The #adjectives_generic_positive# #colonial_surnames#'",
-"'the #wallah# of #imperial_locations#'",
-"'#events_rare# at #imperial_locations#'",
-"'#events_all.a in #british_towns#'",
-"'#surnames.'s# circus#'",
-"'An Evening With #mythicalbeasts.a#'",
-"'The #adjectives_all# #person_role_empire#",
-"'The #person_role_empire# in the #rooms#",
-"'#person_role_empire.a in #placenames#'",
-"'The #animals_all.'s# #events_all#'",
-"'A #events_specific# of the #placenames# #person_role_general.s#'",
-"'A #person_role_all# from #celestial_body_proper#'",
-"'The #precious_stones# of #imperial_locations#'",
-"'#punishment_penalty# for my #relation#'",
-"'The #adjectives_generic_positive# #classical_names#'",
-"'The Lost '#objects_all#'",
-"'The #person_role_empire.'s# #events_all#",
-"'the #story_types# of the #train_stationroom#'",
-"'the #train_incidents_rare# of #imperial_locations#'",
-"'The #animals_all# #indoor_activity#'",
-"'the #animals_all# #outdoor_activity#'",
-"'the #adjectives_all# #train_station_staff#'",
+"'The #adjectives_generic_positive.capitalizeAll# #colonial_surnames.capitalizeAll#'",
+"'The #wallah# of #imperial_locations.capitalizeAll#'",
+"'#events_rare.capitalizeAll# at #imperial_locations.capitalizeAll#'",
+"'#events_all.a.capitalizeAll# in #british_towns.capitalizeAll#'",
+"'#surnames.capitalizeAll.'s# Circus'",
+"'An Evening With #mythicalbeasts.a.capitalizeAll#'",
+"'The #adjectives_all.capitalizeAll# #person_role_empire.capitalizeAll#'",
+"'The #person_role_empire.capitalizeAll# in the #rooms#'",
+"'#person_role_empire.a.capitalizeAll# in #placenames.capitalizeAll#'",
+"'The #animals_all.'s.capitalizeAll# #events_all.capitalizeAll#'",
+"'#events_specific.capitalizeAll.a# of the #placenames.capitalizeAll# #person_role_general.s.capitalizeAll#'",
+"'#person_role_all.capitalizeAll.a# from #celestial_body_proper.capitalizeAll#'",
+"'The #precious_stones.capitalizeAll# of #imperial_locations.capitalizeAll#'",
+"'#punishment_penalty.capitalizeAll# for my #relation.capitalizeAll#'",
+"'The #adjectives_generic_positive.capitalizeAll# #classical_names.capitalizeAll#'",
+"'The Lost #objects_all.capitalizeAll#'",
+"'The #person_role_empire.'s.capitalizeAll# #events_all.capitalizeAll#",
+"'the #story_types.capitalizeAll# of the #train_stationroom.capitalizeAll#'",
+"'the #train_incidents_rare.capitalizeAll# of #imperial_locations.capitalizeAll#'",
+"'The #animals_all.capitalizeAll# #indoor_activity.capitalizeAll#'",
+"'the #animals_all.capitalizeAll# #outdoor_activity.capitalizeAll#'",
+"'the #adjectives_all.capitalizeAll# #train_station_staff.capitalizeAll#'",
 "'the #events_all# in the #eventlocations#'",
 "'#objects_all# sale'",
 "'#events_rare.a#'"
@@ -519,12 +535,13 @@
 ],
 
 "eventdate":[
-"#numbers_month# #months#",
-"this #day_of_week#",
-"all #current_month#",
-"tonight",
-"next #day_of_week#",
-"the #numbers_month#"
+"#numbers_month.capitalizeAll# #months.capitalizeAll#",
+"This #day_of_week.capitalizeAll#",
+"All #current_month.capitalizeAll#",
+"Tonight!",
+"Next #day_of_week.capitalizeAll#",
+"The #numbers_month.capitalizeAll# Of This Month",
+"#numbers_month.capitalizeAll# #months.capitalizeAll# - #numbers_month.capitalizeAll# #months.capitalizeAll#"
 ],
 
 "eventnotes":[
@@ -543,35 +560,38 @@
 ],
 
 "event_poster_variants": [
-  "#eventname.capitalizeAll#<br><br>#eventloc#<br><br>#eventdate#<br><br>#eventnotes#",
-  "#eventname.capitalizeAll#<br><br>#eventloc#<br><br>#eventnotes#<br><br>#eventdate#",
-  "#eventname.capitalizeAll#<br><br>#eventdate#<br><br>#eventloc#<br><br>#eventnotes#",
-  "#eventname.capitalizeAll#<br><br>#eventdate#<br><br>#eventnotes#<br><br>#eventloc#",
-  "#eventname.capitalizeAll#<br><br>#eventnotes#<br><br>#eventloc#<br><br>#eventdate#",
-  "#eventname.capitalizeAll#<br><br>#eventnotes#<br><br>#eventdate#<br><br>#eventloc#",
-  "#eventloc#<br><br>#eventname.capitalizeAll#<br><br>#eventdate#<br><br>#eventnotes#",
-  "#eventloc#<br><br>#eventname.capitalizeAll#<br><br>#eventnotes#<br><br>#eventdate#",
-  "#eventloc#<br><br>#eventdate#<br><br>#eventname.capitalizeAll#<br><br>#eventnotes#",
-  "#eventloc#<br><br>#eventdate#<br><br>#eventnotes#<br><br>#eventname.capitalizeAll#",
-  "#eventloc#<br><br>#eventnotes#<br><br>#eventname.capitalizeAll#<br><br>#eventdate#",
-  "#eventloc#<br><br>#eventnotes#<br><br>#eventdate#<br><br>#eventname.capitalizeAll#",
-  "#eventdate#<br><br>#eventname.capitalizeAll#<br><br>#eventloc#<br><br>#eventnotes#",
-  "#eventdate#<br><br>#eventname.capitalizeAll#<br><br>#eventnotes#<br><br>#eventloc#",
-  "#eventdate#<br><br>#eventloc#<br><br>#eventname.capitalizeAll#<br><br>#eventnotes#",
-  "#eventdate#<br><br>#eventloc#<br><br>#eventnotes#<br><br>#eventname.capitalizeAll#",
-  "#eventdate#<br><br>#eventnotes#<br><br>#eventname.capitalizeAll#<br><br>#eventloc#",
-  "#eventdate#<br><br>#eventnotes#<br><br>#eventloc#<br><br>#eventname.capitalizeAll#",
-  "#eventnotes#<br><br>#eventname.capitalizeAll#<br><br>#eventloc#<br><br>#eventdate#",
-  "#eventnotes#<br><br>#eventname.capitalizeAll#<br><br>#eventdate#<br><br>#eventloc#",
-  "#eventnotes#<br><br>#eventloc#<br><br>#eventname.capitalizeAll#<br><br>#eventdate#",
-  "#eventnotes#<br><br>#eventloc#<br><br>#eventdate#<br><br>#eventname.capitalizeAll#",
-  "#eventnotes#<br><br>#eventdate#<br><br>#eventname.capitalizeAll#<br><br>#eventloc#",
-  "#eventnotes#<br><br>#eventdate#<br><br>#eventloc#<br><br>#eventname.capitalizeAll#"
+  "#eventname.allCaps#<br><br>#eventloc#<br><br>#eventdate#<br><br>#eventnotes.capitalizeAll#",
+  "#eventname.allCaps#<br><br>#eventloc#<br><br>#eventnotes.capitalizeAll#<br><br>#eventdate#",
+  "#eventname.allCaps#<br><br>#eventdate#<br><br>#eventloc#<br><br>#eventnotes.capitalizeAll#",
+  "#eventname.allCaps#<br><br>#eventdate#<br><br>#eventnotes.capitalizeAll#<br><br>#eventloc#",
+  "#eventname.allCaps#<br><br>#eventnotes.capitalizeAll#<br><br>#eventloc#<br><br>#eventdate#",
+  "#eventname.allCaps#<br><br>#eventnotes.capitalizeAll#<br><br>#eventdate#<br><br>#eventloc#",
+  "#eventloc#<br><br>#eventname.allCaps#<br><br>#eventdate#<br><br>#eventnotes.capitalizeAll#",
+  "#eventloc#<br><br>#eventname.allCaps#<br><br>#eventnotes.capitalizeAll#<br><br>#eventdate#",
+  "#eventloc#<br><br>#eventdate#<br><br>#eventname.allCaps#<br><br>#eventnotes.capitalizeAll#",
+  "#eventloc#<br><br>#eventdate#<br><br>#eventnotes.capitalizeAll#<br><br>#eventname.allCaps#",
+  "#eventloc#<br><br>#eventnotes.capitalizeAll#<br><br>#eventname.allCaps#<br><br>#eventdate#",
+  "#eventloc#<br><br>#eventnotes.capitalizeAll#<br><br>#eventdate#<br><br>#eventname.allCaps#",
+  "#eventdate#<br><br>#eventname.allCaps#<br><br>#eventloc#<br><br>#eventnotes.capitalizeAll#",
+  "#eventdate#<br><br>#eventname.allCaps#<br><br>#eventnotes.capitalizeAll#<br><br>#eventloc#",
+  "#eventdate#<br><br>#eventloc#<br><br>#eventname.allCaps#<br><br>#eventnotes.capitalizeAll#",
+  "#eventdate#<br><br>#eventloc#<br><br>#eventnotes.capitalizeAll#<br><br>#eventname.allCaps#",
+  "#eventdate#<br><br>#eventnotes.capitalizeAll#<br><br>#eventname.allCaps#<br><br>#eventloc#",
+  "#eventdate#<br><br>#eventnotes.capitalizeAll#<br><br>#eventloc#<br><br>#eventname.allCaps#",
+  "#eventnotes.capitalizeAll#<br><br>#eventname.allCaps#<br><br>#eventloc#<br><br>#eventdate#",
+  "#eventnotes.capitalizeAll#<br><br>#eventname.allCaps#<br><br>#eventdate#<br><br>#eventloc#",
+  "#eventnotes.capitalizeAll#<br><br>#eventloc#<br><br>#eventname.allCaps#<br><br>#eventdate#",
+  "#eventnotes.capitalizeAll#<br><br>#eventloc#<br><br>#eventdate#<br><br>#eventname.allCaps#",
+  "#eventnotes.capitalizeAll#<br><br>#eventdate#<br><br>#eventname.allCaps#<br><br>#eventloc#",
+  "#eventnotes.capitalizeAll#<br><br>#eventdate#<br><br>#eventloc#<br><br>#eventname.allCaps#"
 ],
 
 "event_poster":[
-  "#event_poster_variants.capitalizeAll#"
+  "********<br>#event_poster_variants.capitalizeAll#<br>********"
 ],
+
+
+
 
 
 
@@ -604,7 +624,7 @@
 "partake of",
 "revel in",
 "repair to",
-"take the air in",
+"take the #air_types# in",
 "seek out",
 "retreat to",
 "escape to",
@@ -613,26 +633,29 @@
 
 "tourism_vehicles":
 [
-  "#road_vehicles_home#",
+"#road_vehicles_home#",
 "#road_vehicles_empire#",
 "#sea_river_vehicles#",
 "#sea_river_vehicles_empire#"
 ],
 
 "tourism_end":[
-"Enquire At #train_stationroom.capitalizeAll#",
-"Enquire At The #placenames.capitalizeAll# Office",
+"En-quire At The #train_stationroom.capitalizeAll#",
+"En-quire At The #placenames.capitalizeAll# Office",
 "Please Ask The #train_station_staff.capitalizeAll# for Details ThereOf",
 "By #tourism_vehicles#",
 "By #tourism_vehicles# and #tourism_vehicles#",
-"#surnames# & #surnames#, #placenames#",
-"#surnames# & #surnames#, #british_towns#",
-"#surnames# & #surnames#, #british_towns# & #imperial_locations#",
+"#surnames# & #surnames#: #placenames#",
+"#surnames# & #surnames#: #british_towns#",
+"#surnames# & #surnames#: #british_towns# & #imperial_locations#",
+"#letters#. #letters#. #surnames# and #letters# #surnames#, Agents",
 "Via #tourism_locale#",
 "","","",
-"For The #adjectives_generic_positive# #tourism_role.s#",
+"departing from #british_towns#",
+"Agreeable prices for all pockets",
+"For The #adjectives_generic_positive# #tourism_role#",
 "All #tourism_role.s# welcome",
-"A #medicine_word# for all #tourism_role.s#",
+"#medicine_word.a# for all #tourism_role.s#",
 "Departing from #british_towns# & #british_towns#"
 ],
 
@@ -644,28 +667,34 @@
 ],
 
 "tourism_poster_body":[
+"The #abstract_nouns_positive# of #tourism_locale#",
 "#adjectives_generic_positive.capitalize# #tourism_locale#",
 "#tourism_imp_verb# #tourism_locale#",
 "#tourism_imp_verb# #adjectives_generic_positive.capitalize# #tourism_locale#",
-"For #abstract_nouns_positive#, #tourism_imp_verb# #tourism_locale#",
 "The #abstract_nouns_positive# of #tourism_locale#",
-"#tourism_imp_verb# the #natural_feature_large# of #tourism_locale#",
+"#tourism_imp_verb# the #natural_feature_large.s# of #tourism_locale#",
 "Take the #adjectives_generic_positive# #air_types# of #tourism_locale#",
 "#outdoor_activity# in #tourism_locale#",
-"A #story_types# in #tourism_locale#",
-"A #hintword# of #abstract_nouns_positive# in #tourism_locale#",
-"#tourism_locale# at your disposal"
+"#hintword.a# of #abstract_nouns_positive# in #tourism_locale#",
+"New Tariffs To #tourism_locale#",
+"#ae_positive# in #tourism_locale#",
+"#hintword.a# of #abstract_nouns_positive# in #imperial locations#",
+"make your #story_types# in #imperial_locations#",
+"#tourism_locale#",
+"meet the '#person_role_empire.s# of #imperial_locations#",
+"the #imperial_landscape_features.s# of #imperial_locations#",
+"eat #imperial_dish# in #imperial_locations#"
 ],
 
 "tourism_poster":[
-  "#tourism_poster_body.capitalizeAll#<br><br>#tourism_end.capitalizeAll#"
+  "========<br>#tourism_poster_body.allCaps#<br><br>#tourism_end.capitalizeAll#<br>========"
 ],
 
 "advert": [
   "#product_poster#",
   "#event_poster#",
   "#tourism_poster#",
-  "BRADSHAW'S ETIQUETTE<br>For Minor Time Travel<br><br>The Glories Of The Past Fourteen Minutes By Rail<br><br>Enquire At #train_stationroom.capitalizeAll#",
+  "BRADSHAW'S ETIQUETTE<br>For Minor Time Travel<br><br>The Glories Of The Past Fourteen Minutes By Rail<br><br>En-quire At The #train_stationroom.capitalizeAll#",
   "THE TAMAR TUNNEL<br>(Msrs. Brunel & Sherman, Engineers)<br><br>Completed This Year & Allowing Through-Traffic of All Trains Between London & Falmouth<br>En-quire As To Ticketting Via The #train_stationroom.capitalizeAll#<br><br>#instructionend.capitalizeAll#"
 ],
 

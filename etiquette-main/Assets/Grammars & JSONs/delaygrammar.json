@@ -3,17 +3,13 @@
 
 "minora":[
 "#minorevent#:<br>#minordesc#,<br>#minorvig#",
-"#minorvig#:<br>#minordesc#,<br>#minorevent#",
-"#minordesc#:<br>#minorvig#,<br>#minorevent#",
-"#minordesc#:<br>#minorevent#,<br>#minorvig#",
-"#minorevent#:<br>#minorvig#,<br>#minordesc#",
-"#minorvig#<br>#minorevent#,<br>#minordesc#"
+"#minorevent#:<br>#minorvig#, <br>#minordesc#"
 ],
 
 "minorevent": [
-"#train_incidents_common.a#",
-"they are building a new #railway_architecture#",
-"#adjectives_nationality#men build a new #railway_architecture#"
+"#train_incidents_common.a#","#train_incidents_common.a#",
+"building a new #railway_architecture#","building a new #railway_architecture#","building a new #railway_architecture#",
+"Men from #imperial_locations.capitalizeAll# build a new #railway_architecture#"
 ],
 
 "minordesc": [
@@ -58,23 +54,26 @@
 "#animals_large_british# without its #body_part_outer#",
 "like a scene from #imperial_locations.capitalizeAll#",
 "a broken #outdoor_objects_large#",
-"#goods.s# #verbs_position.ed# the #trackpart#",
+"#goods.s# #relative_position# the #trackpart#",
 "#containers.s# #verbs_movement.ed#"
 ],
 
 "minorvig": [
 "#road_vehicles_home.s# queueing at the #rcp_lower#",
-"#current_person_type# misses their #events_specific#",
+"#current_person_type.a# misses their #events_specific#",
 "a #plot_elements# for somebody",
 "a mistake",
 "a misunderstanding",
+"a #hintword# of #fragments#",
+"not even left #current_county#",
 "a problem",
+"#air_types#",
 "the down #train_types# train #current_time_discrepancy# minutes early",
 "the down #train_types# train #current_time_discrepancy# minutes late",
 "the #downup# #train_types# train",
 "#events_specific.a# begins",
 "#events_specific.a# ends",
-"the #train_track_staff.poss# mistake",
+"the #train_track_staff.'s# mistake",
 "the train #verbs_all.ing# like a #traincomp#",
 "like #traincomp.a#, like #traincomp.a#, like #traincomp.a#",
 "#story_types.a# in the #train_carriage_types#, interrupted",
@@ -84,22 +83,25 @@
 "the #train_staff.s# are serving #cooked_food#, for #abstract_nouns_positive#",
 "the #train_staff.s# are serving #drinks_british#",
 "the #train_staff.s# are serving #cooked_food#",
-"#train_track_staff# #verbs_noise.ing# #relative_position# the #railway_furniture#",
+"#train_track_staff.s# #verbs_noise.ing# #relative_position# the #railway_furniture#",
 "on the #railway_crossing_place# #current_person_type.a# and #current_person_type.a# #verbs_interaction# each other",
 "#person_generic.s# holding #carried_misc_objects.s#",
 "#railway_furniture.a# #adjectives_colours_common# and #adjectives_colours_common#",
 "like something from #imperial_locations.capitalizeAll#",
 "#invasive# in the #trackpart#",
 "#plantsflowers_home# in the #trackpart#",
-"#person_generic.s# #verbs_all.ing# like it's #event",
+"#person_generic.s# #verbs_all.ing# like it's #events_specific.a#",
 "somebody's best day",
 "somebody's worst day",
+"#current_person_type.a.'s# best day",
+"#current_person_type.a.'s# worst day",
 "the day #person_generic.a# meets their #relation#",
 "#current_person_type.s# in a #events_general#",
 "#relative_position# the #current_locations#",
 "#adjectives_all# #current_weather_types#",
 "#current_month.capitalize# #current_weather_types#",
-"#train_staff.s# trading '#insults.s#'",
+"#train_staff.s# trading '#insults#'s",
+"#train_track_staff.s# calling each other '#insults#'",
 "#celestial_body_a.a# #verbs_all.ing# above",
 "somebody is thinking of #current_mealtime#",
 "#nouns_materials_common.a# sky",
@@ -107,7 +109,40 @@
 "passengers waiting on the #trackpart#: #person_role_all.a#, #person_role_all.a#",
 "#collective_nouns.a# of passengers",
 "#collective_nouns.a# of passengers #verbs_noise.ing#",
-"in the #train_carriage_types#, #numbers_written# #current_person_type.s# have made themselves #rooms.a#"
+"in the #train_carriage_types#, #numbers_written# #current_person_type.s# have made themselves #rooms.a#",
+"#adjectives_all.a# #current_buildings#",
+"navvies building #railway_architecture.a#",
+"looking like #noun_materials_all#",
+"somebody #verbs_all.ing#",
+"#cooked_food# is served with #drinks_british#",
+"somebody #verbs_noise.ing#",
+"hunting for #body_part_outer# in the #closenaturalfixtures#",
+"buried under #invasive.a#",
+"#hintword.a# of #rooms#",
+"#current_buildings.a# abandoned in #recent_date#",
+"#air_types.s# of #invasive#",
+"#adjectives_all# #natural_feature_small.s#",
+"#shape.a# of #adjectives_all# light" ,
+"the #placenames# #events_specific#",
+"#roadnamefirst.capitalize# #roadname.capitalize#",
+"crowds of #current_person_type.s# at the #railway_crossing_place#"
+],
+
+"roadnamefirst": [
+	"#placenames#",
+	"#imperial_locations#",
+	"#abstract_nouns_all#",
+	"#person_roles_all#",
+	"#crops_home#",
+	"#"
+],
+"roadname": [
+	"road",
+	"lane",
+	"street",
+	"avenue",
+	"row",
+	"alley"
 ],
 
 "smokesteam": [
@@ -216,9 +251,11 @@
 
 "majora":[
 "#majorevent#:<br>#majordesc#,<br>#majorcause#<br>#majorvignette#",
-"#majorcause#:<br>#majordesc#,<br>#majorvignette#",
-"#majorvignette#:<br>#majorevent#,<br>#majordesc#<br>#majorcause#",
-"#majordesc#:<br>#majorevent#,<br>#majorcause#<br>#majorvignette#"
+"#majorevent#:<br>#majordesc#,<br>#majorvignette#,<br>#majorcause#",
+"#majorevent#:<br>#majorcause#,<br>#majordesc#,<br>#majorvignette#",
+"#majorevent#:<br>#majorcause#,<br>#majorvignette#,<br>#majordesc#",
+"#majorevent#:<br>#majorvignette#,<br>#majordesc#,<br>#majorcause#",
+"#majorevent#:<br>#majorvignette#,<br>#majorcause#,<br>#majordesc#"
 ],
 
 "majorevent":[
@@ -306,7 +343,7 @@
 "#animals_large_british# without its #body_part_outer#",
 "like a scene from #imperial_locations.capitalizeAll#",
 "a broken #outdoor_objects_large#",
-"#goods.s# #verbs_position.ed# the #trackpart#",
+"#goods.s# #relative_position# the #trackpart#",
 "#containers.s# #verbs_movement.ed#"
 ],
 
@@ -316,13 +353,13 @@
 "#adjectives_colours_common.a# #clothes_count#",
 "#adjectives_colours_common# #clothes_noncount#",
 "two #person_generic# talk of #trade_commerce_terms# in #imperial_locations.capitalizeAll#",
-"it is that #person_generic.poss# #events_specific#?",
+"it is that #person_generic's# #events_specific#?",
 "#numbers_written# #train_track_staff# stood in a #shape#",
 "a shout of '#endearment#!'",
 "a shout of '#insults#!'",
 "The #hintword# of something #adjectives_all#",
 "#road_vehicles_home.s# queueing at the #rcp_lower#",
-"#current_person_type# misses their #events_specific#",
+"#current_person_type.a# misses their #events_specific#",
 "a #plot_elements# for somebody",
 "#events_specific.a# begins",
 "#events_specific.a# ends",
@@ -342,10 +379,25 @@
 "like something from #imperial_locations.capitalizeAll#",
 "#invasive# in the #trackpart#",
 "#plantsflowers_home# in the #trackpart#",
-"#person_generic.s# #verbs_all.ing# like it's #event",
+"#person_generic.s# #verbs_all.ing# like it's #events_specific.a#",
 "somebody's best day",
 "somebody's worst day",
 "the day #person_generic.a# meets their #relation#",
+"#adjectives_all.a# #current_buildings#",
+"navvies building #railway_architecture.a#",
+"looking like #noun_materials_all#",
+"somebody #verbs_all.ing#",
+"#cooked_food# is served with #drinks_british#",
+"somebody #verbs_noise.ing#",
+"hunting for #body_part_outer# in the #closenaturalfixtures#",
+"buried under #invasive.a#",
+"#hintword.a# of #rooms#",
+"#current_buildings.a# abandoned in #recent_date#",
+"#air_types.s# of #invasive#",
+"#animals_small_british.a# #suffering# from #illness_type#",
+"the #placenames# #events_specific#",
+"#roadnamefirst.capitalize# #roadname.capitalize#",
+"crowds of #current_person_type.s# at the #railway_crossing_place#",
 "#current_person_type.s# in a #events_general#",
 "#relative_position# the #current_locations#",
 "#adjectives_all# #current_weather_types#",

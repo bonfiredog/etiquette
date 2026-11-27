@@ -113,7 +113,7 @@
     "#placenames#",
     "For #placenames#",
     "To #placenames#",
-    "#alert_word#",
+    "#alert_word#","#alert_word#",
     "#company#",
     "#british_towns#",
     "Return To:<br>#fullname_any#,<br>#returnaddress#",

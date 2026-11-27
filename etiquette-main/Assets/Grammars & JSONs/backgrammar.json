@@ -199,7 +199,7 @@
 "#hedging_adverbs#",
 "#hintword.a#",
 "A #adjectives_colours_common# #shape# #verbs_movement.ing#",
-
+"#verbs_all.ing# in the #current_weather_types#",
 
 "the #body_parts_all# of the #root_noun_rural#",
 "#currentlocorbuilding.a# #adverbs_all#",
@@ -348,6 +348,7 @@
 "a pair of #animals_air_british# #verbs_interaction.ing#",
 "the #root_noun_urban# the #root_noun_urban#",
 "like the #root_noun_urban# #verbs_all.ing#",
+"#verbs_all.ing# in the #current_weather_types#",
 "#adjectives_all# #natural_feature_large.s#",
 "where the #root_noun_urban# #verbs_all.s#",
 "such #abstract_nouns_all#",
