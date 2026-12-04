@@ -75,6 +75,13 @@
   "#instructionpreamble.capitalizeAll#<br><br>#instructionbody.capitalizeAll#<br><br>#instructionend.capitalizeAll#"
 ],
 
+
+
+
+"=====================================================================================================": [],
+
+
+
 "newspaper_name": [
     "Reporter",
     "Intelligencer",
@@ -247,25 +254,49 @@
   "disagreement",
   "slander",
   "murder",
+  "accident",
+  "tragedy",
   "assassination",
   "bloodbath",
+  "manslaughter",
+  "theft",
+  "assault",
+  "destructuon",
+  "arson",
+  "agony",
+  "vagancy",
+  "scandal",
+  "crash",
+  "fatality",
+  "poisoning",
+  "outrage",
+  "perjury",
+  "fraud",
+  "unnatural offence",
+  "attack",
+  "death",
+  "drunkenness",
   "#verbs_all.ing#",
   "#punishment_penalty#"
 ],
 
 "news_persons":[
   "#surnames#",
+  "#firstnames_all# #surnames#",
+  "#product_inventor_title# #surnames#",
   "#colonial_surnames#",
   "#product_inventor_title# #surnames#",
   "#product_inventor_title# #colonial_surnames#",
   "#person_office_title_home# of #imperial_locations#",
-  "#person_office_title_empire# of #imperial_locations#"
+  "#person_office_title_empire# of #imperial_locations#",
+  "#adjectives_nationality#"
 ],
 
 "news_verb":[
   "climax in",
   "culminate in",
   "end as",
+  "finishes with",
   "finishes in",
   "descends into",
   "becomes"
@@ -277,16 +308,34 @@
     "#news_persons# Innocent!",
     "#news_persons# Dead!",
     "#news_persons# Alive!",
+    "#news_persons# Found!",
+    "#news_persons# still missing",
+    "the #headlineloc# '#bad_noun#'",
     "#news_persons# '#adjectives_all#'",
     "#events_rare# at #headlineloc#",
     "#events_specific# at #headlineloc#",
+    "#bad_noun# at #headlineloc#",
+    "#news_persons# 'cause #bad_noun#'",
+    "#events_rare#!",
+    "alleged #bad_noun#",
+    "#adjectives_rare# #bad_noun#",
+    "death by #animals_large_british#",
+    "#cooked_food# causes '#illness_type#'",
+    "theft of #carried_misc_objects.a#",
+    "#person_roles_all# accused of '#bad_noun#'",   
+    "#news_persons# accused of '#bad_noun#'!",
     "#events_rare# in #headlineloc#",
+    "#news_persons# '#adjectives_all#'",
+    "#news_persons# '#verbs_all.ing# at #noun#'",
+    "#news_persons# '#verbs_all.ed#' at #headlineloc#",
     "#events_specific# in #headlineloc#",
+    "theft of #indoor_objects_small.a#",
     "#punishment_penalty# for #surnames#",
     "#punishment_penalty# for #news_persons#",
     "#trade_commerce_terms# #dramatic_hl_verb# at #headlineloc#",
     "#headlineloc# #events_specific# '#dramatic_hl_verb#'",
     "#news_persons# at #headlineloc#",
+    "no #events_specific# until #months#",
     "#train_incidents_rare# at #headlineloc#",
     "'#abstract_nouns_all#' for #news_persons#",
     "#events_specific# #dramatic_hl_verb#",
@@ -296,7 +345,36 @@
     "#person_role_all# #verbs_extreme.s# #relation#",
     "#objects_all# Stolen In #placenames#",
     "#direct_word.capitalize# #headlineloc.capitalizeAll#",
-    "#direct_word# from #headlineloc#: #abstract_nouns_all#"
+    "#direct_word# from #headlineloc#: #abstract_nouns_all#!",
+    "#news_persons# '#ae_negative#'",
+    "#news_persons# '#ae_positive#'",
+    "#abstract_nouns_all# at #headlineloc#",
+    "#person_role_empire# guilty of '#bad_noun#'#",
+    "#surnames# names #surnames# '#insult.a#'",
+    "#celestial_body_a# over #headlineloc#",
+    "#buildings_all# #destroyed# at #headlineloc#",
+    "#person_role_general.s# reach #headlineloc#",
+    "#train_incidents_rare#",
+    "stray #animals_large_british# at #placenames#",
+    "#train_incidents_common#",
+    "#numbers_written# killed",
+    "#numbers_written# killed at #headlineloc#",
+    "'#adjectives_generic_negative# #bad_noun#' at #headlineloc#",
+    "#numbers_written# dead",
+    "#numbers_written# dead at #headlineloc#"
+],
+
+"destroyed":[
+"#verbs_extreme.ed#",
+"destroyed",
+"burnt",
+"collapsed",
+"ruined",
+"bombed",
+"set afire",
+"set alight",
+"obliterated",
+"demolished"
 ],
 
 
@@ -306,12 +384,21 @@
     "Delivered Via",
     "Dreamt Of In",
     "#adjectives_all.capitalize# From",
-    "abstract_nouns_all.capitalize# In"
+    "#abstract_nouns_all.capitalize# In"
   ],  
 
   "newspaper_headline":[
-   "#newspaper_title.capitalizeAll#<br>----------<br><br>#headline.allCaps#<br>----------"
+   "#newspaper_title.capitalizeAll#<br>--------------<br><br>#headline.allCaps#<br>--------------"
   ],
+
+
+
+
+
+
+
+
+
 
 
 

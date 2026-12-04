@@ -276,7 +276,7 @@
 "#current_terrain#",
 "#current_buildings.a#",
 "#current_buildings_rare.a#",
-"#fragments#",
+"///#fragments#///",
 "#root_noun_urban.a# #verbs_all.ing#",
 "#people_indistinct# #verbs_all.ing#",
 "something #verbs_all.ing#",

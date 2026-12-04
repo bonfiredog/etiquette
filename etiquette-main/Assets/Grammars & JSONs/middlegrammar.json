@@ -188,8 +188,6 @@
     "#plantsflowers_home.s#",
     "#current_person_type.s#",
     "#current_person_type.a#",
-
- 
     "#adjectives_nationality#men building new #current_buildings.s#",
     "#adjectives_nationality#men building a new #current_buildings#",
     "#root_noun_rural.a# #adjectives_all#",
@@ -253,8 +251,6 @@
     "#measurements.s# of #root_noun_rural#",
     "#comparison_noun.s# of #root_noun_rural#",
 
-
-
     "#root_noun_rural# #verbs_all.ing# like a #comparison_noun#",
 
     "#adjectives_all# #current_terrain#",
@@ -292,13 +288,13 @@
     "#root_noun_rural.s# of #noun_materials_all#",
     "between #numbers_written# #current_buildings.s#",
     "#road_vehicles_home.a# full of #current_person_type.s#",
-    "#fragments#",
+    "/// #fragments# ///",
     "between #current_buildings.a# and #current_buildings.a#",
     "#current_buildings.a# #relative_position# #current_buildings.a#",
     "#events_specific.a# in #root_noun_rural.a#",
     "#noun_materials_all# #root_noun_rural#",
     "#numbers_written# #current_person_type# in #adjectives_colours_common#","is that something #adjectives_all#?",
-    "#current_person_type.s# #verbs_all.es# #relative_position# #currentlocorbuilding.a#",
+    "#current_person_type.s# #verbs_all# #relative_position# #currentlocorbuilding.a#",
     "#current_person_type.s# #verbs_interaction.ing# something",
     "#relative_position# #current_buildings.a#, #relative_position# #current_locations.a#",
     "#adjectives_all.a#, #adjectives_all# #root_noun_rural#",
@@ -367,9 +363,6 @@
     "#collective_nouns.s# of #plantsflowers_home#",
     "was that #vehicles_all.a#?",
     "#relative_location# the #current_terrain#",
-
-
-
     "#hedging_adverbs#"
   ],
 
@@ -537,9 +530,9 @@
     "a sign above a building: #product_name#",
     "#containers.s# of #fish# from #counties#",
     "#containers.s# of #shellfishandcrustaceans# from #counties#",
-    "#containers.s# of #animals_small_empire# #body_part_outer.s# from #imperial_locations.capitalize#, #hedging_adverbs#",
-    "#containers.s# of #animals_medium_empire# #body_part_outer.s# from #imperial_locations.capitalize#, #hedging_adverbs#",
-    "#containers.s# of #animals_air_empire# #body_part_outer.s# from #imperial_locations.capitalize#, #hedging_adverbs#",
+    "#containers.s# of #animals_small_empire# #body_part_outer.s# from #imperial_locations.capitalize#",
+    "#containers.s# of #animals_medium_empire# #body_part_outer.s# from #imperial_locations.capitalize#",
+    "#containers.s# of #animals_air_empire# #body_part_outer.s# from #imperial_locations.capitalize#",
     "#animals_large_empire.a# #verbs_interaction.ed# in #current_locations.a#",
     "#current_person_type.a#",
     "#numbers_written# people carrying #indoor_objects_large.a#",
@@ -564,7 +557,7 @@
     "somebody seeking #story_types.a#",
     "#plot_elements.a# in #root_noun_urban.a#",
   "#road_vehicles_home.a# full of #current_person_type.s#",
-    "#fragments#",
+    "///#fragments#///",
     "#adjectives_nationality.capitalize.a# #root_noun_urban#",
     "a line of #root_noun_urban.s# all #verbs_all.ing# like a #comparison_noun#",
     "#root_noun_urban.a# #relative_position# #root_noun_urban.a#",
@@ -591,7 +584,7 @@
    
     "#root_noun_urban# #verbs_all.ing# like a #comparison_noun#",
 
-    "#fragments#",
+    "///#fragments#///",
     "#root_noun_urban.a# #verbs_all.ing#",
     "#current_person_type.a# #verbs_all.ing#",
         "#current_person_type.a# #verbs_all.ing#",
@@ -625,7 +618,7 @@
     "#root_noun_urban.a# #relative_location#",
     "#root_noun_urban.s# of #noun_materials_all#",
     "#noun_materials_all# #root_noun_urban#",
-    "#current_person_type.a# #verbs_all.es# #relative_position# #currentlocorbuilding.a#",
+    "#current_person_type.a# #verbs_all# #relative_position# #currentlocorbuilding.a#",
     "#current_person_type.s# #verbs_interaction.ing# something",
     "#relative_position# #current_buildings.a#, #relative_position# #current_locations.a#",
     "#adjectives_all.a#, #adjectives_all# #root_noun_urban#",
@@ -666,6 +659,5 @@
     "#urbanlinesroot#"
   ],
   "origin": [
-    "#rurallines#"
   ]
 }
